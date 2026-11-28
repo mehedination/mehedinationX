@@ -699,56 +699,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=An_3yUfufT0" target="_blank">
+      <a href="https://www.youtube.com/watch?v=T3HI3a0BTCA" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=An_3yUfufT0&title=We%E2%80%99ve+Been+Wrong+About+AI+and+Consciousness&lang=en&timestamp=1795798900&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=5650">
-          <img src="https://ytcards.demolab.com/?id=An_3yUfufT0&title=We%E2%80%99ve+Been+Wrong+About+AI+and+Consciousness&lang=en&timestamp=1795798900&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=5650" alt="We’ve Been Wrong About AI and Consciousness" title="We’ve Been Wrong About AI and Consciousness">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=T3HI3a0BTCA&title=Autonomous+weapons+are+here.+Can+we+control+them%3F+%7C+BBC+News&lang=en&timestamp=1795869876&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=929">
+          <img src="https://ytcards.demolab.com/?id=T3HI3a0BTCA&title=Autonomous+weapons+are+here.+Can+we+control+them%3F+%7C+BBC+News&lang=en&timestamp=1795869876&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=929" alt="Autonomous weapons are here. Can we control them? | BBC News" title="Autonomous weapons are here. Can we control them? | BBC News">
         </picture>
       </a>
     </td>
     <td valign="top">
       <a href="https://www.youtube.com/watch?v=5PBGnASz_DQ" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=5PBGnASz_DQ&title=The+AI+Singularity+May+Have+Already+Started%E2%80%A6&lang=en&timestamp=1795795300&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=612">
-          <img src="https://ytcards.demolab.com/?id=5PBGnASz_DQ&title=The+AI+Singularity+May+Have+Already+Started%E2%80%A6&lang=en&timestamp=1795795300&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=612" alt="The AI Singularity May Have Already Started…" title="The AI Singularity May Have Already Started…">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=5PBGnASz_DQ&title=The+AI+Singularity+May+Have+Already+Started%E2%80%A6&lang=en&timestamp=1795805076&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=612">
+          <img src="https://ytcards.demolab.com/?id=5PBGnASz_DQ&title=The+AI+Singularity+May+Have+Already+Started%E2%80%A6&lang=en&timestamp=1795805076&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=612" alt="The AI Singularity May Have Already Started…" title="The AI Singularity May Have Already Started…">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=ItV33CFynWI" target="_blank">
+      <a href="https://www.youtube.com/watch?v=bgONnPA8QU8" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=ItV33CFynWI&title=FCC+authorizes+SpaceX+to+deploy+1+million+satellites+for+AI+data+centers&lang=en&timestamp=1795813300&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=720">
-          <img src="https://ytcards.demolab.com/?id=ItV33CFynWI&title=FCC+authorizes+SpaceX+to+deploy+1+million+satellites+for+AI+data+centers&lang=en&timestamp=1795813300&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=720" alt="FCC authorizes SpaceX to deploy 1 million satellites for AI data centers" title="FCC authorizes SpaceX to deploy 1 million satellites for AI data centers">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=bgONnPA8QU8&title=How+AI+could+be+coming+for+your+bank+account+%7C+BBC+News&lang=en&timestamp=1795812276&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=956">
+          <img src="https://ytcards.demolab.com/?id=bgONnPA8QU8&title=How+AI+could+be+coming+for+your+bank+account+%7C+BBC+News&lang=en&timestamp=1795812276&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=956" alt="How AI could be coming for your bank account | BBC News" title="How AI could be coming for your bank account | BBC News">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
+      <a href="https://www.youtube.com/watch?v=ItV33CFynWI" target="_blank">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=ItV33CFynWI&title=FCC+authorizes+SpaceX+to+deploy+1+million+satellites+for+AI+data+centers&lang=en&timestamp=1795812276&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=720">
+          <img src="https://ytcards.demolab.com/?id=ItV33CFynWI&title=FCC+authorizes+SpaceX+to+deploy+1+million+satellites+for+AI+data+centers&lang=en&timestamp=1795812276&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=720" alt="FCC authorizes SpaceX to deploy 1 million satellites for AI data centers" title="FCC authorizes SpaceX to deploy 1 million satellites for AI data centers">
+        </picture>
+      </a>
+    </td>
+    <td valign="top">
       <a href="https://www.youtube.com/watch?v=GCkUcv9ZarI" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=GCkUcv9ZarI&title=They+Just+Banned+Your+Home+Computers.&lang=en&timestamp=1795788100&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=942">
-          <img src="https://ytcards.demolab.com/?id=GCkUcv9ZarI&title=They+Just+Banned+Your+Home+Computers.&lang=en&timestamp=1795788100&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=942" alt="They Just Banned Your Home Computers." title="They Just Banned Your Home Computers.">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=GCkUcv9ZarI&title=They+Just+Banned+Your+Home+Computers.&lang=en&timestamp=1795805076&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=942">
+          <img src="https://ytcards.demolab.com/?id=GCkUcv9ZarI&title=They+Just+Banned+Your+Home+Computers.&lang=en&timestamp=1795805076&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=942" alt="They Just Banned Your Home Computers." title="They Just Banned Your Home Computers.">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=nRC4h_jKC2Y" target="_blank">
+      <a href="https://www.youtube.com/watch?v=An_3yUfufT0" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=nRC4h_jKC2Y&title=Elon+Musk+Just+Took+the+AI+War+Into+Outer+Space&lang=en&timestamp=1795806100&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=568">
-          <img src="https://ytcards.demolab.com/?id=nRC4h_jKC2Y&title=Elon+Musk+Just+Took+the+AI+War+Into+Outer+Space&lang=en&timestamp=1795806100&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=568" alt="Elon Musk Just Took the AI War Into Outer Space" title="Elon Musk Just Took the AI War Into Outer Space">
-        </picture>
-      </a>
-    </td>
-    <td valign="top">
-      <a href="https://www.youtube.com/watch?v=LPwZFjtQ2q8" target="_blank">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=LPwZFjtQ2q8&title=The+AI+revolution%3A+Will+I+lose+my+job%3F+%E2%80%A2+FRANCE+24+English&lang=en&timestamp=1795806100&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=737">
-          <img src="https://ytcards.demolab.com/?id=LPwZFjtQ2q8&title=The+AI+revolution%3A+Will+I+lose+my+job%3F+%E2%80%A2+FRANCE+24+English&lang=en&timestamp=1795806100&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=737" alt="The AI revolution: Will I lose my job? • FRANCE 24 English" title="The AI revolution: Will I lose my job? • FRANCE 24 English">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=An_3yUfufT0&title=Why+AI+Can%27t+Prove+It%27s+Conscious&lang=en&timestamp=1795805076&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=5639">
+          <img src="https://ytcards.demolab.com/?id=An_3yUfufT0&title=Why+AI+Can%27t+Prove+It%27s+Conscious&lang=en&timestamp=1795805076&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=5639" alt="Why AI Can't Prove It's Conscious" title="Why AI Can't Prove It's Conscious">
         </picture>
       </a>
     </td>
