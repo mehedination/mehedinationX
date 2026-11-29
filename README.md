@@ -702,56 +702,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
       <a href="https://www.youtube.com/watch?v=6esLwYuP-3Y" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=6esLwYuP-3Y&title=Can+Humanity+Survive+What+Just+Happened+In+AI+Without+Immediate+Action%3F&lang=en&timestamp=1795876215&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=3117">
-          <img src="https://ytcards.demolab.com/?id=6esLwYuP-3Y&title=Can+Humanity+Survive+What+Just+Happened+In+AI+Without+Immediate+Action%3F&lang=en&timestamp=1795876215&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=3117" alt="Can Humanity Survive What Just Happened In AI Without Immediate Action?" title="Can Humanity Survive What Just Happened In AI Without Immediate Action?">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=6esLwYuP-3Y&title=Can+Humanity+Survive+What+Just+Happened+In+AI+Without+Immediate+Action%3F&lang=en&timestamp=1795887244&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=3117">
+          <img src="https://ytcards.demolab.com/?id=6esLwYuP-3Y&title=Can+Humanity+Survive+What+Just+Happened+In+AI+Without+Immediate+Action%3F&lang=en&timestamp=1795887244&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=3117" alt="Can Humanity Survive What Just Happened In AI Without Immediate Action?" title="Can Humanity Survive What Just Happened In AI Without Immediate Action?">
         </picture>
       </a>
     </td>
     <td valign="top">
       <a href="https://www.youtube.com/watch?v=T3HI3a0BTCA" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=T3HI3a0BTCA&title=Autonomous+weapons+are+here.+Can+we+control+them%3F+%7C+BBC+News&lang=en&timestamp=1795869015&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=929">
-          <img src="https://ytcards.demolab.com/?id=T3HI3a0BTCA&title=Autonomous+weapons+are+here.+Can+we+control+them%3F+%7C+BBC+News&lang=en&timestamp=1795869015&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=929" alt="Autonomous weapons are here. Can we control them? | BBC News" title="Autonomous weapons are here. Can we control them? | BBC News">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=T3HI3a0BTCA&title=Autonomous+weapons+are+here.+Can+we+control+them%3F+%7C+BBC+News&lang=en&timestamp=1795887244&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=929">
+          <img src="https://ytcards.demolab.com/?id=T3HI3a0BTCA&title=Autonomous+weapons+are+here.+Can+we+control+them%3F+%7C+BBC+News&lang=en&timestamp=1795887244&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=929" alt="Autonomous weapons are here. Can we control them? | BBC News" title="Autonomous weapons are here. Can we control them? | BBC News">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=svdww-tW3Ys" target="_blank">
+      <a href="https://www.youtube.com/watch?v=oxSix8fTWfk" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=svdww-tW3Ys&title=Longevity+Update%3A+Age+Reversal+Timelines%2C+First+Human+Trials%2C+and+Reaching+LEV+%7C+David+Sinclair+%23317&lang=en&timestamp=1795883415&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=7406">
-          <img src="https://ytcards.demolab.com/?id=svdww-tW3Ys&title=Longevity+Update%3A+Age+Reversal+Timelines%2C+First+Human+Trials%2C+and+Reaching+LEV+%7C+David+Sinclair+%23317&lang=en&timestamp=1795883415&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=7406" alt="Longevity Update: Age Reversal Timelines, First Human Trials, and Reaching LEV | David Sinclair #317" title="Longevity Update: Age Reversal Timelines, First Human Trials, and Reaching LEV | David Sinclair #317">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=oxSix8fTWfk&title=While+Everyone%27s+Concerned+About+AI%2C+Something+Worse+Has+Already+Begun..&lang=en&timestamp=1795923244&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1655">
+          <img src="https://ytcards.demolab.com/?id=oxSix8fTWfk&title=While+Everyone%27s+Concerned+About+AI%2C+Something+Worse+Has+Already+Begun..&lang=en&timestamp=1795923244&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1655" alt="While Everyone's Concerned About AI, Something Worse Has Already Begun.." title="While Everyone's Concerned About AI, Something Worse Has Already Begun..">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=YZwwEX9LN8U" target="_blank">
+      <a href="https://www.youtube.com/watch?v=VQSUiBmQkOY" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=YZwwEX9LN8U&title=Scientists+Think+AI+Consciousness+Could+Be+Evolved&lang=en&timestamp=1795865415&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=452">
-          <img src="https://ytcards.demolab.com/?id=YZwwEX9LN8U&title=Scientists+Think+AI+Consciousness+Could+Be+Evolved&lang=en&timestamp=1795865415&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=452" alt="Scientists Think AI Consciousness Could Be Evolved" title="Scientists Think AI Consciousness Could Be Evolved">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=VQSUiBmQkOY&title=Why+Scientists+Want+AI+to+Fear+Death+and+Why+That+Could+Backfire&lang=en&timestamp=1795952044&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=323">
+          <img src="https://ytcards.demolab.com/?id=VQSUiBmQkOY&title=Why+Scientists+Want+AI+to+Fear+Death+and+Why+That+Could+Backfire&lang=en&timestamp=1795952044&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=323" alt="Why Scientists Want AI to Fear Death and Why That Could Backfire" title="Why Scientists Want AI to Fear Death and Why That Could Backfire">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=rE8ydRnyL5g" target="_blank">
+      <a href="https://www.youtube.com/watch?v=AxGVFK1yZCc" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=rE8ydRnyL5g&title=There+Is+Something+Demonic+Trapped+Inside+This+AI&lang=en&timestamp=1795901415&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=864">
-          <img src="https://ytcards.demolab.com/?id=rE8ydRnyL5g&title=There+Is+Something+Demonic+Trapped+Inside+This+AI&lang=en&timestamp=1795901415&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=864" alt="There Is Something Demonic Trapped Inside This AI" title="There Is Something Demonic Trapped Inside This AI">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=AxGVFK1yZCc&title=Anthropic+Just+Got+Exposed+For+Sabotaging+Claude...+It%27s+Far+More+Powerful&lang=en&timestamp=1795905244&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=900">
+          <img src="https://ytcards.demolab.com/?id=AxGVFK1yZCc&title=Anthropic+Just+Got+Exposed+For+Sabotaging+Claude...+It%27s+Far+More+Powerful&lang=en&timestamp=1795905244&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=900" alt="Anthropic Just Got Exposed For Sabotaging Claude... It's Far More Powerful" title="Anthropic Just Got Exposed For Sabotaging Claude... It's Far More Powerful">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=jyr5QPG_Rvk" target="_blank">
+      <a href="https://www.youtube.com/watch?v=W3mIfH0D_cM" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=jyr5QPG_Rvk&title=What+Nobody+Tells+You+About+Running+Local+AI&lang=en&timestamp=1795876215&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=547">
-          <img src="https://ytcards.demolab.com/?id=jyr5QPG_Rvk&title=What+Nobody+Tells+You+About+Running+Local+AI&lang=en&timestamp=1795876215&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=547" alt="What Nobody Tells You About Running Local AI" title="What Nobody Tells You About Running Local AI">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=W3mIfH0D_cM&title=%F0%9F%9A%A8AI+Will+Replace+You+Sooner+Than+You+Think%21+And+Not+Just+Your+Jobs%E2%9A%A0%EF%B8%8F&lang=en&timestamp=1795919644&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=2378">
+          <img src="https://ytcards.demolab.com/?id=W3mIfH0D_cM&title=%F0%9F%9A%A8AI+Will+Replace+You+Sooner+Than+You+Think%21+And+Not+Just+Your+Jobs%E2%9A%A0%EF%B8%8F&lang=en&timestamp=1795919644&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=2378" alt="🚨AI Will Replace You Sooner Than You Think! And Not Just Your Jobs⚠️" title="🚨AI Will Replace You Sooner Than You Think! And Not Just Your Jobs⚠️">
         </picture>
       </a>
     </td>
