@@ -704,56 +704,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=6esLwYuP-3Y" target="_blank">
+      <a href="https://www.youtube.com/watch?v=YrnFimwe84I" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=6esLwYuP-3Y&title=AI+Safety+Expert+Warns+Super+Intelligence+Will+Soon+Kill+Millions+If+It%E2%80%99s+Not+Stopped&lang=en&timestamp=1795909972&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=3117">
-          <img src="https://ytcards.demolab.com/?id=6esLwYuP-3Y&title=AI+Safety+Expert+Warns+Super+Intelligence+Will+Soon+Kill+Millions+If+It%E2%80%99s+Not+Stopped&lang=en&timestamp=1795909972&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=3117" alt="AI Safety Expert Warns Super Intelligence Will Soon Kill Millions If It’s Not Stopped" title="AI Safety Expert Warns Super Intelligence Will Soon Kill Millions If It’s Not Stopped">
-        </picture>
-      </a>
-    </td>
-    <td valign="top">
-      <a href="https://www.youtube.com/watch?v=XoJf69_Xma8" target="_blank">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=XoJf69_Xma8&title=%E2%80%98We+Have+No+Credible+Plan+to+Control+AI%E2%80%99%3A+Stuart+Russell+on+Existential+Risks+%7C+HTLS+2026&lang=en&timestamp=1795909972&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=317">
-          <img src="https://ytcards.demolab.com/?id=XoJf69_Xma8&title=%E2%80%98We+Have+No+Credible+Plan+to+Control+AI%E2%80%99%3A+Stuart+Russell+on+Existential+Risks+%7C+HTLS+2026&lang=en&timestamp=1795909972&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=317" alt="‘We Have No Credible Plan to Control AI’: Stuart Russell on Existential Risks | HTLS 2026" title="‘We Have No Credible Plan to Control AI’: Stuart Russell on Existential Risks | HTLS 2026">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=YrnFimwe84I&title=Did+AI+Just+Solve+Physics%27+Biggest+Problem%3F&lang=en&timestamp=1795969926&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=360">
+          <img src="https://ytcards.demolab.com/?id=YrnFimwe84I&title=Did+AI+Just+Solve+Physics%27+Biggest+Problem%3F&lang=en&timestamp=1795969926&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=360" alt="Did AI Just Solve Physics' Biggest Problem?" title="Did AI Just Solve Physics' Biggest Problem?">
         </picture>
       </a>
     </td>
     <td valign="top">
       <a href="https://www.youtube.com/watch?v=VQSUiBmQkOY" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=VQSUiBmQkOY&title=Why+Scientists+Want+AI+to+Fear+Death+and+Why+That+Could+Backfire&lang=en&timestamp=1795953172&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=323">
-          <img src="https://ytcards.demolab.com/?id=VQSUiBmQkOY&title=Why+Scientists+Want+AI+to+Fear+Death+and+Why+That+Could+Backfire&lang=en&timestamp=1795953172&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=323" alt="Why Scientists Want AI to Fear Death and Why That Could Backfire" title="Why Scientists Want AI to Fear Death and Why That Could Backfire">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=VQSUiBmQkOY&title=Why+Scientists+Want+AI+to+Fear+Death+and+Why+That+Could+Backfire&lang=en&timestamp=1795951926&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=323">
+          <img src="https://ytcards.demolab.com/?id=VQSUiBmQkOY&title=Why+Scientists+Want+AI+to+Fear+Death+and+Why+That+Could+Backfire&lang=en&timestamp=1795951926&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=323" alt="Why Scientists Want AI to Fear Death and Why That Could Backfire" title="Why Scientists Want AI to Fear Death and Why That Could Backfire">
+        </picture>
+      </a>
+    </td>
+    <td valign="top">
+      <a href="https://www.youtube.com/watch?v=dbjL-3A8U5Y" target="_blank">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=dbjL-3A8U5Y&title=Therapist+Reacts+to+TRUMP+UPSET+That+people+Won%27t+Stop+Calling+A.I.+Artificial+Intelligence%21&lang=en&timestamp=1796005926&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=235">
+          <img src="https://ytcards.demolab.com/?id=dbjL-3A8U5Y&title=Therapist+Reacts+to+TRUMP+UPSET+That+people+Won%27t+Stop+Calling+A.I.+Artificial+Intelligence%21&lang=en&timestamp=1796005926&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=235" alt="Therapist Reacts to TRUMP UPSET That people Won't Stop Calling A.I. Artificial Intelligence!" title="Therapist Reacts to TRUMP UPSET That people Won't Stop Calling A.I. Artificial Intelligence!">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=T3HI3a0BTCA" target="_blank">
+      <a href="https://www.youtube.com/watch?v=MzJrgoy-yvg" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=T3HI3a0BTCA&title=Autonomous+weapons+are+here.+Can+we+control+them%3F+%7C+BBC+News&lang=en&timestamp=1795909972&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=929">
-          <img src="https://ytcards.demolab.com/?id=T3HI3a0BTCA&title=Autonomous+weapons+are+here.+Can+we+control+them%3F+%7C+BBC+News&lang=en&timestamp=1795909972&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=929" alt="Autonomous weapons are here. Can we control them? | BBC News" title="Autonomous weapons are here. Can we control them? | BBC News">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=MzJrgoy-yvg&title=Bank+of+England+Financial+Crisis+Warning&lang=en&timestamp=1795966326&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=792">
+          <img src="https://ytcards.demolab.com/?id=MzJrgoy-yvg&title=Bank+of+England+Financial+Crisis+Warning&lang=en&timestamp=1795966326&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=792" alt="Bank of England Financial Crisis Warning" title="Bank of England Financial Crisis Warning">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=uBfhN5DupH0" target="_blank">
+      <a href="https://www.youtube.com/watch?v=2MYfyNGaH-E" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=uBfhN5DupH0&title=AI+Training+Module+1+complete+Solved+%7C+Artificial+Intelligence+Training+Module+1%7C&lang=en&timestamp=1795935172&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=498">
-          <img src="https://ytcards.demolab.com/?id=uBfhN5DupH0&title=AI+Training+Module+1+complete+Solved+%7C+Artificial+Intelligence+Training+Module+1%7C&lang=en&timestamp=1795935172&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=498" alt="AI Training Module 1 complete Solved | Artificial Intelligence Training Module 1|" title="AI Training Module 1 complete Solved | Artificial Intelligence Training Module 1|">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=2MYfyNGaH-E&title=I+Discovered+What+AI+is+ACTUALLY+Being+Built+For..+And+It%27s+Scary&lang=en&timestamp=1796016726&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1419">
+          <img src="https://ytcards.demolab.com/?id=2MYfyNGaH-E&title=I+Discovered+What+AI+is+ACTUALLY+Being+Built+For..+And+It%27s+Scary&lang=en&timestamp=1796016726&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1419" alt="I Discovered What AI is ACTUALLY Being Built For.. And It's Scary" title="I Discovered What AI is ACTUALLY Being Built For.. And It's Scary">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=a4R6Rvhi_s0" target="_blank">
+      <a href="https://www.youtube.com/watch?v=V6yVZbr5794" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=a4R6Rvhi_s0&title=2027+Could+Bring+Major+AI+Disruption+%7C+World+Business+Watch&lang=en&timestamp=1795931572&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=210">
-          <img src="https://ytcards.demolab.com/?id=a4R6Rvhi_s0&title=2027+Could+Bring+Major+AI+Disruption+%7C+World+Business+Watch&lang=en&timestamp=1795931572&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=210" alt="2027 Could Bring Major AI Disruption | World Business Watch" title="2027 Could Bring Major AI Disruption | World Business Watch">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=V6yVZbr5794&title=Current+AI+Models+are+Unfixable&lang=en&timestamp=1795944726&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=773">
+          <img src="https://ytcards.demolab.com/?id=V6yVZbr5794&title=Current+AI+Models+are+Unfixable&lang=en&timestamp=1795944726&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=773" alt="Current AI Models are Unfixable" title="Current AI Models are Unfixable">
         </picture>
       </a>
     </td>
