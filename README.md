@@ -706,56 +706,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=MGOe2UsF94k" target="_blank">
+      <a href="https://www.youtube.com/watch?v=ivRHfOZ6soM" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=MGOe2UsF94k&title=Trump%E2%80%99s+trying+to+make+%E2%80%98SI%E2%80%99+happen.+Enten+sees+if+it%E2%80%99s+sticking&lang=en&timestamp=1796050993&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=553">
-          <img src="https://ytcards.demolab.com/?id=MGOe2UsF94k&title=Trump%E2%80%99s+trying+to+make+%E2%80%98SI%E2%80%99+happen.+Enten+sees+if+it%E2%80%99s+sticking&lang=en&timestamp=1796050993&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=553" alt="Trump’s trying to make ‘SI’ happen. Enten sees if it’s sticking" title="Trump’s trying to make ‘SI’ happen. Enten sees if it’s sticking">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=ivRHfOZ6soM&title=AI+Expert+WARNS%3A+%2290%25+Chance+This+Kills+Everybody%22&lang=en&timestamp=1796153821&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1157">
+          <img src="https://ytcards.demolab.com/?id=ivRHfOZ6soM&title=AI+Expert+WARNS%3A+%2290%25+Chance+This+Kills+Everybody%22&lang=en&timestamp=1796153821&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1157" alt="AI Expert WARNS: &quot;90% Chance This Kills Everybody&quot;" title="AI Expert WARNS: &quot;90% Chance This Kills Everybody&quot;">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=YrnFimwe84I" target="_blank">
+      <a href="https://www.youtube.com/watch?v=UllKnzhjBo4" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=YrnFimwe84I&title=Did+AI+Just+Solve+Quantum+Gravity%3F&lang=en&timestamp=1795986193&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=360">
-          <img src="https://ytcards.demolab.com/?id=YrnFimwe84I&title=Did+AI+Just+Solve+Quantum+Gravity%3F&lang=en&timestamp=1795986193&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=360" alt="Did AI Just Solve Quantum Gravity?" title="Did AI Just Solve Quantum Gravity?">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=UllKnzhjBo4&title=AI+Is+Getting+Out+of+Control%2C+Here%E2%80%99s+What+We+Can+Do+About+It+%7C+Episode+1+%7C+Future+Curious&lang=en&timestamp=1796125021&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=3210">
+          <img src="https://ytcards.demolab.com/?id=UllKnzhjBo4&title=AI+Is+Getting+Out+of+Control%2C+Here%E2%80%99s+What+We+Can+Do+About+It+%7C+Episode+1+%7C+Future+Curious&lang=en&timestamp=1796125021&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=3210" alt="AI Is Getting Out of Control, Here’s What We Can Do About It | Episode 1 | Future Curious" title="AI Is Getting Out of Control, Here’s What We Can Do About It | Episode 1 | Future Curious">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=zvyhE9IJUAI" target="_blank">
+      <a href="https://www.youtube.com/watch?v=MegMTB8k3gE" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=zvyhE9IJUAI&title=AI+started+here.+Can+this+college+survive+it%3F&lang=en&timestamp=1796061793&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=398">
-          <img src="https://ytcards.demolab.com/?id=zvyhE9IJUAI&title=AI+started+here.+Can+this+college+survive+it%3F&lang=en&timestamp=1796061793&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=398" alt="AI started here. Can this college survive it?" title="AI started here. Can this college survive it?">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=MegMTB8k3gE&title=People+Are+Using+AI+to+Analyze+Their+Dates.+Therapists+Are+Using+It+Too.&lang=en&timestamp=1796117821&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=266">
+          <img src="https://ytcards.demolab.com/?id=MegMTB8k3gE&title=People+Are+Using+AI+to+Analyze+Their+Dates.+Therapists+Are+Using+It+Too.&lang=en&timestamp=1796117821&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=266" alt="People Are Using AI to Analyze Their Dates. Therapists Are Using It Too." title="People Are Using AI to Analyze Their Dates. Therapists Are Using It Too.">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=dbjL-3A8U5Y" target="_blank">
+      <a href="https://www.youtube.com/watch?v=xxwqZNzCsQI" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=dbjL-3A8U5Y&title=Therapist+Reacts+to+TRUMP+UPSET+That+people+Won%27t+Stop+Calling+A.I.+Artificial+Intelligence%21&lang=en&timestamp=1796007793&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=235">
-          <img src="https://ytcards.demolab.com/?id=dbjL-3A8U5Y&title=Therapist+Reacts+to+TRUMP+UPSET+That+people+Won%27t+Stop+Calling+A.I.+Artificial+Intelligence%21&lang=en&timestamp=1796007793&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=235" alt="Therapist Reacts to TRUMP UPSET That people Won't Stop Calling A.I. Artificial Intelligence!" title="Therapist Reacts to TRUMP UPSET That people Won't Stop Calling A.I. Artificial Intelligence!">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=xxwqZNzCsQI&title=AI+out+of+control+++Why+Artificial+Intelligence+experts+are+sounding+the+alarm+DW+Documentary&lang=en&timestamp=1796182621&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=5898">
+          <img src="https://ytcards.demolab.com/?id=xxwqZNzCsQI&title=AI+out+of+control+++Why+Artificial+Intelligence+experts+are+sounding+the+alarm+DW+Documentary&lang=en&timestamp=1796182621&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=5898" alt="AI out of control   Why Artificial Intelligence experts are sounding the alarm DW Documentary" title="AI out of control   Why Artificial Intelligence experts are sounding the alarm DW Documentary">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=LwDDgeSQbkw" target="_blank">
+      <a href="https://www.youtube.com/watch?v=j04HOCQgRrA" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=LwDDgeSQbkw&title=AI+Expert+Stuart+Russell+Explains+Basics+Of+Artificial+Intelligence+and+AGI+%7C+HTLS+2026&lang=en&timestamp=1795986193&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=323">
-          <img src="https://ytcards.demolab.com/?id=LwDDgeSQbkw&title=AI+Expert+Stuart+Russell+Explains+Basics+Of+Artificial+Intelligence+and+AGI+%7C+HTLS+2026&lang=en&timestamp=1795986193&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=323" alt="AI Expert Stuart Russell Explains Basics Of Artificial Intelligence and AGI | HTLS 2026" title="AI Expert Stuart Russell Explains Basics Of Artificial Intelligence and AGI | HTLS 2026">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=j04HOCQgRrA&title=Can+You+Prove+What+Data+Your+AI+Is+Using%3F&lang=en&timestamp=1796128621&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=636">
+          <img src="https://ytcards.demolab.com/?id=j04HOCQgRrA&title=Can+You+Prove+What+Data+Your+AI+Is+Using%3F&lang=en&timestamp=1796128621&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=636" alt="Can You Prove What Data Your AI Is Using?" title="Can You Prove What Data Your AI Is Using?">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=VQSUiBmQkOY" target="_blank">
+      <a href="https://www.youtube.com/watch?v=pQtPwzUPWE8" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=VQSUiBmQkOY&title=Why+Scientists+Want+AI+to+Fear+Death+and+Why+That+Could+Backfire&lang=en&timestamp=1795986193&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=323">
-          <img src="https://ytcards.demolab.com/?id=VQSUiBmQkOY&title=Why+Scientists+Want+AI+to+Fear+Death+and+Why+That+Could+Backfire&lang=en&timestamp=1795986193&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=323" alt="Why Scientists Want AI to Fear Death and Why That Could Backfire" title="Why Scientists Want AI to Fear Death and Why That Could Backfire">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=pQtPwzUPWE8&title=Behind+the+lines+in+Britain%27s+new+AI+datacentres+battle+%7C+Anywhere+but+Westminster&lang=en&timestamp=1796132221&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=994">
+          <img src="https://ytcards.demolab.com/?id=pQtPwzUPWE8&title=Behind+the+lines+in+Britain%27s+new+AI+datacentres+battle+%7C+Anywhere+but+Westminster&lang=en&timestamp=1796132221&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=994" alt="Behind the lines in Britain's new AI datacentres battle | Anywhere but Westminster" title="Behind the lines in Britain's new AI datacentres battle | Anywhere but Westminster">
         </picture>
       </a>
     </td>
