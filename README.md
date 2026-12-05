@@ -707,56 +707,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=ivRHfOZ6soM" target="_blank">
+      <a href="https://www.youtube.com/watch?v=mjE5aI_2_HY" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=ivRHfOZ6soM&title=AI+Expert+WARNS%3A+%2290%25+Chance+This+Kills+Everybody%22&lang=en&timestamp=1796153821&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1157">
-          <img src="https://ytcards.demolab.com/?id=ivRHfOZ6soM&title=AI+Expert+WARNS%3A+%2290%25+Chance+This+Kills+Everybody%22&lang=en&timestamp=1796153821&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1157" alt="AI Expert WARNS: &quot;90% Chance This Kills Everybody&quot;" title="AI Expert WARNS: &quot;90% Chance This Kills Everybody&quot;">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=mjE5aI_2_HY&title=Can+new+principles+keep+the+world%E2%80%99s+AI+giants+in+check%3F&lang=en&timestamp=1796414627&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=452">
+          <img src="https://ytcards.demolab.com/?id=mjE5aI_2_HY&title=Can+new+principles+keep+the+world%E2%80%99s+AI+giants+in+check%3F&lang=en&timestamp=1796414627&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=452" alt="Can new principles keep the world’s AI giants in check?" title="Can new principles keep the world’s AI giants in check?">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=UllKnzhjBo4" target="_blank">
+      <a href="https://www.youtube.com/watch?v=XyJD123HOWg" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=UllKnzhjBo4&title=AI+Is+Getting+Out+of+Control%2C+Here%E2%80%99s+What+We+Can+Do+About+It+%7C+Episode+1+%7C+Future+Curious&lang=en&timestamp=1796125021&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=3210">
-          <img src="https://ytcards.demolab.com/?id=UllKnzhjBo4&title=AI+Is+Getting+Out+of+Control%2C+Here%E2%80%99s+What+We+Can+Do+About+It+%7C+Episode+1+%7C+Future+Curious&lang=en&timestamp=1796125021&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=3210" alt="AI Is Getting Out of Control, Here’s What We Can Do About It | Episode 1 | Future Curious" title="AI Is Getting Out of Control, Here’s What We Can Do About It | Episode 1 | Future Curious">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=XyJD123HOWg&title=This+director%27s+dystopian+sci-fi+film+is+AI-generated&lang=en&timestamp=1796403827&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=203">
+          <img src="https://ytcards.demolab.com/?id=XyJD123HOWg&title=This+director%27s+dystopian+sci-fi+film+is+AI-generated&lang=en&timestamp=1796403827&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=203" alt="This director's dystopian sci-fi film is AI-generated" title="This director's dystopian sci-fi film is AI-generated">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=MegMTB8k3gE" target="_blank">
+      <a href="https://www.youtube.com/watch?v=6r3_Q-voJdY" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=MegMTB8k3gE&title=People+Are+Using+AI+to+Analyze+Their+Dates.+Therapists+Are+Using+It+Too.&lang=en&timestamp=1796117821&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=266">
-          <img src="https://ytcards.demolab.com/?id=MegMTB8k3gE&title=People+Are+Using+AI+to+Analyze+Their+Dates.+Therapists+Are+Using+It+Too.&lang=en&timestamp=1796117821&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=266" alt="People Are Using AI to Analyze Their Dates. Therapists Are Using It Too." title="People Are Using AI to Analyze Their Dates. Therapists Are Using It Too.">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=6r3_Q-voJdY&title=How+2027+laws+are+targeting+artificial+intelligence&lang=en&timestamp=1796447027&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=136">
+          <img src="https://ytcards.demolab.com/?id=6r3_Q-voJdY&title=How+2027+laws+are+targeting+artificial+intelligence&lang=en&timestamp=1796447027&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=136" alt="How 2027 laws are targeting artificial intelligence" title="How 2027 laws are targeting artificial intelligence">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=xxwqZNzCsQI" target="_blank">
+      <a href="https://www.youtube.com/watch?v=ZWkoJ-f8VSw" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=xxwqZNzCsQI&title=AI+out+of+control+++Why+Artificial+Intelligence+experts+are+sounding+the+alarm+DW+Documentary&lang=en&timestamp=1796182621&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=5898">
-          <img src="https://ytcards.demolab.com/?id=xxwqZNzCsQI&title=AI+out+of+control+++Why+Artificial+Intelligence+experts+are+sounding+the+alarm+DW+Documentary&lang=en&timestamp=1796182621&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=5898" alt="AI out of control   Why Artificial Intelligence experts are sounding the alarm DW Documentary" title="AI out of control   Why Artificial Intelligence experts are sounding the alarm DW Documentary">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=ZWkoJ-f8VSw&title=Nvidia+CEO+Jensen+Huang+Grilled+by+Congress+%E2%80%94+Artificial+Intelligence%2C+China+and+National+Security&lang=en&timestamp=1796429027&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=763">
+          <img src="https://ytcards.demolab.com/?id=ZWkoJ-f8VSw&title=Nvidia+CEO+Jensen+Huang+Grilled+by+Congress+%E2%80%94+Artificial+Intelligence%2C+China+and+National+Security&lang=en&timestamp=1796429027&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=763" alt="Nvidia CEO Jensen Huang Grilled by Congress — Artificial Intelligence, China and National Security" title="Nvidia CEO Jensen Huang Grilled by Congress — Artificial Intelligence, China and National Security">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=j04HOCQgRrA" target="_blank">
+      <a href="https://www.youtube.com/watch?v=RT_B2XCyUaA" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=j04HOCQgRrA&title=Can+You+Prove+What+Data+Your+AI+Is+Using%3F&lang=en&timestamp=1796128621&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=636">
-          <img src="https://ytcards.demolab.com/?id=j04HOCQgRrA&title=Can+You+Prove+What+Data+Your+AI+Is+Using%3F&lang=en&timestamp=1796128621&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=636" alt="Can You Prove What Data Your AI Is Using?" title="Can You Prove What Data Your AI Is Using?">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=RT_B2XCyUaA&title=I+Asked+Emma+AI+If+Artificial+Intelligence+Could+CONTROL+Humanity%21&lang=en&timestamp=1796421827&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1122">
+          <img src="https://ytcards.demolab.com/?id=RT_B2XCyUaA&title=I+Asked+Emma+AI+If+Artificial+Intelligence+Could+CONTROL+Humanity%21&lang=en&timestamp=1796421827&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1122" alt="I Asked Emma AI If Artificial Intelligence Could CONTROL Humanity!" title="I Asked Emma AI If Artificial Intelligence Could CONTROL Humanity!">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=pQtPwzUPWE8" target="_blank">
+      <a href="https://www.youtube.com/watch?v=9aOYthrurvo" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=pQtPwzUPWE8&title=Behind+the+lines+in+Britain%27s+new+AI+datacentres+battle+%7C+Anywhere+but+Westminster&lang=en&timestamp=1796132221&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=994">
-          <img src="https://ytcards.demolab.com/?id=pQtPwzUPWE8&title=Behind+the+lines+in+Britain%27s+new+AI+datacentres+battle+%7C+Anywhere+but+Westminster&lang=en&timestamp=1796132221&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=994" alt="Behind the lines in Britain's new AI datacentres battle | Anywhere but Westminster" title="Behind the lines in Britain's new AI datacentres battle | Anywhere but Westminster">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=9aOYthrurvo&title=Big+tech+companies+issue+rare+joint+statement+sounding+the+alarm+on+AI+security&lang=en&timestamp=1796411027&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=308">
+          <img src="https://ytcards.demolab.com/?id=9aOYthrurvo&title=Big+tech+companies+issue+rare+joint+statement+sounding+the+alarm+on+AI+security&lang=en&timestamp=1796411027&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=308" alt="Big tech companies issue rare joint statement sounding the alarm on AI security" title="Big tech companies issue rare joint statement sounding the alarm on AI security">
         </picture>
       </a>
     </td>
