@@ -708,56 +708,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=mjE5aI_2_HY" target="_blank">
+      <a href="https://www.youtube.com/watch?v=4f1M99meWOo" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=mjE5aI_2_HY&title=Can+new+principles+keep+the+world%E2%80%99s+AI+giants+in+check%3F&lang=en&timestamp=1796414627&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=452">
-          <img src="https://ytcards.demolab.com/?id=mjE5aI_2_HY&title=Can+new+principles+keep+the+world%E2%80%99s+AI+giants+in+check%3F&lang=en&timestamp=1796414627&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=452" alt="Can new principles keep the world’s AI giants in check?" title="Can new principles keep the world’s AI giants in check?">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=4f1M99meWOo&title=Why+China+Thinks+Silicon+Valley+Got+AI+Backwards&lang=en&timestamp=1796432196&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1174">
+          <img src="https://ytcards.demolab.com/?id=4f1M99meWOo&title=Why+China+Thinks+Silicon+Valley+Got+AI+Backwards&lang=en&timestamp=1796432196&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1174" alt="Why China Thinks Silicon Valley Got AI Backwards" title="Why China Thinks Silicon Valley Got AI Backwards">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=XyJD123HOWg" target="_blank">
+      <a href="https://www.youtube.com/watch?v=-TxKyUq3WmU" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=XyJD123HOWg&title=This+director%27s+dystopian+sci-fi+film+is+AI-generated&lang=en&timestamp=1796403827&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=203">
-          <img src="https://ytcards.demolab.com/?id=XyJD123HOWg&title=This+director%27s+dystopian+sci-fi+film+is+AI-generated&lang=en&timestamp=1796403827&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=203" alt="This director's dystopian sci-fi film is AI-generated" title="This director's dystopian sci-fi film is AI-generated">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=-TxKyUq3WmU&title=Has+AI+%27broken+the+encryption%27+that+keeps+data+safe%3F++%7C+BBC+Newscast&lang=en&timestamp=1796410596&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1558">
+          <img src="https://ytcards.demolab.com/?id=-TxKyUq3WmU&title=Has+AI+%27broken+the+encryption%27+that+keeps+data+safe%3F++%7C+BBC+Newscast&lang=en&timestamp=1796410596&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1558" alt="Has AI 'broken the encryption' that keeps data safe?  | BBC Newscast" title="Has AI 'broken the encryption' that keeps data safe?  | BBC Newscast">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=6r3_Q-voJdY" target="_blank">
+      <a href="https://www.youtube.com/watch?v=jaSAiyH4pxQ" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=6r3_Q-voJdY&title=How+2027+laws+are+targeting+artificial+intelligence&lang=en&timestamp=1796447027&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=136">
-          <img src="https://ytcards.demolab.com/?id=6r3_Q-voJdY&title=How+2027+laws+are+targeting+artificial+intelligence&lang=en&timestamp=1796447027&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=136" alt="How 2027 laws are targeting artificial intelligence" title="How 2027 laws are targeting artificial intelligence">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=jaSAiyH4pxQ&title=King+Charles+reveals+ten+new+%27AI+safety+rules%27+%7C+9+News+Australia&lang=en&timestamp=1796457396&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=118">
+          <img src="https://ytcards.demolab.com/?id=jaSAiyH4pxQ&title=King+Charles+reveals+ten+new+%27AI+safety+rules%27+%7C+9+News+Australia&lang=en&timestamp=1796457396&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=118" alt="King Charles reveals ten new 'AI safety rules' | 9 News Australia" title="King Charles reveals ten new 'AI safety rules' | 9 News Australia">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
+      <a href="https://www.youtube.com/watch?v=GSJzMTa8XbY" target="_blank">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=GSJzMTa8XbY&title=AI+News%3A+Beautiful+New+ChatGPT+App%2C+Huge+Grok+Bot+Update%2C+and+Anthropic+Slows+Down&lang=en&timestamp=1796403396&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1778">
+          <img src="https://ytcards.demolab.com/?id=GSJzMTa8XbY&title=AI+News%3A+Beautiful+New+ChatGPT+App%2C+Huge+Grok+Bot+Update%2C+and+Anthropic+Slows+Down&lang=en&timestamp=1796403396&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1778" alt="AI News: Beautiful New ChatGPT App, Huge Grok Bot Update, and Anthropic Slows Down" title="AI News: Beautiful New ChatGPT App, Huge Grok Bot Update, and Anthropic Slows Down">
+        </picture>
+      </a>
+    </td>
+    <td valign="top">
+      <a href="https://www.youtube.com/watch?v=TjhOxpT9K8E" target="_blank">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=TjhOxpT9K8E&title=AI+Current+Affairs+2026+%7C+Science+and+Tech+2026+%7C+Artificial+Intelligence+2026+%7C+ssc+railway+exam&lang=en&timestamp=1796460996&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=2711">
+          <img src="https://ytcards.demolab.com/?id=TjhOxpT9K8E&title=AI+Current+Affairs+2026+%7C+Science+and+Tech+2026+%7C+Artificial+Intelligence+2026+%7C+ssc+railway+exam&lang=en&timestamp=1796460996&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=2711" alt="AI Current Affairs 2026 | Science and Tech 2026 | Artificial Intelligence 2026 | ssc railway exam" title="AI Current Affairs 2026 | Science and Tech 2026 | Artificial Intelligence 2026 | ssc railway exam">
+        </picture>
+      </a>
+    </td>
+    <td valign="top">
       <a href="https://www.youtube.com/watch?v=ZWkoJ-f8VSw" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=ZWkoJ-f8VSw&title=Nvidia+CEO+Jensen+Huang+Grilled+by+Congress+%E2%80%94+Artificial+Intelligence%2C+China+and+National+Security&lang=en&timestamp=1796429027&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=763">
-          <img src="https://ytcards.demolab.com/?id=ZWkoJ-f8VSw&title=Nvidia+CEO+Jensen+Huang+Grilled+by+Congress+%E2%80%94+Artificial+Intelligence%2C+China+and+National+Security&lang=en&timestamp=1796429027&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=763" alt="Nvidia CEO Jensen Huang Grilled by Congress — Artificial Intelligence, China and National Security" title="Nvidia CEO Jensen Huang Grilled by Congress — Artificial Intelligence, China and National Security">
-        </picture>
-      </a>
-    </td>
-    <td valign="top">
-      <a href="https://www.youtube.com/watch?v=RT_B2XCyUaA" target="_blank">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=RT_B2XCyUaA&title=I+Asked+Emma+AI+If+Artificial+Intelligence+Could+CONTROL+Humanity%21&lang=en&timestamp=1796421827&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1122">
-          <img src="https://ytcards.demolab.com/?id=RT_B2XCyUaA&title=I+Asked+Emma+AI+If+Artificial+Intelligence+Could+CONTROL+Humanity%21&lang=en&timestamp=1796421827&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1122" alt="I Asked Emma AI If Artificial Intelligence Could CONTROL Humanity!" title="I Asked Emma AI If Artificial Intelligence Could CONTROL Humanity!">
-        </picture>
-      </a>
-    </td>
-    <td valign="top">
-      <a href="https://www.youtube.com/watch?v=9aOYthrurvo" target="_blank">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=9aOYthrurvo&title=Big+tech+companies+issue+rare+joint+statement+sounding+the+alarm+on+AI+security&lang=en&timestamp=1796411027&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=308">
-          <img src="https://ytcards.demolab.com/?id=9aOYthrurvo&title=Big+tech+companies+issue+rare+joint+statement+sounding+the+alarm+on+AI+security&lang=en&timestamp=1796411027&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=308" alt="Big tech companies issue rare joint statement sounding the alarm on AI security" title="Big tech companies issue rare joint statement sounding the alarm on AI security">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=ZWkoJ-f8VSw&title=Nvidia+CEO+Jensen+Huang+Grilled+by+Congress+%E2%80%94+Artificial+Intelligence%2C+China+and+National+Security&lang=en&timestamp=1796428596&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=763">
+          <img src="https://ytcards.demolab.com/?id=ZWkoJ-f8VSw&title=Nvidia+CEO+Jensen+Huang+Grilled+by+Congress+%E2%80%94+Artificial+Intelligence%2C+China+and+National+Security&lang=en&timestamp=1796428596&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=763" alt="Nvidia CEO Jensen Huang Grilled by Congress — Artificial Intelligence, China and National Security" title="Nvidia CEO Jensen Huang Grilled by Congress — Artificial Intelligence, China and National Security">
         </picture>
       </a>
     </td>
