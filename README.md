@@ -712,30 +712,31 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
       <a href="https://www.youtube.com/watch?v=mj8bAWEsiHc" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=mj8bAWEsiHc&title=Why+one+AI+investor+fears+human+extinction+%27within+years%27+%7C+BBC+News&lang=en&timestamp=1796494490&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=700">
-          <img src="https://ytcards.demolab.com/?id=mj8bAWEsiHc&title=Why+one+AI+investor+fears+human+extinction+%27within+years%27+%7C+BBC+News&lang=en&timestamp=1796494490&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=700" alt="Why one AI investor fears human extinction 'within years' | BBC News" title="Why one AI investor fears human extinction 'within years' | BBC News">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=mj8bAWEsiHc&title=Why+one+AI+investor+fears+human+extinction+%27within+years%27+%7C+BBC+News&lang=en&timestamp=1796512111&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=700">
+          <img src="https://ytcards.demolab.com/?id=mj8bAWEsiHc&title=Why+one+AI+investor+fears+human+extinction+%27within+years%27+%7C+BBC+News&lang=en&timestamp=1796512111&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=700" alt="Why one AI investor fears human extinction 'within years' | BBC News" title="Why one AI investor fears human extinction 'within years' | BBC News">
         </picture>
       </a>
     </td>
     <td valign="top">
       <a href="https://www.youtube.com/watch?v=TLtVoMH6ZIY" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=TLtVoMH6ZIY&title=MI6+chief+warns+of+%E2%80%98potentially+catastrophic%E2%80%99+impact+of+AI&lang=en&timestamp=1796490890&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=862">
-          <img src="https://ytcards.demolab.com/?id=TLtVoMH6ZIY&title=MI6+chief+warns+of+%E2%80%98potentially+catastrophic%E2%80%99+impact+of+AI&lang=en&timestamp=1796490890&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=862" alt="MI6 chief warns of ‘potentially catastrophic’ impact of AI" title="MI6 chief warns of ‘potentially catastrophic’ impact of AI">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=TLtVoMH6ZIY&title=MI6+chief+warns+of+%E2%80%98potentially+catastrophic%E2%80%99+impact+of+AI&lang=en&timestamp=1796512111&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=862">
+          <img src="https://ytcards.demolab.com/?id=TLtVoMH6ZIY&title=MI6+chief+warns+of+%E2%80%98potentially+catastrophic%E2%80%99+impact+of+AI&lang=en&timestamp=1796512111&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=862" alt="MI6 chief warns of ‘potentially catastrophic’ impact of AI" title="MI6 chief warns of ‘potentially catastrophic’ impact of AI">
         </picture>
       </a>
     </td>
     <td valign="top">
       <a href="https://www.youtube.com/watch?v=9CX6Sx_Z3ow" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=9CX6Sx_Z3ow&title=Adam+Savage+Tried+Using+AI+in+His+Art.+Here+Are+His+Thoughts&lang=en&timestamp=1796487290&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=666">
-          <img src="https://ytcards.demolab.com/?id=9CX6Sx_Z3ow&title=Adam+Savage+Tried+Using+AI+in+His+Art.+Here+Are+His+Thoughts&lang=en&timestamp=1796487290&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=666" alt="Adam Savage Tried Using AI in His Art. Here Are His Thoughts" title="Adam Savage Tried Using AI in His Art. Here Are His Thoughts">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=9CX6Sx_Z3ow&title=Adam+Savage+Tried+Using+AI+in+His+Art.+Here+Are+His+Thoughts&lang=en&timestamp=1796512111&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=666">
+          <img src="https://ytcards.demolab.com/?id=9CX6Sx_Z3ow&title=Adam+Savage+Tried+Using+AI+in+His+Art.+Here+Are+His+Thoughts&lang=en&timestamp=1796512111&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=666" alt="Adam Savage Tried Using AI in His Art. Here Are His Thoughts" title="Adam Savage Tried Using AI in His Art. Here Are His Thoughts">
         </picture>
       </a>
     </td>
@@ -744,24 +745,24 @@
     <td valign="top">
       <a href="https://www.youtube.com/watch?v=NGz0narObNw" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=NGz0narObNw&title=If+an+AI+hack+targets+your+bank+account%2C+will+CDIC+or+insurance+protect+you%3F&lang=en&timestamp=1796487290&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=138">
-          <img src="https://ytcards.demolab.com/?id=NGz0narObNw&title=If+an+AI+hack+targets+your+bank+account%2C+will+CDIC+or+insurance+protect+you%3F&lang=en&timestamp=1796487290&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=138" alt="If an AI hack targets your bank account, will CDIC or insurance protect you?" title="If an AI hack targets your bank account, will CDIC or insurance protect you?">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=NGz0narObNw&title=If+an+AI+hack+targets+your+bank+account%2C+will+CDIC+or+insurance+protect+you%3F&lang=en&timestamp=1796512111&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=138">
+          <img src="https://ytcards.demolab.com/?id=NGz0narObNw&title=If+an+AI+hack+targets+your+bank+account%2C+will+CDIC+or+insurance+protect+you%3F&lang=en&timestamp=1796512111&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=138" alt="If an AI hack targets your bank account, will CDIC or insurance protect you?" title="If an AI hack targets your bank account, will CDIC or insurance protect you?">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=nyJrFWq7xy0" target="_blank">
+      <a href="https://www.youtube.com/watch?v=CpDHNgTQhT4" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=nyJrFWq7xy0&title=MI6+chief+warns+of+%27potentially+catastrophic%27+AI+risks+and+cyber+threats&lang=en&timestamp=1796548490&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=61">
-          <img src="https://ytcards.demolab.com/?id=nyJrFWq7xy0&title=MI6+chief+warns+of+%27potentially+catastrophic%27+AI+risks+and+cyber+threats&lang=en&timestamp=1796548490&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=61" alt="MI6 chief warns of 'potentially catastrophic' AI risks and cyber threats" title="MI6 chief warns of 'potentially catastrophic' AI risks and cyber threats">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=CpDHNgTQhT4&title=Does+AI+benefit+or+impact+patient+care%3F+%7C+This+Is+America&lang=en&timestamp=1796512111&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1586">
+          <img src="https://ytcards.demolab.com/?id=CpDHNgTQhT4&title=Does+AI+benefit+or+impact+patient+care%3F+%7C+This+Is+America&lang=en&timestamp=1796512111&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1586" alt="Does AI benefit or impact patient care? | This Is America" title="Does AI benefit or impact patient care? | This Is America">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=HObNbNKusfU" target="_blank">
+      <a href="https://www.youtube.com/watch?v=Pz7pl6d_1Do" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=HObNbNKusfU&title=Amazon+Just+Dropped+A+Free+AI.+Here%27s+How+To+Use+It+%28%2B12+AI+Updates%29&lang=en&timestamp=1796490890&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1130">
-          <img src="https://ytcards.demolab.com/?id=HObNbNKusfU&title=Amazon+Just+Dropped+A+Free+AI.+Here%27s+How+To+Use+It+%28%2B12+AI+Updates%29&lang=en&timestamp=1796490890&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1130" alt="Amazon Just Dropped A Free AI. Here's How To Use It (+12 AI Updates)" title="Amazon Just Dropped A Free AI. Here's How To Use It (+12 AI Updates)">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=Pz7pl6d_1Do&title=The+Next+10+Years+of+AI%2C+Year+By+Year&lang=en&timestamp=1796512111&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1874">
+          <img src="https://ytcards.demolab.com/?id=Pz7pl6d_1Do&title=The+Next+10+Years+of+AI%2C+Year+By+Year&lang=en&timestamp=1796512111&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1874" alt="The Next 10 Years of AI, Year By Year" title="The Next 10 Years of AI, Year By Year">
         </picture>
       </a>
     </td>
