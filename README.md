@@ -714,56 +714,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=ca_b8XTGU2E" target="_blank">
+      <a href="https://www.youtube.com/watch?v=N8CS3cuMDek" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=ca_b8XTGU2E&title=YEARENDER%3A+The+AI+Race+and+the+Global+Battle+to+Regulate+Artificial+Intelligence+in+2026&lang=en&timestamp=1796614009&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=481">
-          <img src="https://ytcards.demolab.com/?id=ca_b8XTGU2E&title=YEARENDER%3A+The+AI+Race+and+the+Global+Battle+to+Regulate+Artificial+Intelligence+in+2026&lang=en&timestamp=1796614009&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=481" alt="YEARENDER: The AI Race and the Global Battle to Regulate Artificial Intelligence in 2026" title="YEARENDER: The AI Race and the Global Battle to Regulate Artificial Intelligence in 2026">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=N8CS3cuMDek&title=EP%3A1+%E2%80%93+Understanding+AI%3A+How+Artificial+Intelligence+Works&lang=en&timestamp=1796650620&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=768">
+          <img src="https://ytcards.demolab.com/?id=N8CS3cuMDek&title=EP%3A1+%E2%80%93+Understanding+AI%3A+How+Artificial+Intelligence+Works&lang=en&timestamp=1796650620&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=768" alt="EP:1 – Understanding AI: How Artificial Intelligence Works" title="EP:1 – Understanding AI: How Artificial Intelligence Works">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=yfe68C-iZpc" target="_blank">
+      <a href="https://www.youtube.com/watch?v=G_4SQ9lW5Sk" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=yfe68C-iZpc&title=AI+in+Your+Future%3A+Will+AI+Change+Your+Career%3F+%7C+Emma+AI&lang=en&timestamp=1796581609&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1162">
-          <img src="https://ytcards.demolab.com/?id=yfe68C-iZpc&title=AI+in+Your+Future%3A+Will+AI+Change+Your+Career%3F+%7C+Emma+AI&lang=en&timestamp=1796581609&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1162" alt="AI in Your Future: Will AI Change Your Career? | Emma AI" title="AI in Your Future: Will AI Change Your Career? | Emma AI">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=G_4SQ9lW5Sk&title=Channel+Update+December+2026%3A+RAM+Prices%2C+AI%2C+Retro+%26+More%21&lang=en&timestamp=1796593020&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1178">
+          <img src="https://ytcards.demolab.com/?id=G_4SQ9lW5Sk&title=Channel+Update+December+2026%3A+RAM+Prices%2C+AI%2C+Retro+%26+More%21&lang=en&timestamp=1796593020&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1178" alt="Channel Update December 2026: RAM Prices, AI, Retro & More!" title="Channel Update December 2026: RAM Prices, AI, Retro & More!">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=jgS15Lx0aeM" target="_blank">
+      <a href="https://www.youtube.com/watch?v=GB_BtdCnAIE" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=jgS15Lx0aeM&title=Can+This+AI+Dating+App+Bring+Romance+Back+to+Real+Life%3F+%7C+Shark+Tank+US+%7C+Shark+Tank+Global&lang=en&timestamp=1796578009&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=588">
-          <img src="https://ytcards.demolab.com/?id=jgS15Lx0aeM&title=Can+This+AI+Dating+App+Bring+Romance+Back+to+Real+Life%3F+%7C+Shark+Tank+US+%7C+Shark+Tank+Global&lang=en&timestamp=1796578009&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=588" alt="Can This AI Dating App Bring Romance Back to Real Life? | Shark Tank US | Shark Tank Global" title="Can This AI Dating App Bring Romance Back to Real Life? | Shark Tank US | Shark Tank Global">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=GB_BtdCnAIE&title=Local+AI+Hardware+%26+Models+for+Every+Budget+-+Full+Guide&lang=en&timestamp=1796593020&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1180">
+          <img src="https://ytcards.demolab.com/?id=GB_BtdCnAIE&title=Local+AI+Hardware+%26+Models+for+Every+Budget+-+Full+Guide&lang=en&timestamp=1796593020&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1180" alt="Local AI Hardware & Models for Every Budget - Full Guide" title="Local AI Hardware & Models for Every Budget - Full Guide">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
+      <a href="https://www.youtube.com/watch?v=ca_b8XTGU2E" target="_blank">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=ca_b8XTGU2E&title=YEARENDER%3A+The+AI+Race+and+the+Global+Battle+to+Regulate+Artificial+Intelligence+in+2026&lang=en&timestamp=1796611020&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=481">
+          <img src="https://ytcards.demolab.com/?id=ca_b8XTGU2E&title=YEARENDER%3A+The+AI+Race+and+the+Global+Battle+to+Regulate+Artificial+Intelligence+in+2026&lang=en&timestamp=1796611020&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=481" alt="YEARENDER: The AI Race and the Global Battle to Regulate Artificial Intelligence in 2026" title="YEARENDER: The AI Race and the Global Battle to Regulate Artificial Intelligence in 2026">
+        </picture>
+      </a>
+    </td>
+    <td valign="top">
+      <a href="https://www.youtube.com/watch?v=vxqLdcn_qWE" target="_blank">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=vxqLdcn_qWE&title=What+does+winning+the+AI+race+against+China+actually+mean%3F&lang=en&timestamp=1796593020&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=910">
+          <img src="https://ytcards.demolab.com/?id=vxqLdcn_qWE&title=What+does+winning+the+AI+race+against+China+actually+mean%3F&lang=en&timestamp=1796593020&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=910" alt="What does winning the AI race against China actually mean?" title="What does winning the AI race against China actually mean?">
+        </picture>
+      </a>
+    </td>
+    <td valign="top">
       <a href="https://www.youtube.com/watch?v=SrZhxPL-gHM" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=SrZhxPL-gHM&title=Understanding+AI+Agents%3A+The+Next+Evolution+of+AI&lang=en&timestamp=1796621209&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1347">
-          <img src="https://ytcards.demolab.com/?id=SrZhxPL-gHM&title=Understanding+AI+Agents%3A+The+Next+Evolution+of+AI&lang=en&timestamp=1796621209&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1347" alt="Understanding AI Agents: The Next Evolution of AI" title="Understanding AI Agents: The Next Evolution of AI">
-        </picture>
-      </a>
-    </td>
-    <td valign="top">
-      <a href="https://www.youtube.com/watch?v=_fCIMeOqYwc" target="_blank">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=_fCIMeOqYwc&title=The+AI+Revolution%3A+How+Artificial+Intelligence+Changed+the+World&lang=en&timestamp=1796581609&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=746">
-          <img src="https://ytcards.demolab.com/?id=_fCIMeOqYwc&title=The+AI+Revolution%3A+How+Artificial+Intelligence+Changed+the+World&lang=en&timestamp=1796581609&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=746" alt="The AI Revolution: How Artificial Intelligence Changed the World" title="The AI Revolution: How Artificial Intelligence Changed the World">
-        </picture>
-      </a>
-    </td>
-    <td valign="top">
-      <a href="https://www.youtube.com/watch?v=P4FNZNYs4v0" target="_blank">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=P4FNZNYs4v0&title=When+AI+Outthinks+Us%3A+Scott+Aaronson+on+Complexity%2C+Cryptography%2C+and+Being+Human+-+Abridged&lang=en&timestamp=1796574409&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=2125">
-          <img src="https://ytcards.demolab.com/?id=P4FNZNYs4v0&title=When+AI+Outthinks+Us%3A+Scott+Aaronson+on+Complexity%2C+Cryptography%2C+and+Being+Human+-+Abridged&lang=en&timestamp=1796574409&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=2125" alt="When AI Outthinks Us: Scott Aaronson on Complexity, Cryptography, and Being Human - Abridged" title="When AI Outthinks Us: Scott Aaronson on Complexity, Cryptography, and Being Human - Abridged">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=SrZhxPL-gHM&title=Understanding+AI+Agents%3A+The+Next+Evolution+of+AI&lang=en&timestamp=1796621820&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1347">
+          <img src="https://ytcards.demolab.com/?id=SrZhxPL-gHM&title=Understanding+AI+Agents%3A+The+Next+Evolution+of+AI&lang=en&timestamp=1796621820&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1347" alt="Understanding AI Agents: The Next Evolution of AI" title="Understanding AI Agents: The Next Evolution of AI">
         </picture>
       </a>
     </td>
