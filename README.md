@@ -713,56 +713,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=mj8bAWEsiHc" target="_blank">
+      <a href="https://www.youtube.com/watch?v=ca_b8XTGU2E" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=mj8bAWEsiHc&title=Why+one+AI+investor+fears+human+extinction+%27within+years%27+%7C+BBC+News&lang=en&timestamp=1796512111&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=700">
-          <img src="https://ytcards.demolab.com/?id=mj8bAWEsiHc&title=Why+one+AI+investor+fears+human+extinction+%27within+years%27+%7C+BBC+News&lang=en&timestamp=1796512111&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=700" alt="Why one AI investor fears human extinction 'within years' | BBC News" title="Why one AI investor fears human extinction 'within years' | BBC News">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=ca_b8XTGU2E&title=YEARENDER%3A+The+AI+Race+and+the+Global+Battle+to+Regulate+Artificial+Intelligence+in+2026&lang=en&timestamp=1796614009&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=481">
+          <img src="https://ytcards.demolab.com/?id=ca_b8XTGU2E&title=YEARENDER%3A+The+AI+Race+and+the+Global+Battle+to+Regulate+Artificial+Intelligence+in+2026&lang=en&timestamp=1796614009&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=481" alt="YEARENDER: The AI Race and the Global Battle to Regulate Artificial Intelligence in 2026" title="YEARENDER: The AI Race and the Global Battle to Regulate Artificial Intelligence in 2026">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=TLtVoMH6ZIY" target="_blank">
+      <a href="https://www.youtube.com/watch?v=yfe68C-iZpc" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=TLtVoMH6ZIY&title=MI6+chief+warns+of+%E2%80%98potentially+catastrophic%E2%80%99+impact+of+AI&lang=en&timestamp=1796512111&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=862">
-          <img src="https://ytcards.demolab.com/?id=TLtVoMH6ZIY&title=MI6+chief+warns+of+%E2%80%98potentially+catastrophic%E2%80%99+impact+of+AI&lang=en&timestamp=1796512111&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=862" alt="MI6 chief warns of ‘potentially catastrophic’ impact of AI" title="MI6 chief warns of ‘potentially catastrophic’ impact of AI">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=yfe68C-iZpc&title=AI+in+Your+Future%3A+Will+AI+Change+Your+Career%3F+%7C+Emma+AI&lang=en&timestamp=1796581609&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1162">
+          <img src="https://ytcards.demolab.com/?id=yfe68C-iZpc&title=AI+in+Your+Future%3A+Will+AI+Change+Your+Career%3F+%7C+Emma+AI&lang=en&timestamp=1796581609&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1162" alt="AI in Your Future: Will AI Change Your Career? | Emma AI" title="AI in Your Future: Will AI Change Your Career? | Emma AI">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=9CX6Sx_Z3ow" target="_blank">
+      <a href="https://www.youtube.com/watch?v=jgS15Lx0aeM" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=9CX6Sx_Z3ow&title=Adam+Savage+Tried+Using+AI+in+His+Art.+Here+Are+His+Thoughts&lang=en&timestamp=1796512111&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=666">
-          <img src="https://ytcards.demolab.com/?id=9CX6Sx_Z3ow&title=Adam+Savage+Tried+Using+AI+in+His+Art.+Here+Are+His+Thoughts&lang=en&timestamp=1796512111&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=666" alt="Adam Savage Tried Using AI in His Art. Here Are His Thoughts" title="Adam Savage Tried Using AI in His Art. Here Are His Thoughts">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=jgS15Lx0aeM&title=Can+This+AI+Dating+App+Bring+Romance+Back+to+Real+Life%3F+%7C+Shark+Tank+US+%7C+Shark+Tank+Global&lang=en&timestamp=1796578009&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=588">
+          <img src="https://ytcards.demolab.com/?id=jgS15Lx0aeM&title=Can+This+AI+Dating+App+Bring+Romance+Back+to+Real+Life%3F+%7C+Shark+Tank+US+%7C+Shark+Tank+Global&lang=en&timestamp=1796578009&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=588" alt="Can This AI Dating App Bring Romance Back to Real Life? | Shark Tank US | Shark Tank Global" title="Can This AI Dating App Bring Romance Back to Real Life? | Shark Tank US | Shark Tank Global">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=NGz0narObNw" target="_blank">
+      <a href="https://www.youtube.com/watch?v=SrZhxPL-gHM" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=NGz0narObNw&title=If+an+AI+hack+targets+your+bank+account%2C+will+CDIC+or+insurance+protect+you%3F&lang=en&timestamp=1796512111&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=138">
-          <img src="https://ytcards.demolab.com/?id=NGz0narObNw&title=If+an+AI+hack+targets+your+bank+account%2C+will+CDIC+or+insurance+protect+you%3F&lang=en&timestamp=1796512111&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=138" alt="If an AI hack targets your bank account, will CDIC or insurance protect you?" title="If an AI hack targets your bank account, will CDIC or insurance protect you?">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=SrZhxPL-gHM&title=Understanding+AI+Agents%3A+The+Next+Evolution+of+AI&lang=en&timestamp=1796621209&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1347">
+          <img src="https://ytcards.demolab.com/?id=SrZhxPL-gHM&title=Understanding+AI+Agents%3A+The+Next+Evolution+of+AI&lang=en&timestamp=1796621209&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1347" alt="Understanding AI Agents: The Next Evolution of AI" title="Understanding AI Agents: The Next Evolution of AI">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=CpDHNgTQhT4" target="_blank">
+      <a href="https://www.youtube.com/watch?v=_fCIMeOqYwc" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=CpDHNgTQhT4&title=Does+AI+benefit+or+impact+patient+care%3F+%7C+This+Is+America&lang=en&timestamp=1796512111&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1586">
-          <img src="https://ytcards.demolab.com/?id=CpDHNgTQhT4&title=Does+AI+benefit+or+impact+patient+care%3F+%7C+This+Is+America&lang=en&timestamp=1796512111&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1586" alt="Does AI benefit or impact patient care? | This Is America" title="Does AI benefit or impact patient care? | This Is America">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=_fCIMeOqYwc&title=The+AI+Revolution%3A+How+Artificial+Intelligence+Changed+the+World&lang=en&timestamp=1796581609&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=746">
+          <img src="https://ytcards.demolab.com/?id=_fCIMeOqYwc&title=The+AI+Revolution%3A+How+Artificial+Intelligence+Changed+the+World&lang=en&timestamp=1796581609&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=746" alt="The AI Revolution: How Artificial Intelligence Changed the World" title="The AI Revolution: How Artificial Intelligence Changed the World">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=Pz7pl6d_1Do" target="_blank">
+      <a href="https://www.youtube.com/watch?v=P4FNZNYs4v0" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=Pz7pl6d_1Do&title=The+Next+10+Years+of+AI%2C+Year+By+Year&lang=en&timestamp=1796512111&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1874">
-          <img src="https://ytcards.demolab.com/?id=Pz7pl6d_1Do&title=The+Next+10+Years+of+AI%2C+Year+By+Year&lang=en&timestamp=1796512111&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1874" alt="The Next 10 Years of AI, Year By Year" title="The Next 10 Years of AI, Year By Year">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=P4FNZNYs4v0&title=When+AI+Outthinks+Us%3A+Scott+Aaronson+on+Complexity%2C+Cryptography%2C+and+Being+Human+-+Abridged&lang=en&timestamp=1796574409&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=2125">
+          <img src="https://ytcards.demolab.com/?id=P4FNZNYs4v0&title=When+AI+Outthinks+Us%3A+Scott+Aaronson+on+Complexity%2C+Cryptography%2C+and+Being+Human+-+Abridged&lang=en&timestamp=1796574409&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=2125" alt="When AI Outthinks Us: Scott Aaronson on Complexity, Cryptography, and Being Human - Abridged" title="When AI Outthinks Us: Scott Aaronson on Complexity, Cryptography, and Being Human - Abridged">
         </picture>
       </a>
     </td>
