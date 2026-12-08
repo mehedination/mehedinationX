@@ -715,56 +715,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=N8CS3cuMDek" target="_blank">
+      <a href="https://www.youtube.com/watch?v=196oOAAfduM" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=N8CS3cuMDek&title=EP%3A1+%E2%80%93+Understanding+AI%3A+How+Artificial+Intelligence+Works&lang=en&timestamp=1796650620&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=768">
-          <img src="https://ytcards.demolab.com/?id=N8CS3cuMDek&title=EP%3A1+%E2%80%93+Understanding+AI%3A+How+Artificial+Intelligence+Works&lang=en&timestamp=1796650620&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=768" alt="EP:1 – Understanding AI: How Artificial Intelligence Works" title="EP:1 – Understanding AI: How Artificial Intelligence Works">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=196oOAAfduM&title=Anthropic+investor+expects+human+extinction+%27in+the+next+few+years%27&lang=en&timestamp=1796674172&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=647">
+          <img src="https://ytcards.demolab.com/?id=196oOAAfduM&title=Anthropic+investor+expects+human+extinction+%27in+the+next+few+years%27&lang=en&timestamp=1796674172&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=647" alt="Anthropic investor expects human extinction 'in the next few years'" title="Anthropic investor expects human extinction 'in the next few years'">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=G_4SQ9lW5Sk" target="_blank">
+      <a href="https://www.youtube.com/watch?v=jLJCqIy_Bvo" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=G_4SQ9lW5Sk&title=Channel+Update+December+2026%3A+RAM+Prices%2C+AI%2C+Retro+%26+More%21&lang=en&timestamp=1796593020&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1178">
-          <img src="https://ytcards.demolab.com/?id=G_4SQ9lW5Sk&title=Channel+Update+December+2026%3A+RAM+Prices%2C+AI%2C+Retro+%26+More%21&lang=en&timestamp=1796593020&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1178" alt="Channel Update December 2026: RAM Prices, AI, Retro & More!" title="Channel Update December 2026: RAM Prices, AI, Retro & More!">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=jLJCqIy_Bvo&title=Did+Artificial+Intelligence+Crack+the+Password%3F&lang=en&timestamp=1796749772&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=3205">
+          <img src="https://ytcards.demolab.com/?id=jLJCqIy_Bvo&title=Did+Artificial+Intelligence+Crack+the+Password%3F&lang=en&timestamp=1796749772&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=3205" alt="Did Artificial Intelligence Crack the Password?" title="Did Artificial Intelligence Crack the Password?">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=GB_BtdCnAIE" target="_blank">
+      <a href="https://www.youtube.com/watch?v=HKsATNCRN2E" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=GB_BtdCnAIE&title=Local+AI+Hardware+%26+Models+for+Every+Budget+-+Full+Guide&lang=en&timestamp=1796593020&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1180">
-          <img src="https://ytcards.demolab.com/?id=GB_BtdCnAIE&title=Local+AI+Hardware+%26+Models+for+Every+Budget+-+Full+Guide&lang=en&timestamp=1796593020&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1180" alt="Local AI Hardware & Models for Every Budget - Full Guide" title="Local AI Hardware & Models for Every Budget - Full Guide">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=HKsATNCRN2E&title=AI+in+Data+Analysis%3A+How+Artificial+Intelligence+Is+Changing+Everything%21&lang=en&timestamp=1796731772&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=5595">
+          <img src="https://ytcards.demolab.com/?id=HKsATNCRN2E&title=AI+in+Data+Analysis%3A+How+Artificial+Intelligence+Is+Changing+Everything%21&lang=en&timestamp=1796731772&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=5595" alt="AI in Data Analysis: How Artificial Intelligence Is Changing Everything!" title="AI in Data Analysis: How Artificial Intelligence Is Changing Everything!">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=ca_b8XTGU2E" target="_blank">
+      <a href="https://www.youtube.com/watch?v=KGltoKdWSic" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=ca_b8XTGU2E&title=YEARENDER%3A+The+AI+Race+and+the+Global+Battle+to+Regulate+Artificial+Intelligence+in+2026&lang=en&timestamp=1796611020&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=481">
-          <img src="https://ytcards.demolab.com/?id=ca_b8XTGU2E&title=YEARENDER%3A+The+AI+Race+and+the+Global+Battle+to+Regulate+Artificial+Intelligence+in+2026&lang=en&timestamp=1796611020&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=481" alt="YEARENDER: The AI Race and the Global Battle to Regulate Artificial Intelligence in 2026" title="YEARENDER: The AI Race and the Global Battle to Regulate Artificial Intelligence in 2026">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=KGltoKdWSic&title=This+AI+Researcher+Just+Got+a+LOT+More+Worried%E2%80%A6&lang=en&timestamp=1796674172&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1254">
+          <img src="https://ytcards.demolab.com/?id=KGltoKdWSic&title=This+AI+Researcher+Just+Got+a+LOT+More+Worried%E2%80%A6&lang=en&timestamp=1796674172&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1254" alt="This AI Researcher Just Got a LOT More Worried…" title="This AI Researcher Just Got a LOT More Worried…">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=vxqLdcn_qWE" target="_blank">
+      <a href="https://www.youtube.com/watch?v=tgGW0Gwen-E" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=vxqLdcn_qWE&title=What+does+winning+the+AI+race+against+China+actually+mean%3F&lang=en&timestamp=1796593020&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=910">
-          <img src="https://ytcards.demolab.com/?id=vxqLdcn_qWE&title=What+does+winning+the+AI+race+against+China+actually+mean%3F&lang=en&timestamp=1796593020&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=910" alt="What does winning the AI race against China actually mean?" title="What does winning the AI race against China actually mean?">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=tgGW0Gwen-E&title=Has+AI+Cracked+Encryption%3F+%7C+World+Science+Festival&lang=en&timestamp=1796677772&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=647">
+          <img src="https://ytcards.demolab.com/?id=tgGW0Gwen-E&title=Has+AI+Cracked+Encryption%3F+%7C+World+Science+Festival&lang=en&timestamp=1796677772&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=647" alt="Has AI Cracked Encryption? | World Science Festival" title="Has AI Cracked Encryption? | World Science Festival">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=SrZhxPL-gHM" target="_blank">
+      <a href="https://www.youtube.com/watch?v=KDmd1L5YBX0" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=SrZhxPL-gHM&title=Understanding+AI+Agents%3A+The+Next+Evolution+of+AI&lang=en&timestamp=1796621820&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1347">
-          <img src="https://ytcards.demolab.com/?id=SrZhxPL-gHM&title=Understanding+AI+Agents%3A+The+Next+Evolution+of+AI&lang=en&timestamp=1796621820&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1347" alt="Understanding AI Agents: The Next Evolution of AI" title="Understanding AI Agents: The Next Evolution of AI">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=KDmd1L5YBX0&title=%E2%80%98Expect+More+Waffle%E2%80%99+From+Sam+Altman%3A+He%E2%80%99s+Only+Trying+To+Sell+%E2%80%98Sizzle%E2%80%99+AI+%7C+Will+Guyatt&lang=en&timestamp=1796674172&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=508">
+          <img src="https://ytcards.demolab.com/?id=KDmd1L5YBX0&title=%E2%80%98Expect+More+Waffle%E2%80%99+From+Sam+Altman%3A+He%E2%80%99s+Only+Trying+To+Sell+%E2%80%98Sizzle%E2%80%99+AI+%7C+Will+Guyatt&lang=en&timestamp=1796674172&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=508" alt="‘Expect More Waffle’ From Sam Altman: He’s Only Trying To Sell ‘Sizzle’ AI | Will Guyatt" title="‘Expect More Waffle’ From Sam Altman: He’s Only Trying To Sell ‘Sizzle’ AI | Will Guyatt">
         </picture>
       </a>
     </td>
