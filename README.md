@@ -716,56 +716,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=196oOAAfduM" target="_blank">
+      <a href="https://www.youtube.com/watch?v=ReNp2URKqX8" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=196oOAAfduM&title=Anthropic+investor+expects+human+extinction+%27in+the+next+few+years%27&lang=en&timestamp=1796674172&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=647">
-          <img src="https://ytcards.demolab.com/?id=196oOAAfduM&title=Anthropic+investor+expects+human+extinction+%27in+the+next+few+years%27&lang=en&timestamp=1796674172&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=647" alt="Anthropic investor expects human extinction 'in the next few years'" title="Anthropic investor expects human extinction 'in the next few years'">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=ReNp2URKqX8&title=Microsoft+warns+against+AI&lang=en&timestamp=1796768652&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=26">
+          <img src="https://ytcards.demolab.com/?id=ReNp2URKqX8&title=Microsoft+warns+against+AI&lang=en&timestamp=1796768652&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=26" alt="Microsoft warns against AI" title="Microsoft warns against AI">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=jLJCqIy_Bvo" target="_blank">
+      <a href="https://www.youtube.com/watch?v=tgyAx87JkVU" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=jLJCqIy_Bvo&title=Did+Artificial+Intelligence+Crack+the+Password%3F&lang=en&timestamp=1796749772&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=3205">
-          <img src="https://ytcards.demolab.com/?id=jLJCqIy_Bvo&title=Did+Artificial+Intelligence+Crack+the+Password%3F&lang=en&timestamp=1796749772&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=3205" alt="Did Artificial Intelligence Crack the Password?" title="Did Artificial Intelligence Crack the Password?">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=tgyAx87JkVU&title=Are+we+still+shaping+AI%2C+or+is+it+shaping+us%3F+%7C+Al+Jazeera+Reels&lang=en&timestamp=1796754252&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1501">
+          <img src="https://ytcards.demolab.com/?id=tgyAx87JkVU&title=Are+we+still+shaping+AI%2C+or+is+it+shaping+us%3F+%7C+Al+Jazeera+Reels&lang=en&timestamp=1796754252&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1501" alt="Are we still shaping AI, or is it shaping us? | Al Jazeera Reels" title="Are we still shaping AI, or is it shaping us? | Al Jazeera Reels">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=HKsATNCRN2E" target="_blank">
+      <a href="https://www.youtube.com/watch?v=KQTZVuQZ-fU" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=HKsATNCRN2E&title=AI+in+Data+Analysis%3A+How+Artificial+Intelligence+Is+Changing+Everything%21&lang=en&timestamp=1796731772&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=5595">
-          <img src="https://ytcards.demolab.com/?id=HKsATNCRN2E&title=AI+in+Data+Analysis%3A+How+Artificial+Intelligence+Is+Changing+Everything%21&lang=en&timestamp=1796731772&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=5595" alt="AI in Data Analysis: How Artificial Intelligence Is Changing Everything!" title="AI in Data Analysis: How Artificial Intelligence Is Changing Everything!">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=KQTZVuQZ-fU&title=Microsoft+president%27s+AI+warning+%26+other+top+stories+%7C+Dec.+8&lang=en&timestamp=1796754252&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1481">
+          <img src="https://ytcards.demolab.com/?id=KQTZVuQZ-fU&title=Microsoft+president%27s+AI+warning+%26+other+top+stories+%7C+Dec.+8&lang=en&timestamp=1796754252&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1481" alt="Microsoft president's AI warning & other top stories | Dec. 8" title="Microsoft president's AI warning & other top stories | Dec. 8">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=KGltoKdWSic" target="_blank">
+      <a href="https://www.youtube.com/watch?v=Vt_CZ2Qus9I" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=KGltoKdWSic&title=This+AI+Researcher+Just+Got+a+LOT+More+Worried%E2%80%A6&lang=en&timestamp=1796674172&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1254">
-          <img src="https://ytcards.demolab.com/?id=KGltoKdWSic&title=This+AI+Researcher+Just+Got+a+LOT+More+Worried%E2%80%A6&lang=en&timestamp=1796674172&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1254" alt="This AI Researcher Just Got a LOT More Worried…" title="This AI Researcher Just Got a LOT More Worried…">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=Vt_CZ2Qus9I&title=AI+agents+communicating+in+a+language+we+don%E2%80%99t+understand%3A+Microsoft&lang=en&timestamp=1796786652&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=537">
+          <img src="https://ytcards.demolab.com/?id=Vt_CZ2Qus9I&title=AI+agents+communicating+in+a+language+we+don%E2%80%99t+understand%3A+Microsoft&lang=en&timestamp=1796786652&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=537" alt="AI agents communicating in a language we don’t understand: Microsoft" title="AI agents communicating in a language we don’t understand: Microsoft">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=tgGW0Gwen-E" target="_blank">
+      <a href="https://www.youtube.com/watch?v=5pt5E1hhI38" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=tgGW0Gwen-E&title=Has+AI+Cracked+Encryption%3F+%7C+World+Science+Festival&lang=en&timestamp=1796677772&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=647">
-          <img src="https://ytcards.demolab.com/?id=tgGW0Gwen-E&title=Has+AI+Cracked+Encryption%3F+%7C+World+Science+Festival&lang=en&timestamp=1796677772&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=647" alt="Has AI Cracked Encryption? | World Science Festival" title="Has AI Cracked Encryption? | World Science Festival">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=5pt5E1hhI38&title=Microsoft+urges+Congress+to+regulate+artificial+intelligence+in+2027&lang=en&timestamp=1796772252&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=30">
+          <img src="https://ytcards.demolab.com/?id=5pt5E1hhI38&title=Microsoft+urges+Congress+to+regulate+artificial+intelligence+in+2027&lang=en&timestamp=1796772252&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=30" alt="Microsoft urges Congress to regulate artificial intelligence in 2027" title="Microsoft urges Congress to regulate artificial intelligence in 2027">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=KDmd1L5YBX0" target="_blank">
+      <a href="https://www.youtube.com/watch?v=8meyMLrW4Xc" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=KDmd1L5YBX0&title=%E2%80%98Expect+More+Waffle%E2%80%99+From+Sam+Altman%3A+He%E2%80%99s+Only+Trying+To+Sell+%E2%80%98Sizzle%E2%80%99+AI+%7C+Will+Guyatt&lang=en&timestamp=1796674172&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=508">
-          <img src="https://ytcards.demolab.com/?id=KDmd1L5YBX0&title=%E2%80%98Expect+More+Waffle%E2%80%99+From+Sam+Altman%3A+He%E2%80%99s+Only+Trying+To+Sell+%E2%80%98Sizzle%E2%80%99+AI+%7C+Will+Guyatt&lang=en&timestamp=1796674172&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=508" alt="‘Expect More Waffle’ From Sam Altman: He’s Only Trying To Sell ‘Sizzle’ AI | Will Guyatt" title="‘Expect More Waffle’ From Sam Altman: He’s Only Trying To Sell ‘Sizzle’ AI | Will Guyatt">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=8meyMLrW4Xc&title=The+Next+10+Years+of+AI%2C+Year+By+Year&lang=en&timestamp=1796743452&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1164">
+          <img src="https://ytcards.demolab.com/?id=8meyMLrW4Xc&title=The+Next+10+Years+of+AI%2C+Year+By+Year&lang=en&timestamp=1796743452&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1164" alt="The Next 10 Years of AI, Year By Year" title="The Next 10 Years of AI, Year By Year">
         </picture>
       </a>
     </td>
