@@ -718,56 +718,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=_VIByOLkIro" target="_blank">
+      <a href="https://www.youtube.com/watch?v=X1XT01528Ks" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=_VIByOLkIro&title=How+is+artificial+intelligence+impacting+journalism%3F&lang=en&timestamp=1796761401&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1624">
-          <img src="https://ytcards.demolab.com/?id=_VIByOLkIro&title=How+is+artificial+intelligence+impacting+journalism%3F&lang=en&timestamp=1796761401&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1624" alt="How is artificial intelligence impacting journalism?" title="How is artificial intelligence impacting journalism?">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=X1XT01528Ks&title=Bridging+AI+and+Ophthalmology%3A+2nd+Edition%2F+American+Eye+Care+Center+and+IAIOS+2026+Session+1&lang=en&timestamp=1797089943&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=7716">
+          <img src="https://ytcards.demolab.com/?id=X1XT01528Ks&title=Bridging+AI+and+Ophthalmology%3A+2nd+Edition%2F+American+Eye+Care+Center+and+IAIOS+2026+Session+1&lang=en&timestamp=1797089943&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=7716" alt="Bridging AI and Ophthalmology: 2nd Edition/ American Eye Care Center and IAIOS 2026 Session 1" title="Bridging AI and Ophthalmology: 2nd Edition/ American Eye Care Center and IAIOS 2026 Session 1">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=cviYX4MYPKA" target="_blank">
+      <a href="https://www.youtube.com/watch?v=vZG5lOBbGAY" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=cviYX4MYPKA&title=%E2%80%98Neuralese%E2%80%99%3A+Expert+unpacks+secret+AI+bot+language+we+can%E2%80%99t+understand&lang=en&timestamp=1796840601&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=971">
-          <img src="https://ytcards.demolab.com/?id=cviYX4MYPKA&title=%E2%80%98Neuralese%E2%80%99%3A+Expert+unpacks+secret+AI+bot+language+we+can%E2%80%99t+understand&lang=en&timestamp=1796840601&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=971" alt="‘Neuralese’: Expert unpacks secret AI bot language we can’t understand" title="‘Neuralese’: Expert unpacks secret AI bot language we can’t understand">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=vZG5lOBbGAY&title=NORA+AI%3A+SKEPTICAL+%26+PRAGMATIC+TAKE+ON+THE+THEORY%3A+ANCIENT+ARTIFICIAL+INTELLIGENCE+IS+WAKING+UP&lang=en&timestamp=1797100743&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=300">
+          <img src="https://ytcards.demolab.com/?id=vZG5lOBbGAY&title=NORA+AI%3A+SKEPTICAL+%26+PRAGMATIC+TAKE+ON+THE+THEORY%3A+ANCIENT+ARTIFICIAL+INTELLIGENCE+IS+WAKING+UP&lang=en&timestamp=1797100743&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=300" alt="NORA AI: SKEPTICAL & PRAGMATIC TAKE ON THE THEORY: ANCIENT ARTIFICIAL INTELLIGENCE IS WAKING UP" title="NORA AI: SKEPTICAL & PRAGMATIC TAKE ON THE THEORY: ANCIENT ARTIFICIAL INTELLIGENCE IS WAKING UP">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=4s2ZsaABUlY" target="_blank">
+      <a href="https://www.youtube.com/watch?v=0HdEFz4fGPw" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=4s2ZsaABUlY&title=Expert+explains+draw+for+tech+bros+to+attend+King+Charles%27+artificial+intelligence+meeting+in+London&lang=en&timestamp=1796837001&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=173">
-          <img src="https://ytcards.demolab.com/?id=4s2ZsaABUlY&title=Expert+explains+draw+for+tech+bros+to+attend+King+Charles%27+artificial+intelligence+meeting+in+London&lang=en&timestamp=1796837001&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=173" alt="Expert explains draw for tech bros to attend King Charles' artificial intelligence meeting in London" title="Expert explains draw for tech bros to attend King Charles' artificial intelligence meeting in London">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=0HdEFz4fGPw&title=AI%3A+Sci-fi+is+becoming+reality%2C+a+network+of+1+million+AI+satellites+will+be+built.&lang=en&timestamp=1797089943&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=4781">
+          <img src="https://ytcards.demolab.com/?id=0HdEFz4fGPw&title=AI%3A+Sci-fi+is+becoming+reality%2C+a+network+of+1+million+AI+satellites+will+be+built.&lang=en&timestamp=1797089943&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=4781" alt="AI: Sci-fi is becoming reality, a network of 1 million AI satellites will be built." title="AI: Sci-fi is becoming reality, a network of 1 million AI satellites will be built.">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=T-zyHoZEBbA" target="_blank">
+      <a href="https://www.youtube.com/watch?v=YuqB0FWZECk" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=T-zyHoZEBbA&title=Artificial+Intelligence%27s+%28AI%29+Impact+On+Cybersecurity+%7C+Direct+Connection&lang=en&timestamp=1796844861&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=653">
-          <img src="https://ytcards.demolab.com/?id=T-zyHoZEBbA&title=Artificial+Intelligence%27s+%28AI%29+Impact+On+Cybersecurity+%7C+Direct+Connection&lang=en&timestamp=1796844861&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=653" alt="Artificial Intelligence's (AI) Impact On Cybersecurity | Direct Connection" title="Artificial Intelligence's (AI) Impact On Cybersecurity | Direct Connection">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=YuqB0FWZECk&title=Microsoft+Issues+URGENT+Warning+About+AI&lang=en&timestamp=1797104343&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=471">
+          <img src="https://ytcards.demolab.com/?id=YuqB0FWZECk&title=Microsoft+Issues+URGENT+Warning+About+AI&lang=en&timestamp=1797104343&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=471" alt="Microsoft Issues URGENT Warning About AI" title="Microsoft Issues URGENT Warning About AI">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=pdbxLzFxuTQ" target="_blank">
+      <a href="https://www.youtube.com/watch?v=0qUwxARtlTk" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=pdbxLzFxuTQ&title=She+Married+an+A.I.+%26+It%27s+Getting+Worse&lang=en&timestamp=1796761401&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=3134">
-          <img src="https://ytcards.demolab.com/?id=pdbxLzFxuTQ&title=She+Married+an+A.I.+%26+It%27s+Getting+Worse&lang=en&timestamp=1796761401&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=3134" alt="She Married an A.I. & It's Getting Worse" title="She Married an A.I. & It's Getting Worse">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=0qUwxARtlTk&title=SpaceX+Hasn%27t+Said+A+Word+About+This&lang=en&timestamp=1797086343&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=2983">
+          <img src="https://ytcards.demolab.com/?id=0qUwxARtlTk&title=SpaceX+Hasn%27t+Said+A+Word+About+This&lang=en&timestamp=1797086343&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=2983" alt="SpaceX Hasn't Said A Word About This" title="SpaceX Hasn't Said A Word About This">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=RHgTbCEaZFM" target="_blank">
+      <a href="https://www.youtube.com/watch?v=nKWIr5h3XJY" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=RHgTbCEaZFM&title=Halliday+G2+AI+Glasses+-+The+Most+Powerful+AI+Glasses%3F+Open-Ear+audio%2C+Dual+MicroLED+Engines&lang=en&timestamp=1796761401&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=467">
-          <img src="https://ytcards.demolab.com/?id=RHgTbCEaZFM&title=Halliday+G2+AI+Glasses+-+The+Most+Powerful+AI+Glasses%3F+Open-Ear+audio%2C+Dual+MicroLED+Engines&lang=en&timestamp=1796761401&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=467" alt="Halliday G2 AI Glasses - The Most Powerful AI Glasses? Open-Ear audio, Dual MicroLED Engines" title="Halliday G2 AI Glasses - The Most Powerful AI Glasses? Open-Ear audio, Dual MicroLED Engines">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=nKWIr5h3XJY&title=AI+Hackers+Hit+Key+Government+Networks%21&lang=en&timestamp=1797097143&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1235">
+          <img src="https://ytcards.demolab.com/?id=nKWIr5h3XJY&title=AI+Hackers+Hit+Key+Government+Networks%21&lang=en&timestamp=1797097143&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1235" alt="AI Hackers Hit Key Government Networks!" title="AI Hackers Hit Key Government Networks!">
         </picture>
       </a>
     </td>
