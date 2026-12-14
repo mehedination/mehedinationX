@@ -719,56 +719,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=X1XT01528Ks" target="_blank">
+      <a href="https://www.youtube.com/watch?v=q0t_DRKtg48" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=X1XT01528Ks&title=Bridging+AI+and+Ophthalmology%3A+2nd+Edition%2F+American+Eye+Care+Center+and+IAIOS+2026+Session+1&lang=en&timestamp=1797089943&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=7716">
-          <img src="https://ytcards.demolab.com/?id=X1XT01528Ks&title=Bridging+AI+and+Ophthalmology%3A+2nd+Edition%2F+American+Eye+Care+Center+and+IAIOS+2026+Session+1&lang=en&timestamp=1797089943&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=7716" alt="Bridging AI and Ophthalmology: 2nd Edition/ American Eye Care Center and IAIOS 2026 Session 1" title="Bridging AI and Ophthalmology: 2nd Edition/ American Eye Care Center and IAIOS 2026 Session 1">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=q0t_DRKtg48&title=US+and+China+need+to+agree+on+human+control+over+AI%3A+John+Lyons+%7C+ABC+NEWS&lang=en&timestamp=1797208444&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=235">
+          <img src="https://ytcards.demolab.com/?id=q0t_DRKtg48&title=US+and+China+need+to+agree+on+human+control+over+AI%3A+John+Lyons+%7C+ABC+NEWS&lang=en&timestamp=1797208444&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=235" alt="US and China need to agree on human control over AI: John Lyons | ABC NEWS" title="US and China need to agree on human control over AI: John Lyons | ABC NEWS">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=vZG5lOBbGAY" target="_blank">
+      <a href="https://www.youtube.com/watch?v=46j3jbAnIWU" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=vZG5lOBbGAY&title=NORA+AI%3A+SKEPTICAL+%26+PRAGMATIC+TAKE+ON+THE+THEORY%3A+ANCIENT+ARTIFICIAL+INTELLIGENCE+IS+WAKING+UP&lang=en&timestamp=1797100743&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=300">
-          <img src="https://ytcards.demolab.com/?id=vZG5lOBbGAY&title=NORA+AI%3A+SKEPTICAL+%26+PRAGMATIC+TAKE+ON+THE+THEORY%3A+ANCIENT+ARTIFICIAL+INTELLIGENCE+IS+WAKING+UP&lang=en&timestamp=1797100743&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=300" alt="NORA AI: SKEPTICAL & PRAGMATIC TAKE ON THE THEORY: ANCIENT ARTIFICIAL INTELLIGENCE IS WAKING UP" title="NORA AI: SKEPTICAL & PRAGMATIC TAKE ON THE THEORY: ANCIENT ARTIFICIAL INTELLIGENCE IS WAKING UP">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=46j3jbAnIWU&title=%E2%80%98Cataclysmic%E2%80%99+impact+of+AI+could+be+in+weeks%2C+months%2C+Top+Dem+warns+after+new+wave+of+cyberattacks&lang=en&timestamp=1797183244&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=579">
+          <img src="https://ytcards.demolab.com/?id=46j3jbAnIWU&title=%E2%80%98Cataclysmic%E2%80%99+impact+of+AI+could+be+in+weeks%2C+months%2C+Top+Dem+warns+after+new+wave+of+cyberattacks&lang=en&timestamp=1797183244&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=579" alt="‘Cataclysmic’ impact of AI could be in weeks, months, Top Dem warns after new wave of cyberattacks" title="‘Cataclysmic’ impact of AI could be in weeks, months, Top Dem warns after new wave of cyberattacks">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=0HdEFz4fGPw" target="_blank">
+      <a href="https://www.youtube.com/watch?v=Q2CkSx67tgc" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=0HdEFz4fGPw&title=AI%3A+Sci-fi+is+becoming+reality%2C+a+network+of+1+million+AI+satellites+will+be+built.&lang=en&timestamp=1797089943&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=4781">
-          <img src="https://ytcards.demolab.com/?id=0HdEFz4fGPw&title=AI%3A+Sci-fi+is+becoming+reality%2C+a+network+of+1+million+AI+satellites+will+be+built.&lang=en&timestamp=1797089943&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=4781" alt="AI: Sci-fi is becoming reality, a network of 1 million AI satellites will be built." title="AI: Sci-fi is becoming reality, a network of 1 million AI satellites will be built.">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=Q2CkSx67tgc&title=The+AI+Creativity+Crisis&lang=en&timestamp=1797183244&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1010">
+          <img src="https://ytcards.demolab.com/?id=Q2CkSx67tgc&title=The+AI+Creativity+Crisis&lang=en&timestamp=1797183244&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1010" alt="The AI Creativity Crisis" title="The AI Creativity Crisis">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=YuqB0FWZECk" target="_blank">
+      <a href="https://www.youtube.com/watch?v=8CGOcXDFyls" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=YuqB0FWZECk&title=Microsoft+Issues+URGENT+Warning+About+AI&lang=en&timestamp=1797104343&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=471">
-          <img src="https://ytcards.demolab.com/?id=YuqB0FWZECk&title=Microsoft+Issues+URGENT+Warning+About+AI&lang=en&timestamp=1797104343&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=471" alt="Microsoft Issues URGENT Warning About AI" title="Microsoft Issues URGENT Warning About AI">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=8CGOcXDFyls&title=What+Is+AI%E2%80%99s+Dark+Genie+Problem%3F+When+AI+Does+Exactly+What+You+Ask&lang=en&timestamp=1797165244&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=711">
+          <img src="https://ytcards.demolab.com/?id=8CGOcXDFyls&title=What+Is+AI%E2%80%99s+Dark+Genie+Problem%3F+When+AI+Does+Exactly+What+You+Ask&lang=en&timestamp=1797165244&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=711" alt="What Is AI’s Dark Genie Problem? When AI Does Exactly What You Ask" title="What Is AI’s Dark Genie Problem? When AI Does Exactly What You Ask">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=0qUwxARtlTk" target="_blank">
+      <a href="https://www.youtube.com/watch?v=XU37Qnqv23o" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=0qUwxARtlTk&title=SpaceX+Hasn%27t+Said+A+Word+About+This&lang=en&timestamp=1797086343&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=2983">
-          <img src="https://ytcards.demolab.com/?id=0qUwxARtlTk&title=SpaceX+Hasn%27t+Said+A+Word+About+This&lang=en&timestamp=1797086343&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=2983" alt="SpaceX Hasn't Said A Word About This" title="SpaceX Hasn't Said A Word About This">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=XU37Qnqv23o&title=Google+Just+Changed+AI+Forever+With+3+Secret+AI+Tools+No+One+Knows+About+Yet+%28%2B16+AI+Updates%29&lang=en&timestamp=1797176044&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1243">
+          <img src="https://ytcards.demolab.com/?id=XU37Qnqv23o&title=Google+Just+Changed+AI+Forever+With+3+Secret+AI+Tools+No+One+Knows+About+Yet+%28%2B16+AI+Updates%29&lang=en&timestamp=1797176044&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1243" alt="Google Just Changed AI Forever With 3 Secret AI Tools No One Knows About Yet (+16 AI Updates)" title="Google Just Changed AI Forever With 3 Secret AI Tools No One Knows About Yet (+16 AI Updates)">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=nKWIr5h3XJY" target="_blank">
+      <a href="https://www.youtube.com/watch?v=kmv2qQkKdAo" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=nKWIr5h3XJY&title=AI+Hackers+Hit+Key+Government+Networks%21&lang=en&timestamp=1797097143&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1235">
-          <img src="https://ytcards.demolab.com/?id=nKWIr5h3XJY&title=AI+Hackers+Hit+Key+Government+Networks%21&lang=en&timestamp=1797097143&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1235" alt="AI Hackers Hit Key Government Networks!" title="AI Hackers Hit Key Government Networks!">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=kmv2qQkKdAo&title=This+Is+The+Beginning+Of+AI+Civilization&lang=en&timestamp=1797179644&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=430">
+          <img src="https://ytcards.demolab.com/?id=kmv2qQkKdAo&title=This+Is+The+Beginning+Of+AI+Civilization&lang=en&timestamp=1797179644&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=430" alt="This Is The Beginning Of AI Civilization" title="This Is The Beginning Of AI Civilization">
         </picture>
       </a>
     </td>
