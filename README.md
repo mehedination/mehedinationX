@@ -721,56 +721,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=6pXrp2Kvqsw" target="_blank">
+      <a href="https://www.youtube.com/watch?v=WqJ-uihqgRM" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=6pXrp2Kvqsw&title=How+OpenAI+Astra+6.3+Changes+AI+Building&lang=en&timestamp=1797362047&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1689">
-          <img src="https://ytcards.demolab.com/?id=6pXrp2Kvqsw&title=How+OpenAI+Astra+6.3+Changes+AI+Building&lang=en&timestamp=1797362047&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1689" alt="How OpenAI Astra 6.3 Changes AI Building" title="How OpenAI Astra 6.3 Changes AI Building">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=WqJ-uihqgRM&title=4+states+sue+Anthropic%2C+Google%2C+other+AI+companies+over+%E2%80%98out-of-control%E2%80%99+models&lang=en&timestamp=1797458454&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=502">
+          <img src="https://ytcards.demolab.com/?id=WqJ-uihqgRM&title=4+states+sue+Anthropic%2C+Google%2C+other+AI+companies+over+%E2%80%98out-of-control%E2%80%99+models&lang=en&timestamp=1797458454&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=502" alt="4 states sue Anthropic, Google, other AI companies over ‘out-of-control’ models" title="4 states sue Anthropic, Google, other AI companies over ‘out-of-control’ models">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=5O--zMOUKx4" target="_blank">
+      <a href="https://www.youtube.com/watch?v=Aj7lK25SGLI" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=5O--zMOUKx4&title=AI+Expert+WARNS%3A+AI+Won%27t+Just+Replace+Humans%3B+It%27s+Actually+Much+Worse&lang=en&timestamp=1797354847&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1470">
-          <img src="https://ytcards.demolab.com/?id=5O--zMOUKx4&title=AI+Expert+WARNS%3A+AI+Won%27t+Just+Replace+Humans%3B+It%27s+Actually+Much+Worse&lang=en&timestamp=1797354847&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1470" alt="AI Expert WARNS: AI Won't Just Replace Humans; It's Actually Much Worse" title="AI Expert WARNS: AI Won't Just Replace Humans; It's Actually Much Worse">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=Aj7lK25SGLI&title=Trump+and+Xi+discuss+artificial+intelligence+and+global+regulation+at+G20+summit&lang=en&timestamp=1797454854&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=193">
+          <img src="https://ytcards.demolab.com/?id=Aj7lK25SGLI&title=Trump+and+Xi+discuss+artificial+intelligence+and+global+regulation+at+G20+summit&lang=en&timestamp=1797454854&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=193" alt="Trump and Xi discuss artificial intelligence and global regulation at G20 summit" title="Trump and Xi discuss artificial intelligence and global regulation at G20 summit">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=t2ivLRKxnLo" target="_blank">
+      <a href="https://www.youtube.com/watch?v=gHOImup06Ig" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=t2ivLRKxnLo&title=Responsible+AI%3A+A+transformation+that+belongs+to+all+%28part+2%29&lang=en&timestamp=1797372847&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=6429">
-          <img src="https://ytcards.demolab.com/?id=t2ivLRKxnLo&title=Responsible+AI%3A+A+transformation+that+belongs+to+all+%28part+2%29&lang=en&timestamp=1797372847&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=6429" alt="Responsible AI: A transformation that belongs to all (part 2)" title="Responsible AI: A transformation that belongs to all (part 2)">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=gHOImup06Ig&title=The+Mathematical+Limits+of+Artificial+Intelligence&lang=en&timestamp=1797508854&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=806">
+          <img src="https://ytcards.demolab.com/?id=gHOImup06Ig&title=The+Mathematical+Limits+of+Artificial+Intelligence&lang=en&timestamp=1797508854&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=806" alt="The Mathematical Limits of Artificial Intelligence" title="The Mathematical Limits of Artificial Intelligence">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=wUjO8qWBHeg" target="_blank">
+      <a href="https://www.youtube.com/watch?v=eXb5Fjf2k0o" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=wUjO8qWBHeg&title=Former+Yahoo+CEO%3A+How+to+Find+Your+Next+Big+AI+Idea+%28Without+Copying%29+%7C+Marissa+Mayer&lang=en&timestamp=1797340447&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=2770">
-          <img src="https://ytcards.demolab.com/?id=wUjO8qWBHeg&title=Former+Yahoo+CEO%3A+How+to+Find+Your+Next+Big+AI+Idea+%28Without+Copying%29+%7C+Marissa+Mayer&lang=en&timestamp=1797340447&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=2770" alt="Former Yahoo CEO: How to Find Your Next Big AI Idea (Without Copying) | Marissa Mayer" title="Former Yahoo CEO: How to Find Your Next Big AI Idea (Without Copying) | Marissa Mayer">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=eXb5Fjf2k0o&title=Could+AI+Shut+Down+Online+Banking%3F&lang=en&timestamp=1797454854&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=413">
+          <img src="https://ytcards.demolab.com/?id=eXb5Fjf2k0o&title=Could+AI+Shut+Down+Online+Banking%3F&lang=en&timestamp=1797454854&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=413" alt="Could AI Shut Down Online Banking?" title="Could AI Shut Down Online Banking?">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=DLQOFlC1MJI" target="_blank">
+      <a href="https://www.youtube.com/watch?v=WuAo8WSKcGI" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=DLQOFlC1MJI&title=Are+We+Crossing+AI%E2%80%99s+Most+Dangerous+Red+Line%3F+%7C+Episode+2+%7C+Future+Curious&lang=en&timestamp=1797376447&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=3498">
-          <img src="https://ytcards.demolab.com/?id=DLQOFlC1MJI&title=Are+We+Crossing+AI%E2%80%99s+Most+Dangerous+Red+Line%3F+%7C+Episode+2+%7C+Future+Curious&lang=en&timestamp=1797376447&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=3498" alt="Are We Crossing AI’s Most Dangerous Red Line? | Episode 2 | Future Curious" title="Are We Crossing AI’s Most Dangerous Red Line? | Episode 2 | Future Curious">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=WuAo8WSKcGI&title=The+AI+Doomsday+Scenario+-+with+Nate+Soares&lang=en&timestamp=1797454854&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=4433">
+          <img src="https://ytcards.demolab.com/?id=WuAo8WSKcGI&title=The+AI+Doomsday+Scenario+-+with+Nate+Soares&lang=en&timestamp=1797454854&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=4433" alt="The AI Doomsday Scenario - with Nate Soares" title="The AI Doomsday Scenario - with Nate Soares">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=iIC8w_F9YEs" target="_blank">
+      <a href="https://www.youtube.com/watch?v=yt1Wp0bRbK8" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=iIC8w_F9YEs&title=Alexander+Stubb+WARNS%3A+%27AI+Is+Going+to+Destroy+Us%27+Issues+ANOTHER+Stark+Warning+at+G20+%7C+N18G&lang=en&timestamp=1797365647&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=235">
-          <img src="https://ytcards.demolab.com/?id=iIC8w_F9YEs&title=Alexander+Stubb+WARNS%3A+%27AI+Is+Going+to+Destroy+Us%27+Issues+ANOTHER+Stark+Warning+at+G20+%7C+N18G&lang=en&timestamp=1797365647&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=235" alt="Alexander Stubb WARNS: 'AI Is Going to Destroy Us' Issues ANOTHER Stark Warning at G20 | N18G" title="Alexander Stubb WARNS: 'AI Is Going to Destroy Us' Issues ANOTHER Stark Warning at G20 | N18G">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=yt1Wp0bRbK8&title=FDP+on+Empowering+Higher+Education+through+Artificial+Intelligence+%28AI%29&lang=en&timestamp=1797508854&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=7218">
+          <img src="https://ytcards.demolab.com/?id=yt1Wp0bRbK8&title=FDP+on+Empowering+Higher+Education+through+Artificial+Intelligence+%28AI%29&lang=en&timestamp=1797508854&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=7218" alt="FDP on Empowering Higher Education through Artificial Intelligence (AI)" title="FDP on Empowering Higher Education through Artificial Intelligence (AI)">
         </picture>
       </a>
     </td>
