@@ -726,56 +726,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=KdvSq6yj4-o" target="_blank">
+      <a href="https://www.youtube.com/watch?v=U0V2hnxuZW4" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=KdvSq6yj4-o&title=A+Psychologist+Explores+the+Mind+of+Artificial+Intelligence&lang=en&timestamp=1797619489&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=515">
-          <img src="https://ytcards.demolab.com/?id=KdvSq6yj4-o&title=A+Psychologist+Explores+the+Mind+of+Artificial+Intelligence&lang=en&timestamp=1797619489&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=515" alt="A Psychologist Explores the Mind of Artificial Intelligence" title="A Psychologist Explores the Mind of Artificial Intelligence">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=U0V2hnxuZW4&title=The+Real+Danger+of+Artificial+Intelligence+%7C+Abdul+El-Sayed+%26+Trevor+Noah&lang=en&timestamp=1797785804&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=704">
+          <img src="https://ytcards.demolab.com/?id=U0V2hnxuZW4&title=The+Real+Danger+of+Artificial+Intelligence+%7C+Abdul+El-Sayed+%26+Trevor+Noah&lang=en&timestamp=1797785804&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=704" alt="The Real Danger of Artificial Intelligence | Abdul El-Sayed & Trevor Noah" title="The Real Danger of Artificial Intelligence | Abdul El-Sayed & Trevor Noah">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=ir6f9VT1eCo" target="_blank">
+      <a href="https://www.youtube.com/watch?v=1GC0bXGmqZs" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=ir6f9VT1eCo&title=A.I.+Artificial+Intelligence+4K+Steelbook+Review+%7C+Underrated+Spielberg%E2%80%99s+Movie%3F&lang=en&timestamp=1797655489&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=673">
-          <img src="https://ytcards.demolab.com/?id=ir6f9VT1eCo&title=A.I.+Artificial+Intelligence+4K+Steelbook+Review+%7C+Underrated+Spielberg%E2%80%99s+Movie%3F&lang=en&timestamp=1797655489&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=673" alt="A.I. Artificial Intelligence 4K Steelbook Review | Underrated Spielberg’s Movie?" title="A.I. Artificial Intelligence 4K Steelbook Review | Underrated Spielberg’s Movie?">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=1GC0bXGmqZs&title=AI+predictions+2026%3A+Tops%2C+flops%2C+and+what%27s+next+%E2%80%A2+FRANCE+24+English&lang=en&timestamp=1797778604&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=350">
+          <img src="https://ytcards.demolab.com/?id=1GC0bXGmqZs&title=AI+predictions+2026%3A+Tops%2C+flops%2C+and+what%27s+next+%E2%80%A2+FRANCE+24+English&lang=en&timestamp=1797778604&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=350" alt="AI predictions 2026: Tops, flops, and what's next • FRANCE 24 English" title="AI predictions 2026: Tops, flops, and what's next • FRANCE 24 English">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=wG8EX33ue9g" target="_blank">
+      <a href="https://www.youtube.com/watch?v=VCc0MMd1SWw" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=wG8EX33ue9g&title=How+AI+could+destroy+jobs%2C+destabilise+society+and+threaten+humanity+-+Geoffrey+Hinton&lang=en&timestamp=1797608689&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=2300">
-          <img src="https://ytcards.demolab.com/?id=wG8EX33ue9g&title=How+AI+could+destroy+jobs%2C+destabilise+society+and+threaten+humanity+-+Geoffrey+Hinton&lang=en&timestamp=1797608689&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=2300" alt="How AI could destroy jobs, destabilise society and threaten humanity - Geoffrey Hinton" title="How AI could destroy jobs, destabilise society and threaten humanity - Geoffrey Hinton">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=VCc0MMd1SWw&title=The+Scam+of+AI+%22Demand%2C%22+ft.+Ed+Zitron&lang=en&timestamp=1797796604&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1487">
+          <img src="https://ytcards.demolab.com/?id=VCc0MMd1SWw&title=The+Scam+of+AI+%22Demand%2C%22+ft.+Ed+Zitron&lang=en&timestamp=1797796604&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1487" alt="The Scam of AI &quot;Demand,&quot; ft. Ed Zitron" title="The Scam of AI &quot;Demand,&quot; ft. Ed Zitron">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=IzQ5xl1rJ0A" target="_blank">
+      <a href="https://www.youtube.com/watch?v=tIbaq35JIe8" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=IzQ5xl1rJ0A&title=Sam+Altman+Just+Teased+Actual+GPT-7+%28And+It%E2%80%99s+Not+a+Chatbot%29&lang=en&timestamp=1797619489&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1201">
-          <img src="https://ytcards.demolab.com/?id=IzQ5xl1rJ0A&title=Sam+Altman+Just+Teased+Actual+GPT-7+%28And+It%E2%80%99s+Not+a+Chatbot%29&lang=en&timestamp=1797619489&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1201" alt="Sam Altman Just Teased Actual GPT-7 (And It’s Not a Chatbot)" title="Sam Altman Just Teased Actual GPT-7 (And It’s Not a Chatbot)">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=tIbaq35JIe8&title=Open-Weight+vs.+Open-Source+AI%3A+What%27s+the+Difference%3F&lang=en&timestamp=1797771404&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=829">
+          <img src="https://ytcards.demolab.com/?id=tIbaq35JIe8&title=Open-Weight+vs.+Open-Source+AI%3A+What%27s+the+Difference%3F&lang=en&timestamp=1797771404&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=829" alt="Open-Weight vs. Open-Source AI: What's the Difference?" title="Open-Weight vs. Open-Source AI: What's the Difference?">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=mEFmacIB79Y" target="_blank">
+      <a href="https://www.youtube.com/watch?v=php2NhPfA5Q" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=mEFmacIB79Y&title=Ed+Zitron+on+MSNOW%27s+Money+Power+Politics+%2812%2F18%2F26%29+talking+about+AI+and+China&lang=en&timestamp=1797630289&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=391">
-          <img src="https://ytcards.demolab.com/?id=mEFmacIB79Y&title=Ed+Zitron+on+MSNOW%27s+Money+Power+Politics+%2812%2F18%2F26%29+talking+about+AI+and+China&lang=en&timestamp=1797630289&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=391" alt="Ed Zitron on MSNOW's Money Power Politics (12/18/26) talking about AI and China" title="Ed Zitron on MSNOW's Money Power Politics (12/18/26) talking about AI and China">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=php2NhPfA5Q&title=Warning+on+some+toys+powered+by+AI&lang=en&timestamp=1797782204&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=67">
+          <img src="https://ytcards.demolab.com/?id=php2NhPfA5Q&title=Warning+on+some+toys+powered+by+AI&lang=en&timestamp=1797782204&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=67" alt="Warning on some toys powered by AI" title="Warning on some toys powered by AI">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=KsjD5M0yhDU" target="_blank">
+      <a href="https://www.youtube.com/watch?v=Qa7JJFpNnUk" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=KsjD5M0yhDU&title=OpenAI%E2%80%99s+GPT+6.3+Astra+Is+Getting+Harder+To+Control&lang=en&timestamp=1797608689&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1042">
-          <img src="https://ytcards.demolab.com/?id=KsjD5M0yhDU&title=OpenAI%E2%80%99s+GPT+6.3+Astra+Is+Getting+Harder+To+Control&lang=en&timestamp=1797608689&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1042" alt="OpenAI’s GPT 6.3 Astra Is Getting Harder To Control" title="OpenAI’s GPT 6.3 Astra Is Getting Harder To Control">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=Qa7JJFpNnUk&title=AI+FDE%3A+The+Hottest+AI+Career+of+2027&lang=en&timestamp=1797778604&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=369">
+          <img src="https://ytcards.demolab.com/?id=Qa7JJFpNnUk&title=AI+FDE%3A+The+Hottest+AI+Career+of+2027&lang=en&timestamp=1797778604&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=369" alt="AI FDE: The Hottest AI Career of 2027" title="AI FDE: The Hottest AI Career of 2027">
         </picture>
       </a>
     </td>
