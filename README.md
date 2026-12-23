@@ -727,56 +727,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=U0V2hnxuZW4" target="_blank">
+      <a href="https://www.youtube.com/watch?v=BodTIAYGg38" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=U0V2hnxuZW4&title=The+Real+Danger+of+Artificial+Intelligence+%7C+Abdul+El-Sayed+%26+Trevor+Noah&lang=en&timestamp=1797785804&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=704">
-          <img src="https://ytcards.demolab.com/?id=U0V2hnxuZW4&title=The+Real+Danger+of+Artificial+Intelligence+%7C+Abdul+El-Sayed+%26+Trevor+Noah&lang=en&timestamp=1797785804&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=704" alt="The Real Danger of Artificial Intelligence | Abdul El-Sayed & Trevor Noah" title="The Real Danger of Artificial Intelligence | Abdul El-Sayed & Trevor Noah">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=BodTIAYGg38&title=AI+Expert+WARNS%3A+AI+Mass+Dementia+Has+Started&lang=en&timestamp=1797956878&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1448">
+          <img src="https://ytcards.demolab.com/?id=BodTIAYGg38&title=AI+Expert+WARNS%3A+AI+Mass+Dementia+Has+Started&lang=en&timestamp=1797956878&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1448" alt="AI Expert WARNS: AI Mass Dementia Has Started" title="AI Expert WARNS: AI Mass Dementia Has Started">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=1GC0bXGmqZs" target="_blank">
+      <a href="https://www.youtube.com/watch?v=2vAIH0arTlc" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=1GC0bXGmqZs&title=AI+predictions+2026%3A+Tops%2C+flops%2C+and+what%27s+next+%E2%80%A2+FRANCE+24+English&lang=en&timestamp=1797778604&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=350">
-          <img src="https://ytcards.demolab.com/?id=1GC0bXGmqZs&title=AI+predictions+2026%3A+Tops%2C+flops%2C+and+what%27s+next+%E2%80%A2+FRANCE+24+English&lang=en&timestamp=1797778604&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=350" alt="AI predictions 2026: Tops, flops, and what's next • FRANCE 24 English" title="AI predictions 2026: Tops, flops, and what's next • FRANCE 24 English">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=2vAIH0arTlc&title=I+Asked+Nora+AI+Where+Americans+Should+Live+When+AI+Takes+Over%21&lang=en&timestamp=1797953278&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=749">
+          <img src="https://ytcards.demolab.com/?id=2vAIH0arTlc&title=I+Asked+Nora+AI+Where+Americans+Should+Live+When+AI+Takes+Over%21&lang=en&timestamp=1797953278&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=749" alt="I Asked Nora AI Where Americans Should Live When AI Takes Over!" title="I Asked Nora AI Where Americans Should Live When AI Takes Over!">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=VCc0MMd1SWw" target="_blank">
+      <a href="https://www.youtube.com/watch?v=FbgmvRHclso" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=VCc0MMd1SWw&title=The+Scam+of+AI+%22Demand%2C%22+ft.+Ed+Zitron&lang=en&timestamp=1797796604&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1487">
-          <img src="https://ytcards.demolab.com/?id=VCc0MMd1SWw&title=The+Scam+of+AI+%22Demand%2C%22+ft.+Ed+Zitron&lang=en&timestamp=1797796604&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1487" alt="The Scam of AI &quot;Demand,&quot; ft. Ed Zitron" title="The Scam of AI &quot;Demand,&quot; ft. Ed Zitron">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=FbgmvRHclso&title=Things+are+about+to+get+really+weird...+Artificial+intelligence+will+cause+mass+human+casualties&lang=en&timestamp=1797978478&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1299">
+          <img src="https://ytcards.demolab.com/?id=FbgmvRHclso&title=Things+are+about+to+get+really+weird...+Artificial+intelligence+will+cause+mass+human+casualties&lang=en&timestamp=1797978478&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1299" alt="Things are about to get really weird... Artificial intelligence will cause mass human casualties" title="Things are about to get really weird... Artificial intelligence will cause mass human casualties">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=tIbaq35JIe8" target="_blank">
+      <a href="https://www.youtube.com/watch?v=uecytIlcnLo" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=tIbaq35JIe8&title=Open-Weight+vs.+Open-Source+AI%3A+What%27s+the+Difference%3F&lang=en&timestamp=1797771404&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=829">
-          <img src="https://ytcards.demolab.com/?id=tIbaq35JIe8&title=Open-Weight+vs.+Open-Source+AI%3A+What%27s+the+Difference%3F&lang=en&timestamp=1797771404&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=829" alt="Open-Weight vs. Open-Source AI: What's the Difference?" title="Open-Weight vs. Open-Source AI: What's the Difference?">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=uecytIlcnLo&title=The+Nvidia+scandal+is+rattling+the+US+in+the+race+for+AI.+Here%27s+why.+%E2%80%A2+FRANCE+24+English&lang=en&timestamp=1797967678&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1122">
+          <img src="https://ytcards.demolab.com/?id=uecytIlcnLo&title=The+Nvidia+scandal+is+rattling+the+US+in+the+race+for+AI.+Here%27s+why.+%E2%80%A2+FRANCE+24+English&lang=en&timestamp=1797967678&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1122" alt="The Nvidia scandal is rattling the US in the race for AI. Here's why. • FRANCE 24 English" title="The Nvidia scandal is rattling the US in the race for AI. Here's why. • FRANCE 24 English">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=php2NhPfA5Q" target="_blank">
+      <a href="https://www.youtube.com/watch?v=lBrumVtA0Bw" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=php2NhPfA5Q&title=Warning+on+some+toys+powered+by+AI&lang=en&timestamp=1797782204&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=67">
-          <img src="https://ytcards.demolab.com/?id=php2NhPfA5Q&title=Warning+on+some+toys+powered+by+AI&lang=en&timestamp=1797782204&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=67" alt="Warning on some toys powered by AI" title="Warning on some toys powered by AI">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=lBrumVtA0Bw&title=What+If+AI+Decides+It+Doesn%27t+NEED+Us+Anymore%3F&lang=en&timestamp=1797971278&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1390">
+          <img src="https://ytcards.demolab.com/?id=lBrumVtA0Bw&title=What+If+AI+Decides+It+Doesn%27t+NEED+Us+Anymore%3F&lang=en&timestamp=1797971278&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1390" alt="What If AI Decides It Doesn't NEED Us Anymore?" title="What If AI Decides It Doesn't NEED Us Anymore?">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=Qa7JJFpNnUk" target="_blank">
+      <a href="https://www.youtube.com/watch?v=hOkV83Vod1M" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=Qa7JJFpNnUk&title=AI+FDE%3A+The+Hottest+AI+Career+of+2027&lang=en&timestamp=1797778604&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=369">
-          <img src="https://ytcards.demolab.com/?id=Qa7JJFpNnUk&title=AI+FDE%3A+The+Hottest+AI+Career+of+2027&lang=en&timestamp=1797778604&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=369" alt="AI FDE: The Hottest AI Career of 2027" title="AI FDE: The Hottest AI Career of 2027">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=hOkV83Vod1M&title=%E2%80%98Vulnerabilities+everywhere%E2%80%99%3A+Microsoft+CEO%E2%80%99s+new+AI+cyber+attack+warning&lang=en&timestamp=1797953278&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=761">
+          <img src="https://ytcards.demolab.com/?id=hOkV83Vod1M&title=%E2%80%98Vulnerabilities+everywhere%E2%80%99%3A+Microsoft+CEO%E2%80%99s+new+AI+cyber+attack+warning&lang=en&timestamp=1797953278&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=761" alt="‘Vulnerabilities everywhere’: Microsoft CEO’s new AI cyber attack warning" title="‘Vulnerabilities everywhere’: Microsoft CEO’s new AI cyber attack warning">
         </picture>
       </a>
     </td>
