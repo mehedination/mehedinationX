@@ -729,56 +729,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=BodTIAYGg38" target="_blank">
+      <a href="https://www.youtube.com/watch?v=RQAjmxA21yQ" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=BodTIAYGg38&title=AI+Expert+WARNS%3A+AI+Mass+Dementia+Has+Started&lang=en&timestamp=1797969093&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1448">
-          <img src="https://ytcards.demolab.com/?id=BodTIAYGg38&title=AI+Expert+WARNS%3A+AI+Mass+Dementia+Has+Started&lang=en&timestamp=1797969093&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1448" alt="AI Expert WARNS: AI Mass Dementia Has Started" title="AI Expert WARNS: AI Mass Dementia Has Started">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=RQAjmxA21yQ&title=Mathematicians+Were+Wrong+About+What+AI+Could+Do&lang=en&timestamp=1798049104&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=3428">
+          <img src="https://ytcards.demolab.com/?id=RQAjmxA21yQ&title=Mathematicians+Were+Wrong+About+What+AI+Could+Do&lang=en&timestamp=1798049104&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=3428" alt="Mathematicians Were Wrong About What AI Could Do" title="Mathematicians Were Wrong About What AI Could Do">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=txtYBFaMOpc" target="_blank">
+      <a href="https://www.youtube.com/watch?v=NsmJ12ad9Zw" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=txtYBFaMOpc&title=My+Chat+with+AI+Emma+Should+Scare+the+Hell+Out+of+You+%7C+The+Joy+Reid+Show&lang=en&timestamp=1797987093&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1745">
-          <img src="https://ytcards.demolab.com/?id=txtYBFaMOpc&title=My+Chat+with+AI+Emma+Should+Scare+the+Hell+Out+of+You+%7C+The+Joy+Reid+Show&lang=en&timestamp=1797987093&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1745" alt="My Chat with AI Emma Should Scare the Hell Out of You | The Joy Reid Show" title="My Chat with AI Emma Should Scare the Hell Out of You | The Joy Reid Show">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=NsmJ12ad9Zw&title=AI+Is+Getting+Out+of+Control&lang=en&timestamp=1798038304&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=536">
+          <img src="https://ytcards.demolab.com/?id=NsmJ12ad9Zw&title=AI+Is+Getting+Out+of+Control&lang=en&timestamp=1798038304&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=536" alt="AI Is Getting Out of Control" title="AI Is Getting Out of Control">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=2vAIH0arTlc" target="_blank">
+      <a href="https://www.youtube.com/watch?v=U2qw6rHNPHc" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=2vAIH0arTlc&title=I+Asked+Nora+AI+Where+Americans+Should+Live+When+AI+Takes+Over%21&lang=en&timestamp=1797969093&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=749">
-          <img src="https://ytcards.demolab.com/?id=2vAIH0arTlc&title=I+Asked+Nora+AI+Where+Americans+Should+Live+When+AI+Takes+Over%21&lang=en&timestamp=1797969093&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=749" alt="I Asked Nora AI Where Americans Should Live When AI Takes Over!" title="I Asked Nora AI Where Americans Should Live When AI Takes Over!">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=U2qw6rHNPHc&title=China+Reportedly+Weighs+Rare+Earth+Export+Ban+As+Trump+Expresses+Doubts+About+AI+Chip+Bill&lang=en&timestamp=1798052704&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=192">
+          <img src="https://ytcards.demolab.com/?id=U2qw6rHNPHc&title=China+Reportedly+Weighs+Rare+Earth+Export+Ban+As+Trump+Expresses+Doubts+About+AI+Chip+Bill&lang=en&timestamp=1798052704&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=192" alt="China Reportedly Weighs Rare Earth Export Ban As Trump Expresses Doubts About AI Chip Bill" title="China Reportedly Weighs Rare Earth Export Ban As Trump Expresses Doubts About AI Chip Bill">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=hOkV83Vod1M" target="_blank">
+      <a href="https://www.youtube.com/watch?v=EKmdaYd6W4g" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=hOkV83Vod1M&title=%E2%80%98Vulnerabilities+everywhere%E2%80%99%3A+Microsoft+CEO%E2%80%99s+new+AI+cyber+attack+warning&lang=en&timestamp=1797969093&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=761">
-          <img src="https://ytcards.demolab.com/?id=hOkV83Vod1M&title=%E2%80%98Vulnerabilities+everywhere%E2%80%99%3A+Microsoft+CEO%E2%80%99s+new+AI+cyber+attack+warning&lang=en&timestamp=1797969093&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=761" alt="‘Vulnerabilities everywhere’: Microsoft CEO’s new AI cyber attack warning" title="‘Vulnerabilities everywhere’: Microsoft CEO’s new AI cyber attack warning">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=EKmdaYd6W4g&title=Ep+651+-+McChristmas+%28feat.+Nate+Marshall%29&lang=en&timestamp=1798031104&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=4578">
+          <img src="https://ytcards.demolab.com/?id=EKmdaYd6W4g&title=Ep+651+-+McChristmas+%28feat.+Nate+Marshall%29&lang=en&timestamp=1798031104&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=4578" alt="Ep 651 - McChristmas (feat. Nate Marshall)" title="Ep 651 - McChristmas (feat. Nate Marshall)">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=FbgmvRHclso" target="_blank">
+      <a href="https://www.youtube.com/watch?v=ySW-y_MiKy8" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=FbgmvRHclso&title=Things+are+about+to+get+really+weird...+Artificial+intelligence+will+cause+mass+human+casualties&lang=en&timestamp=1797979893&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1299">
-          <img src="https://ytcards.demolab.com/?id=FbgmvRHclso&title=Things+are+about+to+get+really+weird...+Artificial+intelligence+will+cause+mass+human+casualties&lang=en&timestamp=1797979893&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1299" alt="Things are about to get really weird... Artificial intelligence will cause mass human casualties" title="Things are about to get really weird... Artificial intelligence will cause mass human casualties">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=ySW-y_MiKy8&title=How+to+Become+an+AI+Engineer+in+2027+%E2%80%94+Complete+Roadmap+for+Beginners&lang=en&timestamp=1798038304&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=408">
+          <img src="https://ytcards.demolab.com/?id=ySW-y_MiKy8&title=How+to+Become+an+AI+Engineer+in+2027+%E2%80%94+Complete+Roadmap+for+Beginners&lang=en&timestamp=1798038304&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=408" alt="How to Become an AI Engineer in 2027 — Complete Roadmap for Beginners" title="How to Become an AI Engineer in 2027 — Complete Roadmap for Beginners">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=uecytIlcnLo" target="_blank">
+      <a href="https://www.youtube.com/watch?v=E28Ro5IMDfs" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=uecytIlcnLo&title=The+Nvidia+scandal+is+rattling+the+US+in+the+race+for+AI.+Here%27s+why.+%E2%80%A2+FRANCE+24+English&lang=en&timestamp=1797969093&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1122">
-          <img src="https://ytcards.demolab.com/?id=uecytIlcnLo&title=The+Nvidia+scandal+is+rattling+the+US+in+the+race+for+AI.+Here%27s+why.+%E2%80%A2+FRANCE+24+English&lang=en&timestamp=1797969093&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1122" alt="The Nvidia scandal is rattling the US in the race for AI. Here's why. • FRANCE 24 English" title="The Nvidia scandal is rattling the US in the race for AI. Here's why. • FRANCE 24 English">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=E28Ro5IMDfs&title=What+Can+an+AI+Ring+Actually+Do%3F+Vocci+AI+Ring+Hands-On&lang=en&timestamp=1798038304&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=296">
+          <img src="https://ytcards.demolab.com/?id=E28Ro5IMDfs&title=What+Can+an+AI+Ring+Actually+Do%3F+Vocci+AI+Ring+Hands-On&lang=en&timestamp=1798038304&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=296" alt="What Can an AI Ring Actually Do? Vocci AI Ring Hands-On" title="What Can an AI Ring Actually Do? Vocci AI Ring Hands-On">
         </picture>
       </a>
     </td>
