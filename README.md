@@ -730,56 +730,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=RQAjmxA21yQ" target="_blank">
+      <a href="https://www.youtube.com/watch?v=UhdC60GeeBU" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=RQAjmxA21yQ&title=Mathematicians+Were+Wrong+About+What+AI+Could+Do&lang=en&timestamp=1798049104&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=3428">
-          <img src="https://ytcards.demolab.com/?id=RQAjmxA21yQ&title=Mathematicians+Were+Wrong+About+What+AI+Could+Do&lang=en&timestamp=1798049104&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=3428" alt="Mathematicians Were Wrong About What AI Could Do" title="Mathematicians Were Wrong About What AI Could Do">
-        </picture>
-      </a>
-    </td>
-    <td valign="top">
-      <a href="https://www.youtube.com/watch?v=NsmJ12ad9Zw" target="_blank">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=NsmJ12ad9Zw&title=AI+Is+Getting+Out+of+Control&lang=en&timestamp=1798038304&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=536">
-          <img src="https://ytcards.demolab.com/?id=NsmJ12ad9Zw&title=AI+Is+Getting+Out+of+Control&lang=en&timestamp=1798038304&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=536" alt="AI Is Getting Out of Control" title="AI Is Getting Out of Control">
-        </picture>
-      </a>
-    </td>
-    <td valign="top">
-      <a href="https://www.youtube.com/watch?v=U2qw6rHNPHc" target="_blank">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=U2qw6rHNPHc&title=China+Reportedly+Weighs+Rare+Earth+Export+Ban+As+Trump+Expresses+Doubts+About+AI+Chip+Bill&lang=en&timestamp=1798052704&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=192">
-          <img src="https://ytcards.demolab.com/?id=U2qw6rHNPHc&title=China+Reportedly+Weighs+Rare+Earth+Export+Ban+As+Trump+Expresses+Doubts+About+AI+Chip+Bill&lang=en&timestamp=1798052704&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=192" alt="China Reportedly Weighs Rare Earth Export Ban As Trump Expresses Doubts About AI Chip Bill" title="China Reportedly Weighs Rare Earth Export Ban As Trump Expresses Doubts About AI Chip Bill">
-        </picture>
-      </a>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <a href="https://www.youtube.com/watch?v=EKmdaYd6W4g" target="_blank">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=EKmdaYd6W4g&title=Ep+651+-+McChristmas+%28feat.+Nate+Marshall%29&lang=en&timestamp=1798031104&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=4578">
-          <img src="https://ytcards.demolab.com/?id=EKmdaYd6W4g&title=Ep+651+-+McChristmas+%28feat.+Nate+Marshall%29&lang=en&timestamp=1798031104&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=4578" alt="Ep 651 - McChristmas (feat. Nate Marshall)" title="Ep 651 - McChristmas (feat. Nate Marshall)">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=UhdC60GeeBU&title=MediaTek+on+the+Future+of+Voice-Enabled+AI+in+Client+Computing&lang=en&timestamp=1798031600&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=112">
+          <img src="https://ytcards.demolab.com/?id=UhdC60GeeBU&title=MediaTek+on+the+Future+of+Voice-Enabled+AI+in+Client+Computing&lang=en&timestamp=1798031600&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=112" alt="MediaTek on the Future of Voice-Enabled AI in Client Computing" title="MediaTek on the Future of Voice-Enabled AI in Client Computing">
         </picture>
       </a>
     </td>
     <td valign="top">
       <a href="https://www.youtube.com/watch?v=ySW-y_MiKy8" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=ySW-y_MiKy8&title=How+to+Become+an+AI+Engineer+in+2027+%E2%80%94+Complete+Roadmap+for+Beginners&lang=en&timestamp=1798038304&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=408">
-          <img src="https://ytcards.demolab.com/?id=ySW-y_MiKy8&title=How+to+Become+an+AI+Engineer+in+2027+%E2%80%94+Complete+Roadmap+for+Beginners&lang=en&timestamp=1798038304&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=408" alt="How to Become an AI Engineer in 2027 — Complete Roadmap for Beginners" title="How to Become an AI Engineer in 2027 — Complete Roadmap for Beginners">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=ySW-y_MiKy8&title=How+to+Become+an+AI+Engineer+in+2027+%E2%80%94+Complete+Roadmap+for+Beginners&lang=en&timestamp=1798038800&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=408">
+          <img src="https://ytcards.demolab.com/?id=ySW-y_MiKy8&title=How+to+Become+an+AI+Engineer+in+2027+%E2%80%94+Complete+Roadmap+for+Beginners&lang=en&timestamp=1798038800&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=408" alt="How to Become an AI Engineer in 2027 — Complete Roadmap for Beginners" title="How to Become an AI Engineer in 2027 — Complete Roadmap for Beginners">
         </picture>
       </a>
     </td>
     <td valign="top">
+      <a href="https://www.youtube.com/watch?v=EKmdaYd6W4g" target="_blank">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=EKmdaYd6W4g&title=Ep+651+-+McChristmas+%28feat.+Nate+Marshall%29&lang=en&timestamp=1798031600&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=4578">
+          <img src="https://ytcards.demolab.com/?id=EKmdaYd6W4g&title=Ep+651+-+McChristmas+%28feat.+Nate+Marshall%29&lang=en&timestamp=1798031600&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=4578" alt="Ep 651 - McChristmas (feat. Nate Marshall)" title="Ep 651 - McChristmas (feat. Nate Marshall)">
+        </picture>
+      </a>
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
       <a href="https://www.youtube.com/watch?v=E28Ro5IMDfs" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=E28Ro5IMDfs&title=What+Can+an+AI+Ring+Actually+Do%3F+Vocci+AI+Ring+Hands-On&lang=en&timestamp=1798038304&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=296">
-          <img src="https://ytcards.demolab.com/?id=E28Ro5IMDfs&title=What+Can+an+AI+Ring+Actually+Do%3F+Vocci+AI+Ring+Hands-On&lang=en&timestamp=1798038304&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=296" alt="What Can an AI Ring Actually Do? Vocci AI Ring Hands-On" title="What Can an AI Ring Actually Do? Vocci AI Ring Hands-On">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=E28Ro5IMDfs&title=What+Can+an+AI+Ring+Actually+Do%3F+Vocci+AI+Ring+Hands-On&lang=en&timestamp=1798038800&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=296">
+          <img src="https://ytcards.demolab.com/?id=E28Ro5IMDfs&title=What+Can+an+AI+Ring+Actually+Do%3F+Vocci+AI+Ring+Hands-On&lang=en&timestamp=1798038800&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=296" alt="What Can an AI Ring Actually Do? Vocci AI Ring Hands-On" title="What Can an AI Ring Actually Do? Vocci AI Ring Hands-On">
+        </picture>
+      </a>
+    </td>
+    <td valign="top">
+      <a href="https://www.youtube.com/watch?v=gRPKnmJwwek" target="_blank">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=gRPKnmJwwek&title=Edited+150+Videos+in+One+Day+%7C+Claude+AI+Video+Editing+MasterClass+2027&lang=en&timestamp=1798024400&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=3178">
+          <img src="https://ytcards.demolab.com/?id=gRPKnmJwwek&title=Edited+150+Videos+in+One+Day+%7C+Claude+AI+Video+Editing+MasterClass+2027&lang=en&timestamp=1798024400&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=3178" alt="Edited 150 Videos in One Day | Claude AI Video Editing MasterClass 2027" title="Edited 150 Videos in One Day | Claude AI Video Editing MasterClass 2027">
+        </picture>
+      </a>
+    </td>
+    <td valign="top">
+      <a href="https://www.youtube.com/watch?v=NsmJ12ad9Zw" target="_blank">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=NsmJ12ad9Zw&title=AI+Can+See+More+Than+You+Think&lang=en&timestamp=1798038800&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=536">
+          <img src="https://ytcards.demolab.com/?id=NsmJ12ad9Zw&title=AI+Can+See+More+Than+You+Think&lang=en&timestamp=1798038800&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=536" alt="AI Can See More Than You Think" title="AI Can See More Than You Think">
         </picture>
       </a>
     </td>
