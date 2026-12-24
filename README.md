@@ -731,56 +731,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=UhdC60GeeBU" target="_blank">
+      <a href="https://www.youtube.com/watch?v=PoBEzmx1O_4" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=UhdC60GeeBU&title=MediaTek+on+the+Future+of+Voice-Enabled+AI+in+Client+Computing&lang=en&timestamp=1798031600&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=112">
-          <img src="https://ytcards.demolab.com/?id=UhdC60GeeBU&title=MediaTek+on+the+Future+of+Voice-Enabled+AI+in+Client+Computing&lang=en&timestamp=1798031600&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=112" alt="MediaTek on the Future of Voice-Enabled AI in Client Computing" title="MediaTek on the Future of Voice-Enabled AI in Client Computing">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=PoBEzmx1O_4&title=AI+Is+Now+Building+Itself...+What+Happens+To+YOU%2C+Year+By+Year&lang=en&timestamp=1798068845&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=2857">
+          <img src="https://ytcards.demolab.com/?id=PoBEzmx1O_4&title=AI+Is+Now+Building+Itself...+What+Happens+To+YOU%2C+Year+By+Year&lang=en&timestamp=1798068845&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=2857" alt="AI Is Now Building Itself... What Happens To YOU, Year By Year" title="AI Is Now Building Itself... What Happens To YOU, Year By Year">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=ySW-y_MiKy8" target="_blank">
+      <a href="https://www.youtube.com/watch?v=Si8S6vxCiRg" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=ySW-y_MiKy8&title=How+to+Become+an+AI+Engineer+in+2027+%E2%80%94+Complete+Roadmap+for+Beginners&lang=en&timestamp=1798038800&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=408">
-          <img src="https://ytcards.demolab.com/?id=ySW-y_MiKy8&title=How+to+Become+an+AI+Engineer+in+2027+%E2%80%94+Complete+Roadmap+for+Beginners&lang=en&timestamp=1798038800&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=408" alt="How to Become an AI Engineer in 2027 — Complete Roadmap for Beginners" title="How to Become an AI Engineer in 2027 — Complete Roadmap for Beginners">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=Si8S6vxCiRg&title=Why+Tom+Swarbrick+Is+Wrong+About+Artificial+Intelligence%21&lang=en&timestamp=1798104845&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=313">
+          <img src="https://ytcards.demolab.com/?id=Si8S6vxCiRg&title=Why+Tom+Swarbrick+Is+Wrong+About+Artificial+Intelligence%21&lang=en&timestamp=1798104845&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=313" alt="Why Tom Swarbrick Is Wrong About Artificial Intelligence!" title="Why Tom Swarbrick Is Wrong About Artificial Intelligence!">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=EKmdaYd6W4g" target="_blank">
+      <a href="https://www.youtube.com/watch?v=2cnRWICigak" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=EKmdaYd6W4g&title=Ep+651+-+McChristmas+%28feat.+Nate+Marshall%29&lang=en&timestamp=1798031600&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=4578">
-          <img src="https://ytcards.demolab.com/?id=EKmdaYd6W4g&title=Ep+651+-+McChristmas+%28feat.+Nate+Marshall%29&lang=en&timestamp=1798031600&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=4578" alt="Ep 651 - McChristmas (feat. Nate Marshall)" title="Ep 651 - McChristmas (feat. Nate Marshall)">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=2cnRWICigak&title=%27DOOMSDAY+SCENARIO%27%3A+Asra+Nomani+on+artificial+intelligence+cyberattacks&lang=en&timestamp=1798101245&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=232">
+          <img src="https://ytcards.demolab.com/?id=2cnRWICigak&title=%27DOOMSDAY+SCENARIO%27%3A+Asra+Nomani+on+artificial+intelligence+cyberattacks&lang=en&timestamp=1798101245&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=232" alt="'DOOMSDAY SCENARIO': Asra Nomani on artificial intelligence cyberattacks" title="'DOOMSDAY SCENARIO': Asra Nomani on artificial intelligence cyberattacks">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=E28Ro5IMDfs" target="_blank">
+      <a href="https://www.youtube.com/watch?v=MYQGssn2azk" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=E28Ro5IMDfs&title=What+Can+an+AI+Ring+Actually+Do%3F+Vocci+AI+Ring+Hands-On&lang=en&timestamp=1798038800&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=296">
-          <img src="https://ytcards.demolab.com/?id=E28Ro5IMDfs&title=What+Can+an+AI+Ring+Actually+Do%3F+Vocci+AI+Ring+Hands-On&lang=en&timestamp=1798038800&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=296" alt="What Can an AI Ring Actually Do? Vocci AI Ring Hands-On" title="What Can an AI Ring Actually Do? Vocci AI Ring Hands-On">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=MYQGssn2azk&title=I+Asked+Claude+What+the+Future+Would+Be+Like%2C+and+It+Created+This+Film+%7C+2026%3A+The+Last+Normal+Year&lang=en&timestamp=1798043645&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1059">
+          <img src="https://ytcards.demolab.com/?id=MYQGssn2azk&title=I+Asked+Claude+What+the+Future+Would+Be+Like%2C+and+It+Created+This+Film+%7C+2026%3A+The+Last+Normal+Year&lang=en&timestamp=1798043645&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1059" alt="I Asked Claude What the Future Would Be Like, and It Created This Film | 2026: The Last Normal Year" title="I Asked Claude What the Future Would Be Like, and It Created This Film | 2026: The Last Normal Year">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=gRPKnmJwwek" target="_blank">
+      <a href="https://www.youtube.com/watch?v=S9GZiuoP3OY" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=gRPKnmJwwek&title=Edited+150+Videos+in+One+Day+%7C+Claude+AI+Video+Editing+MasterClass+2027&lang=en&timestamp=1798024400&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=3178">
-          <img src="https://ytcards.demolab.com/?id=gRPKnmJwwek&title=Edited+150+Videos+in+One+Day+%7C+Claude+AI+Video+Editing+MasterClass+2027&lang=en&timestamp=1798024400&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=3178" alt="Edited 150 Videos in One Day | Claude AI Video Editing MasterClass 2027" title="Edited 150 Videos in One Day | Claude AI Video Editing MasterClass 2027">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=S9GZiuoP3OY&title=Why+AI+is+%27going+to+be+a+WHOLE+NEW+WORLD+for+Congress%27&lang=en&timestamp=1798043645&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=663">
+          <img src="https://ytcards.demolab.com/?id=S9GZiuoP3OY&title=Why+AI+is+%27going+to+be+a+WHOLE+NEW+WORLD+for+Congress%27&lang=en&timestamp=1798043645&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=663" alt="Why AI is 'going to be a WHOLE NEW WORLD for Congress'" title="Why AI is 'going to be a WHOLE NEW WORLD for Congress'">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=NsmJ12ad9Zw" target="_blank">
+      <a href="https://www.youtube.com/watch?v=p43nWRtNpXQ" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=NsmJ12ad9Zw&title=AI+Can+See+More+Than+You+Think&lang=en&timestamp=1798038800&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=536">
-          <img src="https://ytcards.demolab.com/?id=NsmJ12ad9Zw&title=AI+Can+See+More+Than+You+Think&lang=en&timestamp=1798038800&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=536" alt="AI Can See More Than You Think" title="AI Can See More Than You Think">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=p43nWRtNpXQ&title=2027%3A+AI+and+the+Future+of+Humanity+%7C+Emilio+Ortiz+%7C+Polymath+Perspective%3A+Episode+1&lang=en&timestamp=1798076045&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=8533">
+          <img src="https://ytcards.demolab.com/?id=p43nWRtNpXQ&title=2027%3A+AI+and+the+Future+of+Humanity+%7C+Emilio+Ortiz+%7C+Polymath+Perspective%3A+Episode+1&lang=en&timestamp=1798076045&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=8533" alt="2027: AI and the Future of Humanity | Emilio Ortiz | Polymath Perspective: Episode 1" title="2027: AI and the Future of Humanity | Emilio Ortiz | Polymath Perspective: Episode 1">
         </picture>
       </a>
     </td>
