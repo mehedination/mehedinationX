@@ -733,56 +733,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
       <a href="https://www.youtube.com/watch?v=NcjogL087yU" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=NcjogL087yU&title=AI+in+2027%3A+faster+than+anyone+expects+%7C+The+Economist&lang=en&timestamp=1798125065&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=599">
-          <img src="https://ytcards.demolab.com/?id=NcjogL087yU&title=AI+in+2027%3A+faster+than+anyone+expects+%7C+The+Economist&lang=en&timestamp=1798125065&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=599" alt="AI in 2027: faster than anyone expects | The Economist" title="AI in 2027: faster than anyone expects | The Economist">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=NcjogL087yU&title=AI+in+2027%3A+faster+than+anyone+expects+%7C+The+Economist&lang=en&timestamp=1798133564&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=599">
+          <img src="https://ytcards.demolab.com/?id=NcjogL087yU&title=AI+in+2027%3A+faster+than+anyone+expects+%7C+The+Economist&lang=en&timestamp=1798133564&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=599" alt="AI in 2027: faster than anyone expects | The Economist" title="AI in 2027: faster than anyone expects | The Economist">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=PoBEzmx1O_4" target="_blank">
+      <a href="https://www.youtube.com/watch?v=gnu19oapAd4" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=PoBEzmx1O_4&title=AI+Is+Now+Building+Itself...+What+Happens+To+YOU%2C+Year+By+Year&lang=en&timestamp=1798067465&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=2857">
-          <img src="https://ytcards.demolab.com/?id=PoBEzmx1O_4&title=AI+Is+Now+Building+Itself...+What+Happens+To+YOU%2C+Year+By+Year&lang=en&timestamp=1798067465&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=2857" alt="AI Is Now Building Itself... What Happens To YOU, Year By Year" title="AI Is Now Building Itself... What Happens To YOU, Year By Year">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=gnu19oapAd4&title=The+insane+progress+of+AI&lang=en&timestamp=1798169564&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1619">
+          <img src="https://ytcards.demolab.com/?id=gnu19oapAd4&title=The+insane+progress+of+AI&lang=en&timestamp=1798169564&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1619" alt="The insane progress of AI" title="The insane progress of AI">
         </picture>
       </a>
     </td>
     <td valign="top">
       <a href="https://www.youtube.com/watch?v=2cnRWICigak" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=2cnRWICigak&title=%27DOOMSDAY+SCENARIO%27%3A+Asra+Nomani+on+artificial+intelligence+cyberattacks&lang=en&timestamp=1798103465&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=232">
-          <img src="https://ytcards.demolab.com/?id=2cnRWICigak&title=%27DOOMSDAY+SCENARIO%27%3A+Asra+Nomani+on+artificial+intelligence+cyberattacks&lang=en&timestamp=1798103465&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=232" alt="'DOOMSDAY SCENARIO': Asra Nomani on artificial intelligence cyberattacks" title="'DOOMSDAY SCENARIO': Asra Nomani on artificial intelligence cyberattacks">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=2cnRWICigak&title=%27DOOMSDAY+SCENARIO%27%3A+Asra+Nomani+on+artificial+intelligence+cyberattacks&lang=en&timestamp=1798133564&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=232">
+          <img src="https://ytcards.demolab.com/?id=2cnRWICigak&title=%27DOOMSDAY+SCENARIO%27%3A+Asra+Nomani+on+artificial+intelligence+cyberattacks&lang=en&timestamp=1798133564&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=232" alt="'DOOMSDAY SCENARIO': Asra Nomani on artificial intelligence cyberattacks" title="'DOOMSDAY SCENARIO': Asra Nomani on artificial intelligence cyberattacks">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=Si8S6vxCiRg" target="_blank">
+      <a href="https://www.youtube.com/watch?v=oNfugEalCAY" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=Si8S6vxCiRg&title=Why+Tom+Swarbrick+Is+Wrong+About+Artificial+Intelligence%21&lang=en&timestamp=1798103465&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=313">
-          <img src="https://ytcards.demolab.com/?id=Si8S6vxCiRg&title=Why+Tom+Swarbrick+Is+Wrong+About+Artificial+Intelligence%21&lang=en&timestamp=1798103465&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=313" alt="Why Tom Swarbrick Is Wrong About Artificial Intelligence!" title="Why Tom Swarbrick Is Wrong About Artificial Intelligence!">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=oNfugEalCAY&title=OpenAI+reveals+new+details+about+unusual+experiment+involving+AI+%26+other+top+stories+%7C+Dec.+24&lang=en&timestamp=1798133564&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1449">
+          <img src="https://ytcards.demolab.com/?id=oNfugEalCAY&title=OpenAI+reveals+new+details+about+unusual+experiment+involving+AI+%26+other+top+stories+%7C+Dec.+24&lang=en&timestamp=1798133564&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1449" alt="OpenAI reveals new details about unusual experiment involving AI & other top stories | Dec. 24" title="OpenAI reveals new details about unusual experiment involving AI & other top stories | Dec. 24">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=S9GZiuoP3OY" target="_blank">
+      <a href="https://www.youtube.com/watch?v=1aiFYHiADNo" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=S9GZiuoP3OY&title=Why+AI+is+%27going+to+be+a+WHOLE+NEW+WORLD+for+Congress%27&lang=en&timestamp=1798060265&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=663">
-          <img src="https://ytcards.demolab.com/?id=S9GZiuoP3OY&title=Why+AI+is+%27going+to+be+a+WHOLE+NEW+WORLD+for+Congress%27&lang=en&timestamp=1798060265&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=663" alt="Why AI is 'going to be a WHOLE NEW WORLD for Congress'" title="Why AI is 'going to be a WHOLE NEW WORLD for Congress'">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=1aiFYHiADNo&title=OpenAI+boss+makes+urgent+call+for+action+on+advanced+AI+%7C+Simon+Marks&lang=en&timestamp=1798133564&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=453">
+          <img src="https://ytcards.demolab.com/?id=1aiFYHiADNo&title=OpenAI+boss+makes+urgent+call+for+action+on+advanced+AI+%7C+Simon+Marks&lang=en&timestamp=1798133564&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=453" alt="OpenAI boss makes urgent call for action on advanced AI | Simon Marks" title="OpenAI boss makes urgent call for action on advanced AI | Simon Marks">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=Otbk6BBOrSU" target="_blank">
+      <a href="https://www.youtube.com/watch?v=gNyceR67wOg" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=Otbk6BBOrSU&title=Is+Artificial+Intelligence+DESTROYING+the+U.S.+Job+Market%3F+-+Here%27s+the+Truth&lang=en&timestamp=1798060265&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=584">
-          <img src="https://ytcards.demolab.com/?id=Otbk6BBOrSU&title=Is+Artificial+Intelligence+DESTROYING+the+U.S.+Job+Market%3F+-+Here%27s+the+Truth&lang=en&timestamp=1798060265&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=584" alt="Is Artificial Intelligence DESTROYING the U.S. Job Market? - Here's the Truth" title="Is Artificial Intelligence DESTROYING the U.S. Job Market? - Here's the Truth">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=gNyceR67wOg&title=More+Attention+Heads+Won%27t+Explain+Human+Language+%E2%80%94+Yosef+Grodzinsky&lang=en&timestamp=1798137164&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=4825">
+          <img src="https://ytcards.demolab.com/?id=gNyceR67wOg&title=More+Attention+Heads+Won%27t+Explain+Human+Language+%E2%80%94+Yosef+Grodzinsky&lang=en&timestamp=1798137164&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=4825" alt="More Attention Heads Won't Explain Human Language — Yosef Grodzinsky" title="More Attention Heads Won't Explain Human Language — Yosef Grodzinsky">
         </picture>
       </a>
     </td>
