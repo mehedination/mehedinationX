@@ -734,56 +734,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
       <a href="https://www.youtube.com/watch?v=NcjogL087yU" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=NcjogL087yU&title=AI+in+2027%3A+faster+than+anyone+expects+%7C+The+Economist&lang=en&timestamp=1798133564&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=599">
-          <img src="https://ytcards.demolab.com/?id=NcjogL087yU&title=AI+in+2027%3A+faster+than+anyone+expects+%7C+The+Economist&lang=en&timestamp=1798133564&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=599" alt="AI in 2027: faster than anyone expects | The Economist" title="AI in 2027: faster than anyone expects | The Economist">
-        </picture>
-      </a>
-    </td>
-    <td valign="top">
-      <a href="https://www.youtube.com/watch?v=gnu19oapAd4" target="_blank">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=gnu19oapAd4&title=The+insane+progress+of+AI&lang=en&timestamp=1798169564&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1619">
-          <img src="https://ytcards.demolab.com/?id=gnu19oapAd4&title=The+insane+progress+of+AI&lang=en&timestamp=1798169564&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1619" alt="The insane progress of AI" title="The insane progress of AI">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=NcjogL087yU&title=2026+in+review%3A+AI%E2%80%99s+exponential+growth+%7C+The+Economist&lang=en&timestamp=1798151956&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=599">
+          <img src="https://ytcards.demolab.com/?id=NcjogL087yU&title=2026+in+review%3A+AI%E2%80%99s+exponential+growth+%7C+The+Economist&lang=en&timestamp=1798151956&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=599" alt="2026 in review: AI’s exponential growth | The Economist" title="2026 in review: AI’s exponential growth | The Economist">
         </picture>
       </a>
     </td>
     <td valign="top">
       <a href="https://www.youtube.com/watch?v=2cnRWICigak" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=2cnRWICigak&title=%27DOOMSDAY+SCENARIO%27%3A+Asra+Nomani+on+artificial+intelligence+cyberattacks&lang=en&timestamp=1798133564&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=232">
-          <img src="https://ytcards.demolab.com/?id=2cnRWICigak&title=%27DOOMSDAY+SCENARIO%27%3A+Asra+Nomani+on+artificial+intelligence+cyberattacks&lang=en&timestamp=1798133564&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=232" alt="'DOOMSDAY SCENARIO': Asra Nomani on artificial intelligence cyberattacks" title="'DOOMSDAY SCENARIO': Asra Nomani on artificial intelligence cyberattacks">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=2cnRWICigak&title=%27DOOMSDAY+SCENARIO%27%3A+Asra+Nomani+on+artificial+intelligence+cyberattacks&lang=en&timestamp=1798151956&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=232">
+          <img src="https://ytcards.demolab.com/?id=2cnRWICigak&title=%27DOOMSDAY+SCENARIO%27%3A+Asra+Nomani+on+artificial+intelligence+cyberattacks&lang=en&timestamp=1798151956&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=232" alt="'DOOMSDAY SCENARIO': Asra Nomani on artificial intelligence cyberattacks" title="'DOOMSDAY SCENARIO': Asra Nomani on artificial intelligence cyberattacks">
+        </picture>
+      </a>
+    </td>
+    <td valign="top">
+      <a href="https://www.youtube.com/watch?v=HZSI0NxhhFY" target="_blank">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=HZSI0NxhhFY&title=Humans+aren%27t+out+of+the+loop+yet%3A+4+AI+predictions+for+2027&lang=en&timestamp=1798191556&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=2357">
+          <img src="https://ytcards.demolab.com/?id=HZSI0NxhhFY&title=Humans+aren%27t+out+of+the+loop+yet%3A+4+AI+predictions+for+2027&lang=en&timestamp=1798191556&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=2357" alt="Humans aren't out of the loop yet: 4 AI predictions for 2027" title="Humans aren't out of the loop yet: 4 AI predictions for 2027">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=oNfugEalCAY" target="_blank">
+      <a href="https://www.youtube.com/watch?v=1aiFYHiADNo" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=oNfugEalCAY&title=OpenAI+reveals+new+details+about+unusual+experiment+involving+AI+%26+other+top+stories+%7C+Dec.+24&lang=en&timestamp=1798133564&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1449">
-          <img src="https://ytcards.demolab.com/?id=oNfugEalCAY&title=OpenAI+reveals+new+details+about+unusual+experiment+involving+AI+%26+other+top+stories+%7C+Dec.+24&lang=en&timestamp=1798133564&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1449" alt="OpenAI reveals new details about unusual experiment involving AI & other top stories | Dec. 24" title="OpenAI reveals new details about unusual experiment involving AI & other top stories | Dec. 24">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=1aiFYHiADNo&title=OpenAI+boss+makes+urgent+call+for+action+on+advanced+AI+%7C+Simon+Marks&lang=en&timestamp=1798151956&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=453">
+          <img src="https://ytcards.demolab.com/?id=1aiFYHiADNo&title=OpenAI+boss+makes+urgent+call+for+action+on+advanced+AI+%7C+Simon+Marks&lang=en&timestamp=1798151956&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=453" alt="OpenAI boss makes urgent call for action on advanced AI | Simon Marks" title="OpenAI boss makes urgent call for action on advanced AI | Simon Marks">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=1aiFYHiADNo" target="_blank">
+      <a href="https://www.youtube.com/watch?v=bCbN_lYxhhc" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=1aiFYHiADNo&title=OpenAI+boss+makes+urgent+call+for+action+on+advanced+AI+%7C+Simon+Marks&lang=en&timestamp=1798133564&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=453">
-          <img src="https://ytcards.demolab.com/?id=1aiFYHiADNo&title=OpenAI+boss+makes+urgent+call+for+action+on+advanced+AI+%7C+Simon+Marks&lang=en&timestamp=1798133564&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=453" alt="OpenAI boss makes urgent call for action on advanced AI | Simon Marks" title="OpenAI boss makes urgent call for action on advanced AI | Simon Marks">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=bCbN_lYxhhc&title=AI+is+getting+bottlenecked+next+year+%7C+Will+Guyat&lang=en&timestamp=1798151956&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1292">
+          <img src="https://ytcards.demolab.com/?id=bCbN_lYxhhc&title=AI+is+getting+bottlenecked+next+year+%7C+Will+Guyat&lang=en&timestamp=1798151956&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1292" alt="AI is getting bottlenecked next year | Will Guyat" title="AI is getting bottlenecked next year | Will Guyat">
         </picture>
       </a>
     </td>
     <td valign="top">
       <a href="https://www.youtube.com/watch?v=gNyceR67wOg" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=gNyceR67wOg&title=More+Attention+Heads+Won%27t+Explain+Human+Language+%E2%80%94+Yosef+Grodzinsky&lang=en&timestamp=1798137164&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=4825">
-          <img src="https://ytcards.demolab.com/?id=gNyceR67wOg&title=More+Attention+Heads+Won%27t+Explain+Human+Language+%E2%80%94+Yosef+Grodzinsky&lang=en&timestamp=1798137164&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=4825" alt="More Attention Heads Won't Explain Human Language — Yosef Grodzinsky" title="More Attention Heads Won't Explain Human Language — Yosef Grodzinsky">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=gNyceR67wOg&title=Chomsky%27s+Mentee+on+Language+and+AI+%E2%80%94+Yosef+Grodzinsky&lang=en&timestamp=1798151956&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=4825">
+          <img src="https://ytcards.demolab.com/?id=gNyceR67wOg&title=Chomsky%27s+Mentee+on+Language+and+AI+%E2%80%94+Yosef+Grodzinsky&lang=en&timestamp=1798151956&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=4825" alt="Chomsky's Mentee on Language and AI — Yosef Grodzinsky" title="Chomsky's Mentee on Language and AI — Yosef Grodzinsky">
         </picture>
       </a>
     </td>
