@@ -735,56 +735,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=NcjogL087yU" target="_blank">
+      <a href="https://www.youtube.com/watch?v=AsiIya5HanU" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=NcjogL087yU&title=2026+in+review%3A+AI%E2%80%99s+exponential+growth+%7C+The+Economist&lang=en&timestamp=1798151956&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=599">
-          <img src="https://ytcards.demolab.com/?id=NcjogL087yU&title=2026+in+review%3A+AI%E2%80%99s+exponential+growth+%7C+The+Economist&lang=en&timestamp=1798151956&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=599" alt="2026 in review: AI’s exponential growth | The Economist" title="2026 in review: AI’s exponential growth | The Economist">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=AsiIya5HanU&title=What+to+expect+from+AI+in+2027&lang=en&timestamp=1798246218&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1607">
+          <img src="https://ytcards.demolab.com/?id=AsiIya5HanU&title=What+to+expect+from+AI+in+2027&lang=en&timestamp=1798246218&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1607" alt="What to expect from AI in 2027" title="What to expect from AI in 2027">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=2cnRWICigak" target="_blank">
+      <a href="https://www.youtube.com/watch?v=dTCsy5XyhGw" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=2cnRWICigak&title=%27DOOMSDAY+SCENARIO%27%3A+Asra+Nomani+on+artificial+intelligence+cyberattacks&lang=en&timestamp=1798151956&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=232">
-          <img src="https://ytcards.demolab.com/?id=2cnRWICigak&title=%27DOOMSDAY+SCENARIO%27%3A+Asra+Nomani+on+artificial+intelligence+cyberattacks&lang=en&timestamp=1798151956&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=232" alt="'DOOMSDAY SCENARIO': Asra Nomani on artificial intelligence cyberattacks" title="'DOOMSDAY SCENARIO': Asra Nomani on artificial intelligence cyberattacks">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=dTCsy5XyhGw&title=SPECIAL%3A+Iran-Linked+Operatives+Used+America%E2%80%99s+Own+AI+to+Find+U.S.+Navy+Targets+%7C+TBN+Israel&lang=en&timestamp=1798239018&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=2136">
+          <img src="https://ytcards.demolab.com/?id=dTCsy5XyhGw&title=SPECIAL%3A+Iran-Linked+Operatives+Used+America%E2%80%99s+Own+AI+to+Find+U.S.+Navy+Targets+%7C+TBN+Israel&lang=en&timestamp=1798239018&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=2136" alt="SPECIAL: Iran-Linked Operatives Used America’s Own AI to Find U.S. Navy Targets | TBN Israel" title="SPECIAL: Iran-Linked Operatives Used America’s Own AI to Find U.S. Navy Targets | TBN Israel">
         </picture>
       </a>
     </td>
     <td valign="top">
       <a href="https://www.youtube.com/watch?v=HZSI0NxhhFY" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=HZSI0NxhhFY&title=Humans+aren%27t+out+of+the+loop+yet%3A+4+AI+predictions+for+2027&lang=en&timestamp=1798191556&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=2357">
-          <img src="https://ytcards.demolab.com/?id=HZSI0NxhhFY&title=Humans+aren%27t+out+of+the+loop+yet%3A+4+AI+predictions+for+2027&lang=en&timestamp=1798191556&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=2357" alt="Humans aren't out of the loop yet: 4 AI predictions for 2027" title="Humans aren't out of the loop yet: 4 AI predictions for 2027">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=HZSI0NxhhFY&title=Humans+aren%27t+out+of+the+loop+yet%3A+4+AI+predictions+for+2027&lang=en&timestamp=1798192218&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=2357">
+          <img src="https://ytcards.demolab.com/?id=HZSI0NxhhFY&title=Humans+aren%27t+out+of+the+loop+yet%3A+4+AI+predictions+for+2027&lang=en&timestamp=1798192218&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=2357" alt="Humans aren't out of the loop yet: 4 AI predictions for 2027" title="Humans aren't out of the loop yet: 4 AI predictions for 2027">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=1aiFYHiADNo" target="_blank">
+      <a href="https://www.youtube.com/watch?v=kb2Z0mZryNI" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=1aiFYHiADNo&title=OpenAI+boss+makes+urgent+call+for+action+on+advanced+AI+%7C+Simon+Marks&lang=en&timestamp=1798151956&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=453">
-          <img src="https://ytcards.demolab.com/?id=1aiFYHiADNo&title=OpenAI+boss+makes+urgent+call+for+action+on+advanced+AI+%7C+Simon+Marks&lang=en&timestamp=1798151956&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=453" alt="OpenAI boss makes urgent call for action on advanced AI | Simon Marks" title="OpenAI boss makes urgent call for action on advanced AI | Simon Marks">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=kb2Z0mZryNI&title=Local+AI+-+Full+Guide+to+Actually+Using+It+%28Not+Just+Chatting%29&lang=en&timestamp=1798206618&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1416">
+          <img src="https://ytcards.demolab.com/?id=kb2Z0mZryNI&title=Local+AI+-+Full+Guide+to+Actually+Using+It+%28Not+Just+Chatting%29&lang=en&timestamp=1798206618&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1416" alt="Local AI - Full Guide to Actually Using It (Not Just Chatting)" title="Local AI - Full Guide to Actually Using It (Not Just Chatting)">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=bCbN_lYxhhc" target="_blank">
+      <a href="https://www.youtube.com/watch?v=FvqVJAD1sN4" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=bCbN_lYxhhc&title=AI+is+getting+bottlenecked+next+year+%7C+Will+Guyat&lang=en&timestamp=1798151956&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1292">
-          <img src="https://ytcards.demolab.com/?id=bCbN_lYxhhc&title=AI+is+getting+bottlenecked+next+year+%7C+Will+Guyat&lang=en&timestamp=1798151956&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1292" alt="AI is getting bottlenecked next year | Will Guyat" title="AI is getting bottlenecked next year | Will Guyat">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=FvqVJAD1sN4&title=What+Could+AI+Change+in+2027%3F+A+Month-by-Month+Look&lang=en&timestamp=1798228218&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1485">
+          <img src="https://ytcards.demolab.com/?id=FvqVJAD1sN4&title=What+Could+AI+Change+in+2027%3F+A+Month-by-Month+Look&lang=en&timestamp=1798228218&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1485" alt="What Could AI Change in 2027? A Month-by-Month Look" title="What Could AI Change in 2027? A Month-by-Month Look">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=gNyceR67wOg" target="_blank">
+      <a href="https://www.youtube.com/watch?v=bPElp_fMrcY" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=gNyceR67wOg&title=Chomsky%27s+Mentee+on+Language+and+AI+%E2%80%94+Yosef+Grodzinsky&lang=en&timestamp=1798151956&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=4825">
-          <img src="https://ytcards.demolab.com/?id=gNyceR67wOg&title=Chomsky%27s+Mentee+on+Language+and+AI+%E2%80%94+Yosef+Grodzinsky&lang=en&timestamp=1798151956&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=4825" alt="Chomsky's Mentee on Language and AI — Yosef Grodzinsky" title="Chomsky's Mentee on Language and AI — Yosef Grodzinsky">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=bPElp_fMrcY&title=Therapist+claims+AI+STOLE+their+identity+in+SHOCKING+report&lang=en&timestamp=1798203018&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=591">
+          <img src="https://ytcards.demolab.com/?id=bPElp_fMrcY&title=Therapist+claims+AI+STOLE+their+identity+in+SHOCKING+report&lang=en&timestamp=1798203018&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=591" alt="Therapist claims AI STOLE their identity in SHOCKING report" title="Therapist claims AI STOLE their identity in SHOCKING report">
         </picture>
       </a>
     </td>
