@@ -736,56 +736,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=AsiIya5HanU" target="_blank">
+      <a href="https://www.youtube.com/watch?v=QHnCyfTEmV4" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=AsiIya5HanU&title=What+to+expect+from+AI+in+2027&lang=en&timestamp=1798246218&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1607">
-          <img src="https://ytcards.demolab.com/?id=AsiIya5HanU&title=What+to+expect+from+AI+in+2027&lang=en&timestamp=1798246218&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1607" alt="What to expect from AI in 2027" title="What to expect from AI in 2027">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=QHnCyfTEmV4&title=AI+reports+from+2026+%7C+60+Minutes+Full+Episodes&lang=en&timestamp=1798289837&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=6408">
+          <img src="https://ytcards.demolab.com/?id=QHnCyfTEmV4&title=AI+reports+from+2026+%7C+60+Minutes+Full+Episodes&lang=en&timestamp=1798289837&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=6408" alt="AI reports from 2026 | 60 Minutes Full Episodes" title="AI reports from 2026 | 60 Minutes Full Episodes">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=dTCsy5XyhGw" target="_blank">
+      <a href="https://www.youtube.com/watch?v=T99XqdoOYKA" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=dTCsy5XyhGw&title=SPECIAL%3A+Iran-Linked+Operatives+Used+America%E2%80%99s+Own+AI+to+Find+U.S.+Navy+Targets+%7C+TBN+Israel&lang=en&timestamp=1798239018&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=2136">
-          <img src="https://ytcards.demolab.com/?id=dTCsy5XyhGw&title=SPECIAL%3A+Iran-Linked+Operatives+Used+America%E2%80%99s+Own+AI+to+Find+U.S.+Navy+Targets+%7C+TBN+Israel&lang=en&timestamp=1798239018&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=2136" alt="SPECIAL: Iran-Linked Operatives Used America’s Own AI to Find U.S. Navy Targets | TBN Israel" title="SPECIAL: Iran-Linked Operatives Used America’s Own AI to Find U.S. Navy Targets | TBN Israel">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=T99XqdoOYKA&title=Ex-Google+CEO%3A+No+One+Sees+How+Bad+This+Is+About+To+Get&lang=en&timestamp=1798304237&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1546">
+          <img src="https://ytcards.demolab.com/?id=T99XqdoOYKA&title=Ex-Google+CEO%3A+No+One+Sees+How+Bad+This+Is+About+To+Get&lang=en&timestamp=1798304237&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1546" alt="Ex-Google CEO: No One Sees How Bad This Is About To Get" title="Ex-Google CEO: No One Sees How Bad This Is About To Get">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=HZSI0NxhhFY" target="_blank">
+      <a href="https://www.youtube.com/watch?v=8Wbm0avdtic" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=HZSI0NxhhFY&title=Humans+aren%27t+out+of+the+loop+yet%3A+4+AI+predictions+for+2027&lang=en&timestamp=1798192218&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=2357">
-          <img src="https://ytcards.demolab.com/?id=HZSI0NxhhFY&title=Humans+aren%27t+out+of+the+loop+yet%3A+4+AI+predictions+for+2027&lang=en&timestamp=1798192218&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=2357" alt="Humans aren't out of the loop yet: 4 AI predictions for 2027" title="Humans aren't out of the loop yet: 4 AI predictions for 2027">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=8Wbm0avdtic&title=Artificial+Intelligence+Must+Die.&lang=en&timestamp=1798315037&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1639">
+          <img src="https://ytcards.demolab.com/?id=8Wbm0avdtic&title=Artificial+Intelligence+Must+Die.&lang=en&timestamp=1798315037&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1639" alt="Artificial Intelligence Must Die." title="Artificial Intelligence Must Die.">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=kb2Z0mZryNI" target="_blank">
+      <a href="https://www.youtube.com/watch?v=N2xLK22bAhs" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=kb2Z0mZryNI&title=Local+AI+-+Full+Guide+to+Actually+Using+It+%28Not+Just+Chatting%29&lang=en&timestamp=1798206618&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1416">
-          <img src="https://ytcards.demolab.com/?id=kb2Z0mZryNI&title=Local+AI+-+Full+Guide+to+Actually+Using+It+%28Not+Just+Chatting%29&lang=en&timestamp=1798206618&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1416" alt="Local AI - Full Guide to Actually Using It (Not Just Chatting)" title="Local AI - Full Guide to Actually Using It (Not Just Chatting)">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=N2xLK22bAhs&title=What+Exactly+Is+Artificial+Intelligence%3F+And+How+Does+It+Really+Work%3F&lang=en&timestamp=1798325837&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=499">
+          <img src="https://ytcards.demolab.com/?id=N2xLK22bAhs&title=What+Exactly+Is+Artificial+Intelligence%3F+And+How+Does+It+Really+Work%3F&lang=en&timestamp=1798325837&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=499" alt="What Exactly Is Artificial Intelligence? And How Does It Really Work?" title="What Exactly Is Artificial Intelligence? And How Does It Really Work?">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=FvqVJAD1sN4" target="_blank">
+      <a href="https://www.youtube.com/watch?v=c55mQ8_hZnM" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=FvqVJAD1sN4&title=What+Could+AI+Change+in+2027%3F+A+Month-by-Month+Look&lang=en&timestamp=1798228218&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1485">
-          <img src="https://ytcards.demolab.com/?id=FvqVJAD1sN4&title=What+Could+AI+Change+in+2027%3F+A+Month-by-Month+Look&lang=en&timestamp=1798228218&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1485" alt="What Could AI Change in 2027? A Month-by-Month Look" title="What Could AI Change in 2027? A Month-by-Month Look">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=c55mQ8_hZnM&title=What+Researchers+Just+Discovered+Inside+Anthropic+Is+TERRIFYING%E2%80%A6&lang=en&timestamp=1798300637&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=952">
+          <img src="https://ytcards.demolab.com/?id=c55mQ8_hZnM&title=What+Researchers+Just+Discovered+Inside+Anthropic+Is+TERRIFYING%E2%80%A6&lang=en&timestamp=1798300637&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=952" alt="What Researchers Just Discovered Inside Anthropic Is TERRIFYING…" title="What Researchers Just Discovered Inside Anthropic Is TERRIFYING…">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=bPElp_fMrcY" target="_blank">
+      <a href="https://www.youtube.com/watch?v=IGtJ_O40qXY" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=bPElp_fMrcY&title=Therapist+claims+AI+STOLE+their+identity+in+SHOCKING+report&lang=en&timestamp=1798203018&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=591">
-          <img src="https://ytcards.demolab.com/?id=bPElp_fMrcY&title=Therapist+claims+AI+STOLE+their+identity+in+SHOCKING+report&lang=en&timestamp=1798203018&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=591" alt="Therapist claims AI STOLE their identity in SHOCKING report" title="Therapist claims AI STOLE their identity in SHOCKING report">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=IGtJ_O40qXY&title=The+Best+AI+Is+Being+Kept+From+You+Says+Eric+Weinstein&lang=en&timestamp=1798315037&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=2330">
+          <img src="https://ytcards.demolab.com/?id=IGtJ_O40qXY&title=The+Best+AI+Is+Being+Kept+From+You+Says+Eric+Weinstein&lang=en&timestamp=1798315037&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=2330" alt="The Best AI Is Being Kept From You Says Eric Weinstein" title="The Best AI Is Being Kept From You Says Eric Weinstein">
         </picture>
       </a>
     </td>
