@@ -739,56 +739,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
+      <a href="https://www.youtube.com/watch?v=PwEQuQYn0ZY" target="_blank">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=PwEQuQYn0ZY&title=Is+it+too+late+to+slow+down+the+AI+race%3F&lang=en&timestamp=1798403822&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=448">
+          <img src="https://ytcards.demolab.com/?id=PwEQuQYn0ZY&title=Is+it+too+late+to+slow+down+the+AI+race%3F&lang=en&timestamp=1798403822&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=448" alt="Is it too late to slow down the AI race?" title="Is it too late to slow down the AI race?">
+        </picture>
+      </a>
+    </td>
+    <td valign="top">
       <a href="https://www.youtube.com/watch?v=IGtJ_O40qXY" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=IGtJ_O40qXY&title=The+Best+AI+Is+Being+Kept+From+You+Says+Eric+Weinstein&lang=en&timestamp=1798313472&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=2330">
-          <img src="https://ytcards.demolab.com/?id=IGtJ_O40qXY&title=The+Best+AI+Is+Being+Kept+From+You+Says+Eric+Weinstein&lang=en&timestamp=1798313472&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=2330" alt="The Best AI Is Being Kept From You Says Eric Weinstein" title="The Best AI Is Being Kept From You Says Eric Weinstein">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=IGtJ_O40qXY&title=The+Best+AI+Is+Being+Kept+From+You+Says+Eric+Weinstein&lang=en&timestamp=1798328222&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=2330">
+          <img src="https://ytcards.demolab.com/?id=IGtJ_O40qXY&title=The+Best+AI+Is+Being+Kept+From+You+Says+Eric+Weinstein&lang=en&timestamp=1798328222&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=2330" alt="The Best AI Is Being Kept From You Says Eric Weinstein" title="The Best AI Is Being Kept From You Says Eric Weinstein">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=QHnCyfTEmV4" target="_blank">
+      <a href="https://www.youtube.com/watch?v=WSLotUrr9bU" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=QHnCyfTEmV4&title=AI+reports+from+2026+%7C+60+Minutes+Full+Episodes&lang=en&timestamp=1798313472&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=6408">
-          <img src="https://ytcards.demolab.com/?id=QHnCyfTEmV4&title=AI+reports+from+2026+%7C+60+Minutes+Full+Episodes&lang=en&timestamp=1798313472&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=6408" alt="AI reports from 2026 | 60 Minutes Full Episodes" title="AI reports from 2026 | 60 Minutes Full Episodes">
-        </picture>
-      </a>
-    </td>
-    <td valign="top">
-      <a href="https://www.youtube.com/watch?v=N2xLK22bAhs" target="_blank">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=N2xLK22bAhs&title=What+Exactly+Is+Artificial+Intelligence%3F+And+How+Does+It+Really+Work%3F&lang=en&timestamp=1798324272&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=499">
-          <img src="https://ytcards.demolab.com/?id=N2xLK22bAhs&title=What+Exactly+Is+Artificial+Intelligence%3F+And+How+Does+It+Really+Work%3F&lang=en&timestamp=1798324272&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=499" alt="What Exactly Is Artificial Intelligence? And How Does It Really Work?" title="What Exactly Is Artificial Intelligence? And How Does It Really Work?">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=WSLotUrr9bU&title=Five+stories+to+watch+in+2027+%7C+The+Economist&lang=en&timestamp=1798396622&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=827">
+          <img src="https://ytcards.demolab.com/?id=WSLotUrr9bU&title=Five+stories+to+watch+in+2027+%7C+The+Economist&lang=en&timestamp=1798396622&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=827" alt="Five stories to watch in 2027 | The Economist" title="Five stories to watch in 2027 | The Economist">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
+      <a href="https://www.youtube.com/watch?v=N2xLK22bAhs" target="_blank">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=N2xLK22bAhs&title=What+Exactly+Is+Artificial+Intelligence%3F+And+How+Does+It+Really+Work%3F&lang=en&timestamp=1798328222&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=499">
+          <img src="https://ytcards.demolab.com/?id=N2xLK22bAhs&title=What+Exactly+Is+Artificial+Intelligence%3F+And+How+Does+It+Really+Work%3F&lang=en&timestamp=1798328222&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=499" alt="What Exactly Is Artificial Intelligence? And How Does It Really Work?" title="What Exactly Is Artificial Intelligence? And How Does It Really Work?">
+        </picture>
+      </a>
+    </td>
+    <td valign="top">
+      <a href="https://www.youtube.com/watch?v=V90CcCTt3E4" target="_blank">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=V90CcCTt3E4&title=WARNING+as+ATTACK+Will+Happen+in+Just+6+Months&lang=en&timestamp=1798393022&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=625">
+          <img src="https://ytcards.demolab.com/?id=V90CcCTt3E4&title=WARNING+as+ATTACK+Will+Happen+in+Just+6+Months&lang=en&timestamp=1798393022&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=625" alt="WARNING as ATTACK Will Happen in Just 6 Months" title="WARNING as ATTACK Will Happen in Just 6 Months">
+        </picture>
+      </a>
+    </td>
+    <td valign="top">
       <a href="https://www.youtube.com/watch?v=8Wbm0avdtic" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=8Wbm0avdtic&title=Artificial+Intelligence+Must+Die.&lang=en&timestamp=1798313472&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1639">
-          <img src="https://ytcards.demolab.com/?id=8Wbm0avdtic&title=Artificial+Intelligence+Must+Die.&lang=en&timestamp=1798313472&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1639" alt="Artificial Intelligence Must Die." title="Artificial Intelligence Must Die.">
-        </picture>
-      </a>
-    </td>
-    <td valign="top">
-      <a href="https://www.youtube.com/watch?v=snNN0h6enT8" target="_blank">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=snNN0h6enT8&title=OpenAI+reveals+astonishing+new+AI+technology+coming+in+2027&lang=en&timestamp=1798320672&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=356">
-          <img src="https://ytcards.demolab.com/?id=snNN0h6enT8&title=OpenAI+reveals+astonishing+new+AI+technology+coming+in+2027&lang=en&timestamp=1798320672&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=356" alt="OpenAI reveals astonishing new AI technology coming in 2027" title="OpenAI reveals astonishing new AI technology coming in 2027">
-        </picture>
-      </a>
-    </td>
-    <td valign="top">
-      <a href="https://www.youtube.com/watch?v=sKakSRGdYHs" target="_blank">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=sKakSRGdYHs&title=Pope+Leo+warns+about+artificial+intelligence+in+Christmas+message&lang=en&timestamp=1798313472&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=46">
-          <img src="https://ytcards.demolab.com/?id=sKakSRGdYHs&title=Pope+Leo+warns+about+artificial+intelligence+in+Christmas+message&lang=en&timestamp=1798313472&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=46" alt="Pope Leo warns about artificial intelligence in Christmas message" title="Pope Leo warns about artificial intelligence in Christmas message">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=8Wbm0avdtic&title=Artificial+Intelligence+Must+Die.&lang=en&timestamp=1798328222&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1639">
+          <img src="https://ytcards.demolab.com/?id=8Wbm0avdtic&title=Artificial+Intelligence+Must+Die.&lang=en&timestamp=1798328222&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1639" alt="Artificial Intelligence Must Die." title="Artificial Intelligence Must Die.">
         </picture>
       </a>
     </td>
