@@ -741,56 +741,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=PwEQuQYn0ZY" target="_blank">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=PwEQuQYn0ZY&title=The+dangers+of+AI+are+growing%2C+so+why+aren%E2%80%99t+we+slowing+down+the+AI+race%3F&lang=en&timestamp=1798404172&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=448">
-          <img src="https://ytcards.demolab.com/?id=PwEQuQYn0ZY&title=The+dangers+of+AI+are+growing%2C+so+why+aren%E2%80%99t+we+slowing+down+the+AI+race%3F&lang=en&timestamp=1798404172&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=448" alt="The dangers of AI are growing, so why aren’t we slowing down the AI race?" title="The dangers of AI are growing, so why aren’t we slowing down the AI race?">
-        </picture>
-      </a>
-    </td>
-    <td valign="top">
       <a href="https://www.youtube.com/watch?v=8VaxRMgN2EM" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=8VaxRMgN2EM&title=%E2%80%98We+can+create+beings+that+aren%27t+the+results+of+evolution%E2%80%99%3A+Hinton+on+AI&lang=en&timestamp=1798389772&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=648">
-          <img src="https://ytcards.demolab.com/?id=8VaxRMgN2EM&title=%E2%80%98We+can+create+beings+that+aren%27t+the+results+of+evolution%E2%80%99%3A+Hinton+on+AI&lang=en&timestamp=1798389772&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=648" alt="‘We can create beings that aren't the results of evolution’: Hinton on AI" title="‘We can create beings that aren't the results of evolution’: Hinton on AI">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=8VaxRMgN2EM&title=%E2%80%98We+can+create+beings+that+aren%27t+the+results+of+evolution%E2%80%99%3A+Hinton+on+AI&lang=en&timestamp=1798390877&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=648">
+          <img src="https://ytcards.demolab.com/?id=8VaxRMgN2EM&title=%E2%80%98We+can+create+beings+that+aren%27t+the+results+of+evolution%E2%80%99%3A+Hinton+on+AI&lang=en&timestamp=1798390877&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=648" alt="‘We can create beings that aren't the results of evolution’: Hinton on AI" title="‘We can create beings that aren't the results of evolution’: Hinton on AI">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=AyG9y95ZJpk" target="_blank">
+      <a href="https://www.youtube.com/watch?v=PwEQuQYn0ZY" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=AyG9y95ZJpk&title=If+humans+lose+control+of+AI%2C+%E2%80%98the+results+could+be+cataclysmic%E2%80%99%3A+Sanders&lang=en&timestamp=1798389772&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=428">
-          <img src="https://ytcards.demolab.com/?id=AyG9y95ZJpk&title=If+humans+lose+control+of+AI%2C+%E2%80%98the+results+could+be+cataclysmic%E2%80%99%3A+Sanders&lang=en&timestamp=1798389772&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=428" alt="If humans lose control of AI, ‘the results could be cataclysmic’: Sanders" title="If humans lose control of AI, ‘the results could be cataclysmic’: Sanders">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=PwEQuQYn0ZY&title=Is+the+AI+race+a+Prisoner%E2%80%99s+Dilemma%3F&lang=en&timestamp=1798401677&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=448">
+          <img src="https://ytcards.demolab.com/?id=PwEQuQYn0ZY&title=Is+the+AI+race+a+Prisoner%E2%80%99s+Dilemma%3F&lang=en&timestamp=1798401677&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=448" alt="Is the AI race a Prisoner’s Dilemma?" title="Is the AI race a Prisoner’s Dilemma?">
+        </picture>
+      </a>
+    </td>
+    <td valign="top">
+      <a href="https://www.youtube.com/watch?v=JB5VULMRP5I" target="_blank">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=JB5VULMRP5I&title=This+Week+with+George+Stephanopoulos+Full+Broadcast+-+Sunday%2C+December+27%2C+2026&lang=en&timestamp=1798398077&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=2826">
+          <img src="https://ytcards.demolab.com/?id=JB5VULMRP5I&title=This+Week+with+George+Stephanopoulos+Full+Broadcast+-+Sunday%2C+December+27%2C+2026&lang=en&timestamp=1798398077&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=2826" alt="This Week with George Stephanopoulos Full Broadcast - Sunday, December 27, 2026" title="This Week with George Stephanopoulos Full Broadcast - Sunday, December 27, 2026">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=JB5VULMRP5I" target="_blank">
+      <a href="https://www.youtube.com/watch?v=AyG9y95ZJpk" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=JB5VULMRP5I&title=This+Week+with+George+Stephanopoulos+Full+Broadcast+-+Sunday%2C+December+27%2C+2026&lang=en&timestamp=1798400572&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=2826">
-          <img src="https://ytcards.demolab.com/?id=JB5VULMRP5I&title=This+Week+with+George+Stephanopoulos+Full+Broadcast+-+Sunday%2C+December+27%2C+2026&lang=en&timestamp=1798400572&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=2826" alt="This Week with George Stephanopoulos Full Broadcast - Sunday, December 27, 2026" title="This Week with George Stephanopoulos Full Broadcast - Sunday, December 27, 2026">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=AyG9y95ZJpk&title=If+humans+lose+control+of+AI%2C+%E2%80%98the+results+could+be+cataclysmic%E2%80%99%3A+Sanders&lang=en&timestamp=1798390877&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=428">
+          <img src="https://ytcards.demolab.com/?id=AyG9y95ZJpk&title=If+humans+lose+control+of+AI%2C+%E2%80%98the+results+could+be+cataclysmic%E2%80%99%3A+Sanders&lang=en&timestamp=1798390877&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=428" alt="If humans lose control of AI, ‘the results could be cataclysmic’: Sanders" title="If humans lose control of AI, ‘the results could be cataclysmic’: Sanders">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=UMSb_Ent454" target="_blank">
+      <a href="https://www.youtube.com/watch?v=eRaa9M2IstI" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=UMSb_Ent454&title=Why+AI+Safety+Requires+More+Than+Behavioral+Testing+%7C+Nick+Bostrom&lang=en&timestamp=1798389772&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1641">
-          <img src="https://ytcards.demolab.com/?id=UMSb_Ent454&title=Why+AI+Safety+Requires+More+Than+Behavioral+Testing+%7C+Nick+Bostrom&lang=en&timestamp=1798389772&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1641" alt="Why AI Safety Requires More Than Behavioral Testing | Nick Bostrom" title="Why AI Safety Requires More Than Behavioral Testing | Nick Bostrom">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=eRaa9M2IstI&title=Why+Is+Sam+Altman+Preparing+for+Doomsday%3F+%7C+AI+Apocalypse+%7C+OpenAI&lang=en&timestamp=1798452077&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=294">
+          <img src="https://ytcards.demolab.com/?id=eRaa9M2IstI&title=Why+Is+Sam+Altman+Preparing+for+Doomsday%3F+%7C+AI+Apocalypse+%7C+OpenAI&lang=en&timestamp=1798452077&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=294" alt="Why Is Sam Altman Preparing for Doomsday? | AI Apocalypse | OpenAI" title="Why Is Sam Altman Preparing for Doomsday? | AI Apocalypse | OpenAI">
         </picture>
       </a>
     </td>
     <td valign="top">
       <a href="https://www.youtube.com/watch?v=X5LMlzByXRQ" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=X5LMlzByXRQ&title=AI+is+breaking+the+internet.+Here%E2%80%99s+how.&lang=en&timestamp=1798382572&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=505">
-          <img src="https://ytcards.demolab.com/?id=X5LMlzByXRQ&title=AI+is+breaking+the+internet.+Here%E2%80%99s+how.&lang=en&timestamp=1798382572&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=505" alt="AI is breaking the internet. Here’s how." title="AI is breaking the internet. Here’s how.">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=X5LMlzByXRQ&title=AI+is+breaking+the+internet.+Here%E2%80%99s+how.&lang=en&timestamp=1798387277&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=505">
+          <img src="https://ytcards.demolab.com/?id=X5LMlzByXRQ&title=AI+is+breaking+the+internet.+Here%E2%80%99s+how.&lang=en&timestamp=1798387277&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=505" alt="AI is breaking the internet. Here’s how." title="AI is breaking the internet. Here’s how.">
         </picture>
       </a>
     </td>
