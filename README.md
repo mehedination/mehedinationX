@@ -745,56 +745,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
+      <a href="https://www.youtube.com/watch?v=q3MnMQ8ttLY" target="_blank">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=q3MnMQ8ttLY&title=AI+was+HARD+Until+I+Learned+these+Fundamentals+%7C+AI+System+Design+Course+%231&lang=en&timestamp=1798497486&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1807">
+          <img src="https://ytcards.demolab.com/?id=q3MnMQ8ttLY&title=AI+was+HARD+Until+I+Learned+these+Fundamentals+%7C+AI+System+Design+Course+%231&lang=en&timestamp=1798497486&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1807" alt="AI was HARD Until I Learned these Fundamentals | AI System Design Course #1" title="AI was HARD Until I Learned these Fundamentals | AI System Design Course #1">
+        </picture>
+      </a>
+    </td>
+    <td valign="top">
+      <a href="https://www.youtube.com/watch?v=1UDYWmmcplE" target="_blank">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=1UDYWmmcplE&title=The+New+Age+of+AI+Models+We+Can+t+Use&lang=en&timestamp=1798497486&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1954">
+          <img src="https://ytcards.demolab.com/?id=1UDYWmmcplE&title=The+New+Age+of+AI+Models+We+Can+t+Use&lang=en&timestamp=1798497486&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1954" alt="The New Age of AI Models We Can t Use" title="The New Age of AI Models We Can t Use">
+        </picture>
+      </a>
+    </td>
+    <td valign="top">
       <a href="https://www.youtube.com/watch?v=vrru1R0i2KY" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=vrru1R0i2KY&title=Prologue+%7C+Introduction+to+Artificial+Intelligence+%28AI+50%29&lang=en&timestamp=1798557973&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=50">
-          <img src="https://ytcards.demolab.com/?id=vrru1R0i2KY&title=Prologue+%7C+Introduction+to+Artificial+Intelligence+%28AI+50%29&lang=en&timestamp=1798557973&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=50" alt="Prologue | Introduction to Artificial Intelligence (AI 50)" title="Prologue | Introduction to Artificial Intelligence (AI 50)">
-        </picture>
-      </a>
-    </td>
-    <td valign="top">
-      <a href="https://www.youtube.com/watch?v=wmt_ECNExnE" target="_blank">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=wmt_ECNExnE&title=AI+in+2027%3A+The+Future+of+Artificial+Intelligence+Is+Closer+Than+You+Think%21+%F0%9F%A4%96&lang=en&timestamp=1798559473&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=313">
-          <img src="https://ytcards.demolab.com/?id=wmt_ECNExnE&title=AI+in+2027%3A+The+Future+of+Artificial+Intelligence+Is+Closer+Than+You+Think%21+%F0%9F%A4%96&lang=en&timestamp=1798559473&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=313" alt="AI in 2027: The Future of Artificial Intelligence Is Closer Than You Think! 🤖" title="AI in 2027: The Future of Artificial Intelligence Is Closer Than You Think! 🤖">
-        </picture>
-      </a>
-    </td>
-    <td valign="top">
-      <a href="https://www.youtube.com/watch?v=owEMKWDD8uE" target="_blank">
-        <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=owEMKWDD8uE&title=Artificial+Intelligence+-+the+Next+Colonial+Power%3F&lang=en&timestamp=1798475173&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=695">
-          <img src="https://ytcards.demolab.com/?id=owEMKWDD8uE&title=Artificial+Intelligence+-+the+Next+Colonial+Power%3F&lang=en&timestamp=1798475173&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=695" alt="Artificial Intelligence - the Next Colonial Power?" title="Artificial Intelligence - the Next Colonial Power?">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=vrru1R0i2KY&title=Prologue+%7C+Introduction+to+Artificial+Intelligence+%28AI+50%29&lang=en&timestamp=1798558686&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=50">
+          <img src="https://ytcards.demolab.com/?id=vrru1R0i2KY&title=Prologue+%7C+Introduction+to+Artificial+Intelligence+%28AI+50%29&lang=en&timestamp=1798558686&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=50" alt="Prologue | Introduction to Artificial Intelligence (AI 50)" title="Prologue | Introduction to Artificial Intelligence (AI 50)">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=QIJgONUKKn0" target="_blank">
+      <a href="https://www.youtube.com/watch?v=aC2qcJDXvww" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=QIJgONUKKn0&title=I+Asked+AI+to+Show+Me+What+Happens+After+the+Singularity%E2%80%A6+This+Is+What+It+Made.&lang=en&timestamp=1798478773&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=361">
-          <img src="https://ytcards.demolab.com/?id=QIJgONUKKn0&title=I+Asked+AI+to+Show+Me+What+Happens+After+the+Singularity%E2%80%A6+This+Is+What+It+Made.&lang=en&timestamp=1798478773&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=361" alt="I Asked AI to Show Me What Happens After the Singularity… This Is What It Made." title="I Asked AI to Show Me What Happens After the Singularity… This Is What It Made.">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=aC2qcJDXvww&title=The+DEATH+of+Operating+Systems+Has+Begun%21&lang=en&timestamp=1798522686&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=685">
+          <img src="https://ytcards.demolab.com/?id=aC2qcJDXvww&title=The+DEATH+of+Operating+Systems+Has+Begun%21&lang=en&timestamp=1798522686&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=685" alt="The DEATH of Operating Systems Has Begun!" title="The DEATH of Operating Systems Has Begun!">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=9SFYgOnzMC4" target="_blank">
+      <a href="https://www.youtube.com/watch?v=u4OGqepykmc" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=9SFYgOnzMC4&title=Beyond+the+Fear%3A+Advancing+Humanity+and+Artificial+Intelligence+%7C+Documentary+2026&lang=en&timestamp=1798496773&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=883">
-          <img src="https://ytcards.demolab.com/?id=9SFYgOnzMC4&title=Beyond+the+Fear%3A+Advancing+Humanity+and+Artificial+Intelligence+%7C+Documentary+2026&lang=en&timestamp=1798496773&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=883" alt="Beyond the Fear: Advancing Humanity and Artificial Intelligence | Documentary 2026" title="Beyond the Fear: Advancing Humanity and Artificial Intelligence | Documentary 2026">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=u4OGqepykmc&title=Artificial+Intelligence+and+the+Future+of+Humanity.&lang=en&timestamp=1798569486&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=2885">
+          <img src="https://ytcards.demolab.com/?id=u4OGqepykmc&title=Artificial+Intelligence+and+the+Future+of+Humanity.&lang=en&timestamp=1798569486&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=2885" alt="Artificial Intelligence and the Future of Humanity." title="Artificial Intelligence and the Future of Humanity.">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=xN37uDMwJuE" target="_blank">
+      <a href="https://www.youtube.com/watch?v=NHsenko3kR8" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=xN37uDMwJuE&title=Top+10+Artificial+Intelligence+Papers+of+the+Week+%28Dec+21+-+27%2C+2026%29&lang=en&timestamp=1798485973&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=399">
-          <img src="https://ytcards.demolab.com/?id=xN37uDMwJuE&title=Top+10+Artificial+Intelligence+Papers+of+the+Week+%28Dec+21+-+27%2C+2026%29&lang=en&timestamp=1798485973&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=399" alt="Top 10 Artificial Intelligence Papers of the Week (Dec 21 - 27, 2026)" title="Top 10 Artificial Intelligence Papers of the Week (Dec 21 - 27, 2026)">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=NHsenko3kR8&title=19+%27Lazy%27+AI+Hacks+That+Feel+ILLEGAL+If+You+Have+ADHD&lang=en&timestamp=1798497486&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1752">
+          <img src="https://ytcards.demolab.com/?id=NHsenko3kR8&title=19+%27Lazy%27+AI+Hacks+That+Feel+ILLEGAL+If+You+Have+ADHD&lang=en&timestamp=1798497486&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1752" alt="19 'Lazy' AI Hacks That Feel ILLEGAL If You Have ADHD" title="19 'Lazy' AI Hacks That Feel ILLEGAL If You Have ADHD">
         </picture>
       </a>
     </td>
