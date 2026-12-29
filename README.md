@@ -743,30 +743,31 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
       <a href="https://www.youtube.com/watch?v=q3MnMQ8ttLY" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=q3MnMQ8ttLY&title=Don%27t+learn+AI+Without+Learning+these+Fundamentals+%7C+AI+System+Design+Course+%231&lang=en&timestamp=1798480385&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1807">
-          <img src="https://ytcards.demolab.com/?id=q3MnMQ8ttLY&title=Don%27t+learn+AI+Without+Learning+these+Fundamentals+%7C+AI+System+Design+Course+%231&lang=en&timestamp=1798480385&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1807" alt="Don't learn AI Without Learning these Fundamentals | AI System Design Course #1" title="Don't learn AI Without Learning these Fundamentals | AI System Design Course #1">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=q3MnMQ8ttLY&title=AI+was+HARD+Until+I+Learned+these+Fundamentals+%7C+AI+System+Design+Course+%231&lang=en&timestamp=1798480738&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1807">
+          <img src="https://ytcards.demolab.com/?id=q3MnMQ8ttLY&title=AI+was+HARD+Until+I+Learned+these+Fundamentals+%7C+AI+System+Design+Course+%231&lang=en&timestamp=1798480738&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1807" alt="AI was HARD Until I Learned these Fundamentals | AI System Design Course #1" title="AI was HARD Until I Learned these Fundamentals | AI System Design Course #1">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=tl_WNpIya3I" target="_blank">
+      <a href="https://www.youtube.com/watch?v=2sw2yBCiCWA" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=tl_WNpIya3I&title=Teach+With+AI+%28Day+1%29%3A+Productivity%2C+Value-Sensitive+AI+%26+The+TEACH+Framework+%7C+GEA+Masterclass&lang=en&timestamp=1798462385&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=7960">
-          <img src="https://ytcards.demolab.com/?id=tl_WNpIya3I&title=Teach+With+AI+%28Day+1%29%3A+Productivity%2C+Value-Sensitive+AI+%26+The+TEACH+Framework+%7C+GEA+Masterclass&lang=en&timestamp=1798462385&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=7960" alt="Teach With AI (Day 1): Productivity, Value-Sensitive AI & The TEACH Framework | GEA Masterclass" title="Teach With AI (Day 1): Productivity, Value-Sensitive AI & The TEACH Framework | GEA Masterclass">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=2sw2yBCiCWA&title=AI+DOOMSDAY%3A+Nobel+prize+winner+details+what+he%27s+WORRIED+ABOUT&lang=en&timestamp=1798513138&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=564">
+          <img src="https://ytcards.demolab.com/?id=2sw2yBCiCWA&title=AI+DOOMSDAY%3A+Nobel+prize+winner+details+what+he%27s+WORRIED+ABOUT&lang=en&timestamp=1798513138&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=564" alt="AI DOOMSDAY: Nobel prize winner details what he's WORRIED ABOUT" title="AI DOOMSDAY: Nobel prize winner details what he's WORRIED ABOUT">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=eRaa9M2IstI" target="_blank">
+      <a href="https://www.youtube.com/watch?v=aC2qcJDXvww" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=eRaa9M2IstI&title=Why+Is+Sam+Altman+Preparing+for+Doomsday%3F+%7C+AI+Apocalypse+%7C+OpenAI&lang=en&timestamp=1798451585&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=294">
-          <img src="https://ytcards.demolab.com/?id=eRaa9M2IstI&title=Why+Is+Sam+Altman+Preparing+for+Doomsday%3F+%7C+AI+Apocalypse+%7C+OpenAI&lang=en&timestamp=1798451585&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=294" alt="Why Is Sam Altman Preparing for Doomsday? | AI Apocalypse | OpenAI" title="Why Is Sam Altman Preparing for Doomsday? | AI Apocalypse | OpenAI">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=aC2qcJDXvww&title=The+DEATH+of+Operating+Systems+Has+Begun%21&lang=en&timestamp=1798523938&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=685">
+          <img src="https://ytcards.demolab.com/?id=aC2qcJDXvww&title=The+DEATH+of+Operating+Systems+Has+Begun%21&lang=en&timestamp=1798523938&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=685" alt="The DEATH of Operating Systems Has Begun!" title="The DEATH of Operating Systems Has Begun!">
         </picture>
       </a>
     </td>
@@ -775,24 +776,24 @@
     <td valign="top">
       <a href="https://www.youtube.com/watch?v=NHsenko3kR8" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=NHsenko3kR8&title=19+AI+Hacks+That+Make+Your+ADHD+an+Advantage+in+2027&lang=en&timestamp=1798480385&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1752">
-          <img src="https://ytcards.demolab.com/?id=NHsenko3kR8&title=19+AI+Hacks+That+Make+Your+ADHD+an+Advantage+in+2027&lang=en&timestamp=1798480385&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1752" alt="19 AI Hacks That Make Your ADHD an Advantage in 2027" title="19 AI Hacks That Make Your ADHD an Advantage in 2027">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=NHsenko3kR8&title=19+AI+Hacks+That+Make+Your+ADHD+an+Advantage+in+2027&lang=en&timestamp=1798480738&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1752">
+          <img src="https://ytcards.demolab.com/?id=NHsenko3kR8&title=19+AI+Hacks+That+Make+Your+ADHD+an+Advantage+in+2027&lang=en&timestamp=1798480738&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1752" alt="19 AI Hacks That Make Your ADHD an Advantage in 2027" title="19 AI Hacks That Make Your ADHD an Advantage in 2027">
         </picture>
       </a>
     </td>
     <td valign="top">
       <a href="https://www.youtube.com/watch?v=Yw-A3DE1V0w" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=Yw-A3DE1V0w&title=Cybersecurity+Trends+2027%3A+What%27s+Next+for+AI+%26+Quantum+Security%3F&lang=en&timestamp=1798462385&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1229">
-          <img src="https://ytcards.demolab.com/?id=Yw-A3DE1V0w&title=Cybersecurity+Trends+2027%3A+What%27s+Next+for+AI+%26+Quantum+Security%3F&lang=en&timestamp=1798462385&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1229" alt="Cybersecurity Trends 2027: What's Next for AI & Quantum Security?" title="Cybersecurity Trends 2027: What's Next for AI & Quantum Security?">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=Yw-A3DE1V0w&title=Cybersecurity+Trends+2027%3A+What%27s+Next+for+AI+%26+Quantum+Security%3F&lang=en&timestamp=1798462738&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1229">
+          <img src="https://ytcards.demolab.com/?id=Yw-A3DE1V0w&title=Cybersecurity+Trends+2027%3A+What%27s+Next+for+AI+%26+Quantum+Security%3F&lang=en&timestamp=1798462738&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1229" alt="Cybersecurity Trends 2027: What's Next for AI & Quantum Security?" title="Cybersecurity Trends 2027: What's Next for AI & Quantum Security?">
         </picture>
       </a>
     </td>
     <td valign="top">
       <a href="https://www.youtube.com/watch?v=bF3ZsAV4_hY" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=bF3ZsAV4_hY&title=AI+vs.+human+writers%3A+Is+artificial+intelligence+taking+away+writing+jobs%3F+%7C+Pola+del+Monte&lang=en&timestamp=1798447985&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1691">
-          <img src="https://ytcards.demolab.com/?id=bF3ZsAV4_hY&title=AI+vs.+human+writers%3A+Is+artificial+intelligence+taking+away+writing+jobs%3F+%7C+Pola+del+Monte&lang=en&timestamp=1798447985&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1691" alt="AI vs. human writers: Is artificial intelligence taking away writing jobs? | Pola del Monte" title="AI vs. human writers: Is artificial intelligence taking away writing jobs? | Pola del Monte">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=bF3ZsAV4_hY&title=AI+vs.+human+writers%3A+Is+artificial+intelligence+taking+away+writing+jobs%3F+%7C+Pola+del+Monte&lang=en&timestamp=1798448338&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1691">
+          <img src="https://ytcards.demolab.com/?id=bF3ZsAV4_hY&title=AI+vs.+human+writers%3A+Is+artificial+intelligence+taking+away+writing+jobs%3F+%7C+Pola+del+Monte&lang=en&timestamp=1798448338&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1691" alt="AI vs. human writers: Is artificial intelligence taking away writing jobs? | Pola del Monte" title="AI vs. human writers: Is artificial intelligence taking away writing jobs? | Pola del Monte">
         </picture>
       </a>
     </td>
