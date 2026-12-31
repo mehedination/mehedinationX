@@ -748,56 +748,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=PU8ylean7vM" target="_blank">
+      <a href="https://www.youtube.com/watch?v=lWG8zCMhNQU" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=PU8ylean7vM&title=AI+SHOCKED+The+World+This+Year...+40+Biggest+Moments+Of+2026&lang=en&timestamp=1798594830&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=3770">
-          <img src="https://ytcards.demolab.com/?id=PU8ylean7vM&title=AI+SHOCKED+The+World+This+Year...+40+Biggest+Moments+Of+2026&lang=en&timestamp=1798594830&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=3770" alt="AI SHOCKED The World This Year... 40 Biggest Moments Of 2026" title="AI SHOCKED The World This Year... 40 Biggest Moments Of 2026">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=lWG8zCMhNQU&title=Microsoft%27s+AI+Chief+Warns+AI+Could+Outsmart+Every+Human+By+End+Of+2027&lang=en&timestamp=1798635082&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=200">
+          <img src="https://ytcards.demolab.com/?id=lWG8zCMhNQU&title=Microsoft%27s+AI+Chief+Warns+AI+Could+Outsmart+Every+Human+By+End+Of+2027&lang=en&timestamp=1798635082&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=200" alt="Microsoft's AI Chief Warns AI Could Outsmart Every Human By End Of 2027" title="Microsoft's AI Chief Warns AI Could Outsmart Every Human By End Of 2027">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=yUDw7Og3DRU" target="_blank">
+      <a href="https://www.youtube.com/watch?v=Qi1taQ35WyU" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=yUDw7Og3DRU&title=The+AI+Productivity+Scam&lang=en&timestamp=1798558830&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=652">
-          <img src="https://ytcards.demolab.com/?id=yUDw7Og3DRU&title=The+AI+Productivity+Scam&lang=en&timestamp=1798558830&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=652" alt="The AI Productivity Scam" title="The AI Productivity Scam">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=Qi1taQ35WyU&title=Professional+Musician%27s+Thoughts+on+AI&lang=en&timestamp=1798656682&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=757">
+          <img src="https://ytcards.demolab.com/?id=Qi1taQ35WyU&title=Professional+Musician%27s+Thoughts+on+AI&lang=en&timestamp=1798656682&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=757" alt="Professional Musician's Thoughts on AI" title="Professional Musician's Thoughts on AI">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=19R6AWatdSI" target="_blank">
+      <a href="https://www.youtube.com/watch?v=IjlKvhFheVw" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=19R6AWatdSI&title=US+AI+industry+faces+lawsuits+and+growing+calls+for+regulation&lang=en&timestamp=1798580430&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=155">
-          <img src="https://ytcards.demolab.com/?id=19R6AWatdSI&title=US+AI+industry+faces+lawsuits+and+growing+calls+for+regulation&lang=en&timestamp=1798580430&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=155" alt="US AI industry faces lawsuits and growing calls for regulation" title="US AI industry faces lawsuits and growing calls for regulation">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=IjlKvhFheVw&title=AI+Engineering+Master+Bundle+%E2%80%93+22+Courses+%7C+New+Year+Sale+2027&lang=en&timestamp=1798653082&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=50">
+          <img src="https://ytcards.demolab.com/?id=IjlKvhFheVw&title=AI+Engineering+Master+Bundle+%E2%80%93+22+Courses+%7C+New+Year+Sale+2027&lang=en&timestamp=1798653082&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=50" alt="AI Engineering Master Bundle – 22 Courses | New Year Sale 2027" title="AI Engineering Master Bundle – 22 Courses | New Year Sale 2027">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=sD68RE2Bwl4" target="_blank">
+      <a href="https://www.youtube.com/watch?v=wO71OzkQAQg" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=sD68RE2Bwl4&title=%E2%80%9C2027+COULD+BE+A+YEAR+IN+WHICH+AI+TRIES+TO+TAKE+OVER%21%E2%80%9D+%E2%80%93+Godfather+of+AI+Warns&lang=en&timestamp=1798569630&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=673">
-          <img src="https://ytcards.demolab.com/?id=sD68RE2Bwl4&title=%E2%80%9C2027+COULD+BE+A+YEAR+IN+WHICH+AI+TRIES+TO+TAKE+OVER%21%E2%80%9D+%E2%80%93+Godfather+of+AI+Warns&lang=en&timestamp=1798569630&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=673" alt="“2027 COULD BE A YEAR IN WHICH AI TRIES TO TAKE OVER!” – Godfather of AI Warns" title="“2027 COULD BE A YEAR IN WHICH AI TRIES TO TAKE OVER!” – Godfather of AI Warns">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=wO71OzkQAQg&title=The+Bridge+Ep.+34%3A+Market+Leaders+on+AI&lang=en&timestamp=1798645882&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=686">
+          <img src="https://ytcards.demolab.com/?id=wO71OzkQAQg&title=The+Bridge+Ep.+34%3A+Market+Leaders+on+AI&lang=en&timestamp=1798645882&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=686" alt="The Bridge Ep. 34: Market Leaders on AI" title="The Bridge Ep. 34: Market Leaders on AI">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=m_gk3_2IJYU" target="_blank">
+      <a href="https://www.youtube.com/watch?v=B9m1T-ewQyE" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=m_gk3_2IJYU&title=Launching+Our+Ai+Robot+Before+Elon&lang=en&timestamp=1798576830&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=156">
-          <img src="https://ytcards.demolab.com/?id=m_gk3_2IJYU&title=Launching+Our+Ai+Robot+Before+Elon&lang=en&timestamp=1798576830&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=156" alt="Launching Our Ai Robot Before Elon" title="Launching Our Ai Robot Before Elon">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=B9m1T-ewQyE&title=The+Architecture+Behind+AI%3A+Transformers%2C+Tokens+%26+Reasoning+%7C+AI+System+Design+Course+%232&lang=en&timestamp=1798653082&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1709">
+          <img src="https://ytcards.demolab.com/?id=B9m1T-ewQyE&title=The+Architecture+Behind+AI%3A+Transformers%2C+Tokens+%26+Reasoning+%7C+AI+System+Design+Course+%232&lang=en&timestamp=1798653082&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1709" alt="The Architecture Behind AI: Transformers, Tokens & Reasoning | AI System Design Course #2" title="The Architecture Behind AI: Transformers, Tokens & Reasoning | AI System Design Course #2">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=Z3rvGt5TVTM" target="_blank">
+      <a href="https://www.youtube.com/watch?v=U7xMeuR-XYg" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=Z3rvGt5TVTM&title=AI+APIs+vs.+Self+Hosted+AI%3A+Which+Should+You+Use%3F&lang=en&timestamp=1798548030&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=275">
-          <img src="https://ytcards.demolab.com/?id=Z3rvGt5TVTM&title=AI+APIs+vs.+Self+Hosted+AI%3A+Which+Should+You+Use%3F&lang=en&timestamp=1798548030&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=275" alt="AI APIs vs. Self Hosted AI: Which Should You Use?" title="AI APIs vs. Self Hosted AI: Which Should You Use?">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=U7xMeuR-XYg&title=What+Happens+to+You+After+the+Singularity%3F&lang=en&timestamp=1798642282&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=677">
+          <img src="https://ytcards.demolab.com/?id=U7xMeuR-XYg&title=What+Happens+to+You+After+the+Singularity%3F&lang=en&timestamp=1798642282&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=677" alt="What Happens to You After the Singularity?" title="What Happens to You After the Singularity?">
         </picture>
       </a>
     </td>
