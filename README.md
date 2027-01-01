@@ -750,56 +750,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
       <a href="https://www.youtube.com/watch?v=QUca-q2Y8TA" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=QUca-q2Y8TA&title=How+artificial+intelligence+evolved%3A+The+Year+2026&lang=en&timestamp=1798741975&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=347">
-          <img src="https://ytcards.demolab.com/?id=QUca-q2Y8TA&title=How+artificial+intelligence+evolved%3A+The+Year+2026&lang=en&timestamp=1798741975&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=347" alt="How artificial intelligence evolved: The Year 2026" title="How artificial intelligence evolved: The Year 2026">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=QUca-q2Y8TA&title=How+artificial+intelligence+evolved%3A+The+Year+2026&lang=en&timestamp=1798742363&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=347">
+          <img src="https://ytcards.demolab.com/?id=QUca-q2Y8TA&title=How+artificial+intelligence+evolved%3A+The+Year+2026&lang=en&timestamp=1798742363&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=347" alt="How artificial intelligence evolved: The Year 2026" title="How artificial intelligence evolved: The Year 2026">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=7ZjljuUsX2A" target="_blank">
+      <a href="https://www.youtube.com/watch?v=gIIbkLLFrwc" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=7ZjljuUsX2A&title=Former+NSA+cybersecurity+chief+on+AI+risks&lang=en&timestamp=1798669975&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=187">
-          <img src="https://ytcards.demolab.com/?id=7ZjljuUsX2A&title=Former+NSA+cybersecurity+chief+on+AI+risks&lang=en&timestamp=1798669975&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=187" alt="Former NSA cybersecurity chief on AI risks" title="Former NSA cybersecurity chief on AI risks">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=gIIbkLLFrwc&title=Ex+Pepsico+CEO%27s+Bullish+Take+On+AI%2C+Says+AI+Boom+Will+Dampen+India%27s+IT+Workforce+In+2027&lang=en&timestamp=1798709963&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=536">
+          <img src="https://ytcards.demolab.com/?id=gIIbkLLFrwc&title=Ex+Pepsico+CEO%27s+Bullish+Take+On+AI%2C+Says+AI+Boom+Will+Dampen+India%27s+IT+Workforce+In+2027&lang=en&timestamp=1798709963&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=536" alt="Ex Pepsico CEO's Bullish Take On AI, Says AI Boom Will Dampen India's IT Workforce In 2027" title="Ex Pepsico CEO's Bullish Take On AI, Says AI Boom Will Dampen India's IT Workforce In 2027">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=lWG8zCMhNQU" target="_blank">
+      <a href="https://www.youtube.com/watch?v=PBqNFjM4F3s" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=lWG8zCMhNQU&title=Microsoft%27s+AI+Chief+Warns+AI+Could+Outsmart+Every+Human+By+End+Of+2027&lang=en&timestamp=1798669975&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=200">
-          <img src="https://ytcards.demolab.com/?id=lWG8zCMhNQU&title=Microsoft%27s+AI+Chief+Warns+AI+Could+Outsmart+Every+Human+By+End+Of+2027&lang=en&timestamp=1798669975&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=200" alt="Microsoft's AI Chief Warns AI Could Outsmart Every Human By End Of 2027" title="Microsoft's AI Chief Warns AI Could Outsmart Every Human By End Of 2027">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=PBqNFjM4F3s&title=How+To+Actually+Make+Life-Changing+Money+With+AI+in+2027&lang=en&timestamp=1798688363&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=7187">
+          <img src="https://ytcards.demolab.com/?id=PBqNFjM4F3s&title=How+To+Actually+Make+Life-Changing+Money+With+AI+in+2027&lang=en&timestamp=1798688363&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=7187" alt="How To Actually Make Life-Changing Money With AI in 2027" title="How To Actually Make Life-Changing Money With AI in 2027">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=uJWwrucsKn4" target="_blank">
+      <a href="https://www.youtube.com/watch?v=HmZEEQolseM" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=uJWwrucsKn4&title=AI+Rewind+2026%3A+The+Trillion-Dollar+Boom%2C+Job+Threats+%26+What%27s+Next+In+2027+%7C+Experts+Decode&lang=en&timestamp=1798669975&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1631">
-          <img src="https://ytcards.demolab.com/?id=uJWwrucsKn4&title=AI+Rewind+2026%3A+The+Trillion-Dollar+Boom%2C+Job+Threats+%26+What%27s+Next+In+2027+%7C+Experts+Decode&lang=en&timestamp=1798669975&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1631" alt="AI Rewind 2026: The Trillion-Dollar Boom, Job Threats & What's Next In 2027 | Experts Decode" title="AI Rewind 2026: The Trillion-Dollar Boom, Job Threats & What's Next In 2027 | Experts Decode">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=HmZEEQolseM&title=The+Lil+Baby+AI+Allegations&lang=en&timestamp=1798735163&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=818">
+          <img src="https://ytcards.demolab.com/?id=HmZEEQolseM&title=The+Lil+Baby+AI+Allegations&lang=en&timestamp=1798735163&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=818" alt="The Lil Baby AI Allegations" title="The Lil Baby AI Allegations">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=ldNjhksplSA" target="_blank">
+      <a href="https://www.youtube.com/watch?v=2m8WBNwvNV4" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=ldNjhksplSA&title=The+AI+Engineer+Roadmap+I%27d+Follow+in+2027&lang=en&timestamp=1798702375&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=527">
-          <img src="https://ytcards.demolab.com/?id=ldNjhksplSA&title=The+AI+Engineer+Roadmap+I%27d+Follow+in+2027&lang=en&timestamp=1798702375&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=527" alt="The AI Engineer Roadmap I'd Follow in 2027" title="The AI Engineer Roadmap I'd Follow in 2027">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=2m8WBNwvNV4&title=AI+Ke+Daur+Mein+Bachon+Ko+Kya+Sikhana+Chahiye%3F+%7C+Future+of+Education+%7C+Dr.+Javed+Iqbal&lang=en&timestamp=1798717163&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=781">
+          <img src="https://ytcards.demolab.com/?id=2m8WBNwvNV4&title=AI+Ke+Daur+Mein+Bachon+Ko+Kya+Sikhana+Chahiye%3F+%7C+Future+of+Education+%7C+Dr.+Javed+Iqbal&lang=en&timestamp=1798717163&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=781" alt="AI Ke Daur Mein Bachon Ko Kya Sikhana Chahiye? | Future of Education | Dr. Javed Iqbal" title="AI Ke Daur Mein Bachon Ko Kya Sikhana Chahiye? | Future of Education | Dr. Javed Iqbal">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=p6IjHPertec" target="_blank">
+      <a href="https://www.youtube.com/watch?v=qMwSKJwmvCE" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=p6IjHPertec&title=Google+says+hacker+stole+Gemini+4+AI+code+%26+other+top+stories+%7C+Dec.+30&lang=en&timestamp=1798669975&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=1497">
-          <img src="https://ytcards.demolab.com/?id=p6IjHPertec&title=Google+says+hacker+stole+Gemini+4+AI+code+%26+other+top+stories+%7C+Dec.+30&lang=en&timestamp=1798669975&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=1497" alt="Google says hacker stole Gemini 4 AI code & other top stories | Dec. 30" title="Google says hacker stole Gemini 4 AI code & other top stories | Dec. 30">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=qMwSKJwmvCE&title=Artificial+Intelligence%3A+A+Threat+to+Jobs%3F&lang=en&timestamp=1798753163&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=516">
+          <img src="https://ytcards.demolab.com/?id=qMwSKJwmvCE&title=Artificial+Intelligence%3A+A+Threat+to+Jobs%3F&lang=en&timestamp=1798753163&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=516" alt="Artificial Intelligence: A Threat to Jobs?" title="Artificial Intelligence: A Threat to Jobs?">
         </picture>
       </a>
     </td>
