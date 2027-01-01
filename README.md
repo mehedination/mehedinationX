@@ -751,56 +751,57 @@
 
 
 
+
 <!-- BEGIN VID -->
 <table align="center">
   <tr>
     <td valign="top">
       <a href="https://www.youtube.com/watch?v=QUca-q2Y8TA" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=QUca-q2Y8TA&title=How+artificial+intelligence+evolved%3A+The+Year+2026&lang=en&timestamp=1798742363&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=347">
-          <img src="https://ytcards.demolab.com/?id=QUca-q2Y8TA&title=How+artificial+intelligence+evolved%3A+The+Year+2026&lang=en&timestamp=1798742363&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=347" alt="How artificial intelligence evolved: The Year 2026" title="How artificial intelligence evolved: The Year 2026">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=QUca-q2Y8TA&title=How+artificial+intelligence+evolved%3A+The+Year+2026&lang=en&timestamp=1798749866&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=347">
+          <img src="https://ytcards.demolab.com/?id=QUca-q2Y8TA&title=How+artificial+intelligence+evolved%3A+The+Year+2026&lang=en&timestamp=1798749866&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=347" alt="How artificial intelligence evolved: The Year 2026" title="How artificial intelligence evolved: The Year 2026">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=gIIbkLLFrwc" target="_blank">
+      <a href="https://www.youtube.com/watch?v=NljjYWP_4g0" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=gIIbkLLFrwc&title=Ex+Pepsico+CEO%27s+Bullish+Take+On+AI%2C+Says+AI+Boom+Will+Dampen+India%27s+IT+Workforce+In+2027&lang=en&timestamp=1798709963&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=536">
-          <img src="https://ytcards.demolab.com/?id=gIIbkLLFrwc&title=Ex+Pepsico+CEO%27s+Bullish+Take+On+AI%2C+Says+AI+Boom+Will+Dampen+India%27s+IT+Workforce+In+2027&lang=en&timestamp=1798709963&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=536" alt="Ex Pepsico CEO's Bullish Take On AI, Says AI Boom Will Dampen India's IT Workforce In 2027" title="Ex Pepsico CEO's Bullish Take On AI, Says AI Boom Will Dampen India's IT Workforce In 2027">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=NljjYWP_4g0&title=AI+Breaking+Encryption%2C+Cryptography%2C+Security%2C+Hacking%2C+Spying+%26+Privacy+%7C+Lex+Fridman+Podcast+%23508&lang=en&timestamp=1798760666&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=9581">
+          <img src="https://ytcards.demolab.com/?id=NljjYWP_4g0&title=AI+Breaking+Encryption%2C+Cryptography%2C+Security%2C+Hacking%2C+Spying+%26+Privacy+%7C+Lex+Fridman+Podcast+%23508&lang=en&timestamp=1798760666&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=9581" alt="AI Breaking Encryption, Cryptography, Security, Hacking, Spying & Privacy | Lex Fridman Podcast #508" title="AI Breaking Encryption, Cryptography, Security, Hacking, Spying & Privacy | Lex Fridman Podcast #508">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=PBqNFjM4F3s" target="_blank">
+      <a href="https://www.youtube.com/watch?v=V0F-nY5TC-8" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=PBqNFjM4F3s&title=How+To+Actually+Make+Life-Changing+Money+With+AI+in+2027&lang=en&timestamp=1798688363&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=7187">
-          <img src="https://ytcards.demolab.com/?id=PBqNFjM4F3s&title=How+To+Actually+Make+Life-Changing+Money+With+AI+in+2027&lang=en&timestamp=1798688363&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=7187" alt="How To Actually Make Life-Changing Money With AI in 2027" title="How To Actually Make Life-Changing Money With AI in 2027">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=V0F-nY5TC-8&title=The+10+Questions+Every+Company+Should+Answer+Before+2027&lang=en&timestamp=1798749866&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=3727">
+          <img src="https://ytcards.demolab.com/?id=V0F-nY5TC-8&title=The+10+Questions+Every+Company+Should+Answer+Before+2027&lang=en&timestamp=1798749866&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=3727" alt="The 10 Questions Every Company Should Answer Before 2027" title="The 10 Questions Every Company Should Answer Before 2027">
         </picture>
       </a>
     </td>
   </tr>
   <tr>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=HmZEEQolseM" target="_blank">
+      <a href="https://www.youtube.com/watch?v=BAMPug_mfqs" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=HmZEEQolseM&title=The+Lil+Baby+AI+Allegations&lang=en&timestamp=1798735163&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=818">
-          <img src="https://ytcards.demolab.com/?id=HmZEEQolseM&title=The+Lil+Baby+AI+Allegations&lang=en&timestamp=1798735163&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=818" alt="The Lil Baby AI Allegations" title="The Lil Baby AI Allegations">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=BAMPug_mfqs&title=5+AI+Tools+You+NEED+to+Know+Before+2027%21+%28AI+Agents%2C+Video+%26+More%29&lang=en&timestamp=1798757066&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=406">
+          <img src="https://ytcards.demolab.com/?id=BAMPug_mfqs&title=5+AI+Tools+You+NEED+to+Know+Before+2027%21+%28AI+Agents%2C+Video+%26+More%29&lang=en&timestamp=1798757066&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=406" alt="5 AI Tools You NEED to Know Before 2027! (AI Agents, Video & More)" title="5 AI Tools You NEED to Know Before 2027! (AI Agents, Video & More)">
         </picture>
       </a>
     </td>
     <td valign="top">
-      <a href="https://www.youtube.com/watch?v=2m8WBNwvNV4" target="_blank">
+      <a href="https://www.youtube.com/watch?v=HeXoEYUPt4w" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=2m8WBNwvNV4&title=AI+Ke+Daur+Mein+Bachon+Ko+Kya+Sikhana+Chahiye%3F+%7C+Future+of+Education+%7C+Dr.+Javed+Iqbal&lang=en&timestamp=1798717163&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=781">
-          <img src="https://ytcards.demolab.com/?id=2m8WBNwvNV4&title=AI+Ke+Daur+Mein+Bachon+Ko+Kya+Sikhana+Chahiye%3F+%7C+Future+of+Education+%7C+Dr.+Javed+Iqbal&lang=en&timestamp=1798717163&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=781" alt="AI Ke Daur Mein Bachon Ko Kya Sikhana Chahiye? | Future of Education | Dr. Javed Iqbal" title="AI Ke Daur Mein Bachon Ko Kya Sikhana Chahiye? | Future of Education | Dr. Javed Iqbal">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=HeXoEYUPt4w&title=Adam+Grant%3A+CEOs+Who+Golf+Run+Worse+Companies&lang=en&timestamp=1798811066&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=559">
+          <img src="https://ytcards.demolab.com/?id=HeXoEYUPt4w&title=Adam+Grant%3A+CEOs+Who+Golf+Run+Worse+Companies&lang=en&timestamp=1798811066&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=559" alt="Adam Grant: CEOs Who Golf Run Worse Companies" title="Adam Grant: CEOs Who Golf Run Worse Companies">
         </picture>
       </a>
     </td>
     <td valign="top">
       <a href="https://www.youtube.com/watch?v=qMwSKJwmvCE" target="_blank">
         <picture>
-          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=qMwSKJwmvCE&title=Artificial+Intelligence%3A+A+Threat+to+Jobs%3F&lang=en&timestamp=1798753163&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=516">
-          <img src="https://ytcards.demolab.com/?id=qMwSKJwmvCE&title=Artificial+Intelligence%3A+A+Threat+to+Jobs%3F&lang=en&timestamp=1798753163&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=516" alt="Artificial Intelligence: A Threat to Jobs?" title="Artificial Intelligence: A Threat to Jobs?">
+          <source media="(prefers-color-scheme: dark)" srcset="https://ytcards.demolab.com/?id=qMwSKJwmvCE&title=Artificial+Intelligence%3A+A+Threat+to+Jobs%3F&lang=en&timestamp=1798753466&background_color=%230d1117&title_color=%23ffffff&stats_color=%23dedede&max_title_lines=1&width=250&border_radius=5&duration=516">
+          <img src="https://ytcards.demolab.com/?id=qMwSKJwmvCE&title=Artificial+Intelligence%3A+A+Threat+to+Jobs%3F&lang=en&timestamp=1798753466&background_color=%23ffffff&title_color=%2324292f&stats_color=%2357606a&max_title_lines=1&width=250&border_radius=5&duration=516" alt="Artificial Intelligence: A Threat to Jobs?" title="Artificial Intelligence: A Threat to Jobs?">
         </picture>
       </a>
     </td>
